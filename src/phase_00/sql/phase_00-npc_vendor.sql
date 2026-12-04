@@ -1429,11 +1429,15 @@ DELETE FROM `npc_vendor` WHERE `entry` = 32172 AND `item` IN ( -- Harold Winston
 );
 DELETE FROM `npc_vendor` WHERE `entry` = 28721 AND `item` = 43597; -- Tiffany Cartier <Jewelcrafting Supplies>, Design: Titanium Frostguard Ring
 DELETE FROM `npc_vendor` WHERE `entry` = 2626 AND `item` = 16083;
-DELETE FROM `npc_vendor` WHERE `entry` IN (2805, 13476) AND `item` = 16084;
+DELETE FROM `npc_vendor` WHERE `entry` IN (2805, 13476) AND `item` IN (16084, 16112, 16113);
 INSERT INTO `npc_vendor` (`entry`, `slot`, `item`, `maxcount`, `incrtime`, `ExtendedCost`, `VerifiedBuild`) VALUES
 -- Old Man Heming <Fishing Supplies>
 (2626, 0, 16083, 0, 0, 0, 0), -- Expert Fishing - The Bass and You
 -- Deneb Walker <Reagents>
 (2805, 0, 16084, 0, 0, 0, 0), -- Expert First Aid - Under Wraps
+(2805, 0, 16112, 0, 0, 0, 0), -- Manual: Heavy Silk Bandage
+(2805, 0, 16113, 0, 0, 0, 0), -- Manual: Mageweave Bandage
 -- Balai Lok'Wein <Potions, Scrolls & Reagents>
-(13476, 0, 16084, 0, 0, 0, 0); -- Expert First Aid - Under Wraps
+(13476, 0, 16084, 0, 0, 0, 0), -- Expert First Aid - Under Wraps
+(13476, 0, 16112, 0, 0, 0, 0), -- Manual: Heavy Silk Bandage
+(13476, 0, 16113, 0, 0, 0, 0); -- Manual: Mageweave Bandage

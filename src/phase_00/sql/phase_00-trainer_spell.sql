@@ -1164,9 +1164,7 @@ INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`
 (@TrainerId+19, 3279, 100, 0, 0, 0, 0, 0, 0, 0), -- Apprentice First Aid
 (@TrainerId+19, 3280, 500, 129, 50, 3273, 0, 0, 0, 0), -- Journeyman First Aid
 (@TrainerId+19, 7928, 5000, 129, 150, 0, 0, 0, 0, 0), -- Silk Bandage
-(@TrainerId+19, 7929, 5000, 129, 180, 0, 0, 0, 0, 0), -- Heavy Silk Bandage
 (@TrainerId+19, 7934, 250, 129, 80, 0, 0, 0, 0, 0), -- Anti-Venom
-(@TrainerId+19, 10840, 10000, 129, 210, 0, 0, 0, 0, 0), -- Mageweave Bandage
 (@TrainerId+19, 10841, 10000, 129, 240, 0, 0, 0, 0, 0), -- Heavy Mageweave Bandage
 (@TrainerId+19, 18629, 20000, 129, 260, 0, 0, 0, 0, 0), -- Runecloth Bandage
 (@TrainerId+19, 18630, 20000, 129, 290, 0, 0, 0, 0, 0); -- Heavy Runecloth Bandage
