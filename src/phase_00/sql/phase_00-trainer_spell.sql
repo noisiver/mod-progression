@@ -2,7 +2,7 @@ UPDATE `trainer_spell` SET `MoneyCost` = 900000, `ReqLevel` = 40 WHERE `SpellId`
 UPDATE `trainer_spell` SET `MoneyCost` = 9000000, `ReqLevel` = 60 WHERE `SpellId` = 33391; -- Journeyman Riding
 UPDATE `trainer_spell` SET `MoneyCost` = 8000000, `ReqLevel` = 70 WHERE `SpellId` = 34090; -- Expert Riding
 SET @TrainerId := 200;
-DELETE FROM `trainer_spell` WHERE `TrainerId` BETWEEN @TrainerId+0 AND @TrainerId+18;
+DELETE FROM `trainer_spell` WHERE `TrainerId` BETWEEN @TrainerId+0 AND @TrainerId+19;
 INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`, `ReqSkillRank`, `ReqAbility1`, `ReqAbility2`, `ReqAbility3`, `ReqLevel`, `VerifiedBuild`) VALUES
 -- Warrior: Outside starting zones
 (@TrainerId+0, 72, 1000, 0, 0, 0, 0, 0, 12, 0), -- Shield Bash
@@ -1155,5 +1155,18 @@ INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`
 (@TrainerId+17, 5177, 100, 0, 0, 5176, 0, 0, 6, 0), -- Wrath (Rank 2)
 (@TrainerId+17, 8921, 100, 0, 0, 0, 0, 0, 4, 0), -- Moonfire (Rank 1)
 -- Fishing
-(@TrainerId+18, 7733, 100, 0, 0, 0, 0, 0, 5, 0),
-(@TrainerId+18, 7734, 500, 356, 50, 7620, 0, 0, 10, 0);
+(@TrainerId+18, 7733, 100, 0, 0, 0, 0, 0, 5, 0), -- Apprentice Fishing
+(@TrainerId+18, 7734, 500, 356, 50, 7620, 0, 0, 10, 0), -- Journeyman Fishing
+-- First Aid
+(@TrainerId+19, 3276, 100, 129, 40, 0, 0, 0, 0, 0), -- Heavy Linen Bandage
+(@TrainerId+19, 3277, 250, 129, 80, 0, 0, 0, 0, 0), -- Wool Bandage
+(@TrainerId+19, 3278, 1000, 129, 115, 0, 0, 0, 0, 0), -- Heavy Wool Bandage
+(@TrainerId+19, 3279, 100, 0, 0, 0, 0, 0, 0, 0), -- Apprentice First Aid
+(@TrainerId+19, 3280, 500, 129, 50, 3273, 0, 0, 0, 0), -- Journeyman First Aid
+(@TrainerId+19, 7928, 5000, 129, 150, 0, 0, 0, 0, 0), -- Silk Bandage
+(@TrainerId+19, 7929, 5000, 129, 180, 0, 0, 0, 0, 0), -- Heavy Silk Bandage
+(@TrainerId+19, 7934, 250, 129, 80, 0, 0, 0, 0, 0), -- Anti-Venom
+(@TrainerId+19, 10840, 10000, 129, 210, 0, 0, 0, 0, 0), -- Mageweave Bandage
+(@TrainerId+19, 10841, 10000, 129, 240, 0, 0, 0, 0, 0), -- Heavy Mageweave Bandage
+(@TrainerId+19, 18629, 20000, 129, 260, 0, 0, 0, 0, 0), -- Runecloth Bandage
+(@TrainerId+19, 18630, 20000, 129, 290, 0, 0, 0, 0, 0); -- Heavy Runecloth Bandage

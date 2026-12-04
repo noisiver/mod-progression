@@ -27,6 +27,7 @@ DELETE FROM `npc_vendor` WHERE `entry` IN (3025, 3312, 3368, 4169, 5111, 5124, 6
 DELETE FROM `npc_vendor` WHERE `entry` IN (4221, 16618, 16739) AND `item` IN (33451, 35951);
 DELETE FROM `npc_vendor` WHERE `entry` IN (3025, 3312, 3368, 4169, 5111, 5124, 6929, 17630) AND `item` = 27854;
 DELETE FROM `npc_vendor` WHERE `entry` IN (3329, 4554, 4571, 6741) AND `item` IN (27859, 33452, 35947);
+DELETE FROM `npc_vendor` WHERE `entry` IN (2805, 13476) AND `item` = 16084;
 INSERT INTO `npc_vendor` (`entry`, `item`, `maxcount`, `incrtime`, `ExtendedCost`, `VerifiedBuild`) VALUES
 -- Tharynn Bouden <Trade Supplies>
 (66, 10648, 0, 0, 0, 0), -- Common Parchment

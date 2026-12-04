@@ -342,5 +342,35 @@ UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+18 WHERE `Creatur
     7946, -- Brannock <Fishing Trainer>
     12032, -- Lui'Mala <Fishing Trainer>
     12961, -- Kil'Hiwana <Fishing Trainer>
-    14740 -- Katoom the Angler <Fishing Trainer & Supplies>
+    14740, -- Katoom the Angler <Fishing Trainer & Supplies>
+    16774, -- Erett <Fishing Trainer>
+    16780, -- Drathen <Fishing Trainer>
+    17101, -- Diktynna <Fishing Trainer & Supplies>
+    18018, -- Zurjaya <Fishing Trainer>
+    18911 -- Juno Dufrain <Master Fishing Trainer>
+);
+UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+19 WHERE `CreatureId` IN (
+    2326, -- Thamner Pol <Physician>
+    2327, -- Shaina Fuller <First Aid Trainer>
+    2329, -- Michelle Belle <Physician>
+    2798, -- Pand Stonebinder <First Aid Trainer>
+    3181, -- Fremal Doohickey <First Aid Trainer>
+    3373, -- Arnok <First Aid Trainer>
+    4211, -- Dannelor <First Aid Trainer>
+    4591, -- Mary Edras <First Aid Trainer>
+    5150, -- Nissa Firestone <First Aid Trainer>
+    5759, -- Nurse Neela <First Aid Trainer>
+    5939, -- Vira Younghoof <First Aid Trainer>
+    5943, -- Rawrk <First Aid Trainer>
+    6094, -- Byancie <First Aid Trainer>
+    18990, -- Burko <Medic>
+    18991, -- Aresella <Medic>
+    16272, -- Kanaria <First Aid Trainer>
+    16662, -- Alestus <First Aid Trainer>
+    16731, -- Nus <First Aid Trainer>
+    17214, -- Anchorite Fateema <First Aid Trainer>
+    17424, -- Anchorite Paetheus <First Aid Trainer>
+    19184, -- Mildred Fletcher <Physician>
+    19478, -- Fera Palerunner <First Aid Trainer>
+    22477 -- Anchorite Ensham <First Aid Trainer>
 );
