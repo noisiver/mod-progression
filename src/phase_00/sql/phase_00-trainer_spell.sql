@@ -2,7 +2,7 @@ UPDATE `trainer_spell` SET `MoneyCost` = 900000, `ReqLevel` = 40 WHERE `SpellId`
 UPDATE `trainer_spell` SET `MoneyCost` = 9000000, `ReqLevel` = 60 WHERE `SpellId` = 33391; -- Journeyman Riding
 UPDATE `trainer_spell` SET `MoneyCost` = 8000000, `ReqLevel` = 70 WHERE `SpellId` = 34090; -- Expert Riding
 SET @TrainerId := 200;
-DELETE FROM `trainer_spell` WHERE `TrainerId` BETWEEN @TrainerId+0 AND @TrainerId+17;
+DELETE FROM `trainer_spell` WHERE `TrainerId` BETWEEN @TrainerId+0 AND @TrainerId+18;
 INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`, `ReqSkillRank`, `ReqAbility1`, `ReqAbility2`, `ReqAbility3`, `ReqLevel`, `VerifiedBuild`) VALUES
 -- Warrior: Outside starting zones
 (@TrainerId+0, 72, 1000, 0, 0, 0, 0, 0, 12, 0), -- Shield Bash
@@ -1153,4 +1153,7 @@ INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`
 (@TrainerId+17, 774, 100, 0, 0, 0, 0, 0, 4, 0), -- Rejuvenation (Rank 1)
 (@TrainerId+17, 1126, 10, 0, 0, 0, 0, 0, 1, 0), -- Mark of the Wild (Rank 1)
 (@TrainerId+17, 5177, 100, 0, 0, 5176, 0, 0, 6, 0), -- Wrath (Rank 2)
-(@TrainerId+17, 8921, 100, 0, 0, 0, 0, 0, 4, 0); -- Moonfire (Rank 1)
+(@TrainerId+17, 8921, 100, 0, 0, 0, 0, 0, 4, 0), -- Moonfire (Rank 1)
+-- Fishing
+(@TrainerId+18, 7733, 100, 0, 0, 0, 0, 0, 5, 0),
+(@TrainerId+18, 7734, 500, 356, 50, 7620, 0, 0, 10, 0);

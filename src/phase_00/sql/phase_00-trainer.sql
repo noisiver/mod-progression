@@ -1,5 +1,5 @@
 SET @TrainerId := 200;
-DELETE FROM `trainer` WHERE `Id` BETWEEN @TrainerId+0 AND @TrainerId+17;
+DELETE FROM `trainer` WHERE `Id` BETWEEN @TrainerId+0 AND @TrainerId+18;
 INSERT INTO `trainer` (`Id`, `Type`, `Requirement`, `Greeting`, `VerifiedBuild`) VALUES
 (@TrainerId+0, 0, 1, 'Hello, warrior!  Ready for some training?', 0),
 (@TrainerId+1, 0, 1, 'Hello, warrior!  Ready for some training?', 0),
@@ -18,4 +18,5 @@ INSERT INTO `trainer` (`Id`, `Type`, `Requirement`, `Greeting`, `VerifiedBuild`)
 (@TrainerId+14, 0, 9, 'Hello, warlock!  Ready for some training?', 0),
 (@TrainerId+15, 0, 9, 'Hello, warlock!  Ready for some training?', 0),
 (@TrainerId+16, 0, 11, 'Hello, druid!  Ready for some training?', 0),
-(@TrainerId+17, 0, 11, 'Hello, druid!  Ready for some training?', 0);
+(@TrainerId+17, 0, 11, 'Hello, druid!  Ready for some training?', 0),
+(@TrainerId+18, 2, 0, 'I can teach you how to use a fishing pole to catch fish.', 0);
