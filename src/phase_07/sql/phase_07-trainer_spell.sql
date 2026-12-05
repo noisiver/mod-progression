@@ -11,6 +11,10 @@ DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+10 AND `SpellId` IN (
 DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+12 AND `SpellId` IN (66, 10140, 23028, 25304, 25306, 25345, 27070, 27071, 27072, 27073, 27074, 27075, 27078, 27079, 27080, 27082, 27085, 27086, 27087, 27088, 27090, 27101, 27124, 27125, 27126, 27127, 27128, 27130, 27131, 27132, 27133, 27134, 28609, 28612, 30451, 30455, 30449, 30482, 32796, 33041, 33042, 33043, 33405, 33717, 33933, 33938, 33944, 33946, 37420, 38692, 38697, 38699, 38704, 43987, 44780, 55359);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+14 AND `SpellId` IN (5784, 11668, 25307, 25309, 25311, 27209, 27210, 27211, 27212, 27213, 27215, 27216, 27217, 27218, 27219, 27220, 27222, 27223, 27224, 27228, 27230, 27238, 27243, 27250, 27259, 27260, 27263, 27265, 28172, 28176, 28189, 28610, 29722, 29858, 29893, 30404, 30405, 30413, 30414, 30459, 30545, 30546, 30909, 30910, 32231, 59161, 59170);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+16 AND `SpellId` IN (21849, 21850, 22570, 24248, 25297, 25298, 25299, 26978, 26979, 26980, 26981, 26982, 26983, 26984, 26985, 26986, 26987, 26988, 26989, 26990, 26992, 26994, 26995, 26996, 26997, 26998, 27000, 27001, 27002, 27003, 27004, 27005, 27006, 27008, 27009, 27012, 27013, 31018, 31709, 33357, 33745, 33763, 33786, 33950, 33982, 33983, 33986, 33987, 53199, 53223, 53225, 53248);
+DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+20 AND `SpellId` IN (2399, 2401, 2406, 3757, 3813, 3839, 3843, 3845, 3848, 3850, 3852, 3855, 3859, 3861, 3865, 3866, 3871, 3912, 3913, 6521, 6690, 8467, 8483, 8489, 8758, 8760, 8762, 8764, 8766, 8770, 8772, 8774, 8791, 8799, 8804, 12048, 12049, 12050, 12053, 12061, 12065, 12067, 12069, 12070, 12072, 12073, 12074, 12077, 12079, 12088, 12092, 12181, 18401, 18402, 18403, 18406, 18407, 18409, 18410, 18411, 18413, 18414, 18415, 18416, 18417, 18420, 18421, 18423, 18424, 18437, 18438, 18441, 18442, 18444, 18446, 18449, 18450, 18451, 18453, 26791);
+DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+21 AND `SpellId` IN (3839, 3915, 12072, 12073, 12074, 12077, 12079, 12088, 12092, 12181, 18401, 18402, 18403, 18406, 18407, 18409, 18410, 18411, 18413, 18414, 18415, 18416, 18417, 18420, 18421, 18423, 18424, 18437, 18438, 18441, 18442, 18444, 18446, 18449, 18450, 18451, 18453, 26791);
+DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+22 AND `SpellId` IN (3839, 3915, 18403, 18406, 18407, 18409, 18410, 18411, 18413, 18414, 18415, 18416, 18417, 18420, 18421, 18423, 18424, 18437, 18438, 18441, 18442, 18444, 18446, 18449, 18450, 18451, 18453, 26791);
+DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+23 AND `SpellId` IN (3839, 3861, 3865, 3871, 3913, 3915, 8483, 8489, 8762, 8764, 8766, 8770, 8772, 8774, 8791, 8799, 8804, 12048, 12049, 12050, 12053, 12061, 12065, 12067, 12069, 12070, 12072, 12073, 12074, 12077, 12079, 12088, 12092, 12181, 18401, 18402, 18403, 18406, 18407, 18409, 18410, 18411, 18413, 18414, 18415, 18416, 18417, 18420, 18421, 18423, 18424, 18437, 18438, 18441, 18442, 18444, 18446, 18449, 18450, 18451, 18453, 26791);
 INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`, `ReqSkillRank`, `ReqAbility1`, `ReqAbility2`, `ReqAbility3`, `ReqLevel`, `VerifiedBuild`) VALUES
 -- Warrior: Outside starting zones
 (@TrainerId+0, 469, 65000, 0, 0, 0, 0, 0, 68, 0), -- Commanding Shout (Rank 1)
@@ -381,4 +385,216 @@ INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`
 (@TrainerId+16, 53199, 10000, 0, 0, 48505, 0, 0, 70, 0), -- Starfall (Rank 2)
 (@TrainerId+16, 53223, 600, 0, 0, 50516, 0, 0, 60, 0), -- Typhoon (Rank 2)
 (@TrainerId+16, 53225, 1700, 0, 0, 53223, 0, 0, 70, 0), -- Typhoon (Rank 3)
-(@TrainerId+16, 53248, 1700, 0, 0, 48438, 0, 0, 70, 0); -- Wild Growth (Rank 2)
+(@TrainerId+16, 53248, 1700, 0, 0, 48438, 0, 0, 70, 0), -- Wild Growth (Rank 2)
+-- Journeyman Tailor
+(@TrainerId+20, 2399, 300, 197, 85, 0, 0, 0, 0, 0), -- Green Woolen Vest
+(@TrainerId+20, 2401, 300, 197, 95, 0, 0, 0, 0, 0), -- Woolen Boots
+(@TrainerId+20, 2406, 200, 197, 100, 0, 0, 0, 0, 0), -- Gray Woolen Shirt
+(@TrainerId+20, 3757, 200, 197, 80, 0, 0, 0, 0, 0), -- Woolen Bag
+(@TrainerId+20, 3813, 800, 197, 150, 0, 0, 0, 0, 0), -- Small Silk Pack
+(@TrainerId+20, 3839, 500, 197, 125, 0, 0, 0, 0, 0), -- Bolt of Silk Cloth
+(@TrainerId+20, 3843, 400, 197, 85, 0, 0, 0, 0, 0), -- Heavy Woolen Gloves
+(@TrainerId+20, 3845, 300, 197, 80, 0, 0, 0, 0, 0), -- Soft-soled Linen Boots
+(@TrainerId+20, 3848, 500, 197, 110, 0, 0, 0, 0, 0), -- Double-stitched Woolen Shoulders
+(@TrainerId+20, 3850, 500, 197, 110, 0, 0, 0, 0, 0), -- Heavy Woolen Pants
+(@TrainerId+20, 3852, 750, 197, 130, 0, 0, 0, 0, 0), -- Gloves of Meditation
+(@TrainerId+20, 3855, 750, 197, 125, 0, 0, 0, 0, 0), -- Spidersilk Boots
+(@TrainerId+20, 3859, 750, 197, 150, 0, 0, 0, 0, 0), -- Azure Silk Vest
+(@TrainerId+20, 3861, 1000, 197, 185, 0, 0, 0, 0, 0), -- Long Silken Cloak
+(@TrainerId+20, 3865, 1000, 197, 175, 0, 0, 0, 0, 0), -- Bolt of Mageweave
+(@TrainerId+20, 3866, 250, 197, 110, 0, 0, 0, 0, 0), -- Stylish Red Shirt
+(@TrainerId+20, 3871, 500, 197, 170, 0, 0, 0, 0, 0), -- Formal White Shirt
+(@TrainerId+20, 3912, 500, 197, 50, 3908, 0, 0, 10, 0), -- Journeyman Tailor
+(@TrainerId+20, 3913, 5000, 197, 125, 3909, 0, 0, 20, 0), -- Expert Tailor
+(@TrainerId+20, 6521, 400, 197, 90, 0, 0, 0, 0, 0), -- Pearl-clasped Cloak
+(@TrainerId+20, 6690, 1000, 197, 135, 0, 0, 0, 0, 0), -- Lesser Wizard's Robe
+(@TrainerId+20, 8467, 250, 197, 110, 0, 0, 0, 0, 0), -- White Woolen Dress
+(@TrainerId+20, 8483, 500, 197, 160, 0, 0, 0, 0, 0), -- White Swashbuckler's Shirt
+(@TrainerId+20, 8489, 750, 197, 175, 0, 0, 0, 0, 0), -- Red Swashbuckler's Shirt
+(@TrainerId+20, 8758, 600, 197, 140, 0, 0, 0, 0, 0), -- Azure Silk Pants
+(@TrainerId+20, 8760, 600, 197, 145, 0, 0, 0, 0, 0), -- Azure Silk Hood
+(@TrainerId+20, 8762, 750, 197, 160, 0, 0, 0, 0, 0), -- Silk Headband
+(@TrainerId+20, 8764, 900, 197, 170, 0, 0, 0, 0, 0), -- Earthen Vest
+(@TrainerId+20, 8766, 1000, 197, 175, 0, 0, 0, 0, 0), -- Azure Silk Belt
+(@TrainerId+20, 8770, 1000, 197, 190, 0, 0, 0, 0, 0), -- Robe of Power
+(@TrainerId+20, 8772, 1000, 197, 175, 0, 0, 0, 0, 0), -- Crimson Silk Belt
+(@TrainerId+20, 8774, 1000, 197, 180, 0, 0, 0, 0, 0), -- Green Silken Shoulders
+(@TrainerId+20, 8791, 2500, 197, 185, 0, 0, 0, 0, 0), -- Crimson Silk Vest
+(@TrainerId+20, 8799, 3000, 197, 195, 0, 0, 0, 0, 0), -- Crimson Silk Pantaloons
+(@TrainerId+20, 8804, 5000, 197, 210, 0, 0, 0, 0, 0), -- Crimson Silk Gloves
+(@TrainerId+20, 12048, 4000, 197, 205, 0, 0, 0, 0, 0), -- Black Mageweave Vest
+(@TrainerId+20, 12049, 4000, 197, 205, 0, 0, 0, 0, 0), -- Black Mageweave Leggings
+(@TrainerId+20, 12050, 4000, 197, 210, 0, 0, 0, 0, 0), -- Black Mageweave Robe
+(@TrainerId+20, 12053, 5000, 197, 215, 0, 0, 0, 0, 0), -- Black Mageweave Gloves
+(@TrainerId+20, 12061, 2500, 197, 215, 0, 0, 0, 0, 0), -- Orange Mageweave Shirt
+(@TrainerId+20, 12065, 5000, 197, 225, 0, 0, 0, 0, 0), -- Mageweave Bag
+(@TrainerId+20, 12067, 5000, 197, 225, 0, 0, 0, 0, 0), -- Dreamweave Gloves
+(@TrainerId+20, 12069, 5000, 197, 225, 0, 0, 0, 0, 0), -- Cindercloth Robe
+(@TrainerId+20, 12070, 5000, 197, 225, 0, 0, 0, 0, 0), -- Dreamweave Vest
+(@TrainerId+20, 12072, 6000, 197, 230, 0, 0, 0, 0, 0), -- Black Mageweave Headband
+(@TrainerId+20, 12073, 6000, 197, 230, 0, 0, 0, 0, 0), -- Black Mageweave Boots
+(@TrainerId+20, 12074, 6000, 197, 230, 0, 0, 0, 0, 0), -- Black Mageweave Shoulders
+(@TrainerId+20, 12077, 5000, 197, 235, 0, 0, 0, 0, 0), -- Simple Black Dress
+(@TrainerId+20, 12079, 6500, 197, 235, 0, 0, 0, 0, 0), -- Red Mageweave Bag
+(@TrainerId+20, 12088, 7500, 197, 245, 0, 0, 0, 0, 0), -- Cindercloth Boots
+(@TrainerId+20, 12092, 7500, 197, 250, 0, 0, 0, 0, 0), -- Dreamweave Circlet
+(@TrainerId+20, 12181, 50000, 197, 200, 3910, 0, 0, 35, 0), -- Artisan Tailor
+(@TrainerId+20, 18401, 10000, 197, 250, 0, 0, 0, 0, 0), -- Bolt of Runecloth
+(@TrainerId+20, 18402, 10000, 197, 255, 0, 0, 0, 0, 0), -- Runecloth Belt
+(@TrainerId+20, 18403, 10000, 197, 255, 0, 0, 0, 0, 0), -- Frostweave Tunic
+(@TrainerId+20, 18406, 10000, 197, 260, 0, 0, 0, 0, 0), -- Runecloth Robe
+(@TrainerId+20, 18407, 10000, 197, 260, 0, 0, 0, 0, 0), -- Runecloth Tunic
+(@TrainerId+20, 18409, 10000, 197, 265, 0, 0, 0, 0, 0), -- Runecloth Cloak
+(@TrainerId+20, 18410, 10000, 197, 265, 0, 0, 0, 0, 0), -- Ghostweave Belt
+(@TrainerId+20, 18411, 10000, 197, 265, 0, 0, 0, 0, 0), -- Frostweave Gloves
+(@TrainerId+20, 18413, 10000, 197, 270, 0, 0, 0, 0, 0), -- Ghostweave Gloves
+(@TrainerId+20, 18414, 10000, 197, 270, 0, 0, 0, 0, 0), -- Brightcloth Robe
+(@TrainerId+20, 18415, 10000, 197, 270, 0, 0, 0, 0, 0), -- Brightcloth Gloves
+(@TrainerId+20, 18416, 12500, 197, 275, 0, 0, 0, 0, 0), -- Ghostweave Vest
+(@TrainerId+20, 18417, 12500, 197, 275, 0, 0, 0, 0, 0), -- Runecloth Gloves
+(@TrainerId+20, 18420, 12500, 197, 275, 0, 0, 0, 0, 0), -- Brightcloth Cloak
+(@TrainerId+20, 18421, 12500, 197, 275, 0, 0, 0, 0, 0), -- Wizardweave Leggings
+(@TrainerId+20, 18423, 15000, 197, 280, 0, 0, 0, 0, 0), -- Runecloth Boots
+(@TrainerId+20, 18424, 15000, 197, 280, 0, 0, 0, 0, 0), -- Frostweave Pants
+(@TrainerId+20, 18437, 15000, 197, 285, 0, 0, 0, 0, 0), -- Felcloth Boots
+(@TrainerId+20, 18438, 15000, 197, 285, 0, 0, 0, 0, 0), -- Runecloth Pants
+(@TrainerId+20, 18441, 15000, 197, 290, 0, 0, 0, 0, 0), -- Ghostweave Pants
+(@TrainerId+20, 18442, 15000, 197, 290, 0, 0, 0, 0, 0), -- Felcloth Hood
+(@TrainerId+20, 18444, 15000, 197, 295, 0, 0, 0, 0, 0), -- Runecloth Headband
+(@TrainerId+20, 18446, 15000, 197, 300, 0, 0, 0, 0, 0), -- Wizardweave Robe
+(@TrainerId+20, 18449, 15000, 197, 300, 0, 0, 0, 0, 0), -- Runecloth Shoulders
+(@TrainerId+20, 18450, 15000, 197, 300, 0, 0, 0, 0, 0), -- Wizardweave Turban
+(@TrainerId+20, 18451, 15000, 197, 300, 0, 0, 0, 0, 0), -- Felcloth Robe
+(@TrainerId+20, 18453, 15000, 197, 300, 0, 0, 0, 0, 0), -- Felcloth Shoulders
+(@TrainerId+20, 26791, 100000, 197, 275, 12180, 0, 0, 50, 0), -- Master Tailor
+-- Artisan Tailor
+(@TrainerId+21, 3839, 500, 197, 125, 0, 0, 0, 0, 0), -- Bolt of Silk Cloth
+(@TrainerId+21, 3915, 25, 197, 1, 0, 0, 0, 0, 0), -- Brown Linen Shirt
+(@TrainerId+21, 12072, 6000, 197, 230, 0, 0, 0, 0, 0), -- Black Mageweave Headband
+(@TrainerId+21, 12073, 6000, 197, 230, 0, 0, 0, 0, 0), -- Black Mageweave Boots
+(@TrainerId+21, 12074, 6000, 197, 230, 0, 0, 0, 0, 0), -- Black Mageweave Shoulders
+(@TrainerId+21, 12077, 5000, 197, 235, 0, 0, 0, 0, 0), -- Simple Black Dress
+(@TrainerId+21, 12079, 6500, 197, 235, 0, 0, 0, 0, 0), -- Red Mageweave Bag
+(@TrainerId+21, 12088, 7500, 197, 245, 0, 0, 0, 0, 0), -- Cindercloth Boots
+(@TrainerId+21, 12092, 7500, 197, 250, 0, 0, 0, 0, 0), -- Dreamweave Circlet
+(@TrainerId+21, 12181, 50000, 197, 200, 3910, 0, 0, 35, 0), -- Artisan Tailor
+(@TrainerId+21, 18401, 10000, 197, 250, 0, 0, 0, 0, 0), -- Bolt of Runecloth
+(@TrainerId+21, 18402, 10000, 197, 255, 0, 0, 0, 0, 0), -- Runecloth Belt
+(@TrainerId+21, 18403, 10000, 197, 255, 0, 0, 0, 0, 0), -- Frostweave Tunic
+(@TrainerId+21, 18406, 10000, 197, 260, 0, 0, 0, 0, 0), -- Runecloth Robe
+(@TrainerId+21, 18407, 10000, 197, 260, 0, 0, 0, 0, 0), -- Runecloth Tunic
+(@TrainerId+21, 18409, 10000, 197, 265, 0, 0, 0, 0, 0), -- Runecloth Cloak
+(@TrainerId+21, 18410, 10000, 197, 265, 0, 0, 0, 0, 0), -- Ghostweave Belt
+(@TrainerId+21, 18411, 10000, 197, 265, 0, 0, 0, 0, 0), -- Frostweave Gloves
+(@TrainerId+21, 18413, 10000, 197, 270, 0, 0, 0, 0, 0), -- Ghostweave Gloves
+(@TrainerId+21, 18414, 10000, 197, 270, 0, 0, 0, 0, 0), -- Brightcloth Robe
+(@TrainerId+21, 18415, 10000, 197, 270, 0, 0, 0, 0, 0), -- Brightcloth Gloves
+(@TrainerId+21, 18416, 12500, 197, 275, 0, 0, 0, 0, 0), -- Ghostweave Vest
+(@TrainerId+21, 18417, 12500, 197, 275, 0, 0, 0, 0, 0), -- Runecloth Gloves
+(@TrainerId+21, 18420, 12500, 197, 275, 0, 0, 0, 0, 0), -- Brightcloth Cloak
+(@TrainerId+21, 18421, 12500, 197, 275, 0, 0, 0, 0, 0), -- Wizardweave Leggings
+(@TrainerId+21, 18423, 15000, 197, 280, 0, 0, 0, 0, 0), -- Runecloth Boots
+(@TrainerId+21, 18424, 15000, 197, 280, 0, 0, 0, 0, 0), -- Frostweave Pants
+(@TrainerId+21, 18437, 15000, 197, 285, 0, 0, 0, 0, 0), -- Felcloth Boots
+(@TrainerId+21, 18438, 15000, 197, 285, 0, 0, 0, 0, 0), -- Runecloth Pants
+(@TrainerId+21, 18441, 15000, 197, 290, 0, 0, 0, 0, 0), -- Ghostweave Pants
+(@TrainerId+21, 18442, 15000, 197, 290, 0, 0, 0, 0, 0), -- Felcloth Hood
+(@TrainerId+21, 18444, 15000, 197, 295, 0, 0, 0, 0, 0), -- Runecloth Headband
+(@TrainerId+21, 18446, 15000, 197, 300, 0, 0, 0, 0, 0), -- Wizardweave Robe
+(@TrainerId+21, 18449, 15000, 197, 300, 0, 0, 0, 0, 0), -- Runecloth Shoulders
+(@TrainerId+21, 18450, 15000, 197, 300, 0, 0, 0, 0, 0), -- Wizardweave Turban
+(@TrainerId+21, 18451, 15000, 197, 300, 0, 0, 0, 0, 0), -- Felcloth Robe
+(@TrainerId+21, 18453, 15000, 197, 300, 0, 0, 0, 0, 0), -- Felcloth Shoulders
+(@TrainerId+21, 26791, 100000, 197, 275, 12180, 0, 0, 50, 0), -- Master Tailor
+-- Master Tailor
+(@TrainerId+22, 3839, 500, 197, 125, 0, 0, 0, 0, 0), -- Bolt of Silk Cloth
+(@TrainerId+22, 3915, 25, 197, 1, 0, 0, 0, 0, 0), -- Brown Linen Shirt
+(@TrainerId+22, 18403, 10000, 197, 255, 0, 0, 0, 0, 0), -- Frostweave Tunic
+(@TrainerId+22, 18406, 10000, 197, 260, 0, 0, 0, 0, 0), -- Runecloth Robe
+(@TrainerId+22, 18407, 10000, 197, 260, 0, 0, 0, 0, 0), -- Runecloth Tunic
+(@TrainerId+22, 18409, 10000, 197, 265, 0, 0, 0, 0, 0), -- Runecloth Cloak
+(@TrainerId+22, 18410, 10000, 197, 265, 0, 0, 0, 0, 0), -- Ghostweave Belt
+(@TrainerId+22, 18411, 10000, 197, 265, 0, 0, 0, 0, 0), -- Frostweave Gloves
+(@TrainerId+22, 18413, 10000, 197, 270, 0, 0, 0, 0, 0), -- Ghostweave Gloves
+(@TrainerId+22, 18414, 10000, 197, 270, 0, 0, 0, 0, 0), -- Brightcloth Robe
+(@TrainerId+22, 18415, 10000, 197, 270, 0, 0, 0, 0, 0), -- Brightcloth Gloves
+(@TrainerId+22, 18416, 12500, 197, 275, 0, 0, 0, 0, 0), -- Ghostweave Vest
+(@TrainerId+22, 18417, 12500, 197, 275, 0, 0, 0, 0, 0), -- Runecloth Gloves
+(@TrainerId+22, 18420, 12500, 197, 275, 0, 0, 0, 0, 0), -- Brightcloth Cloak
+(@TrainerId+22, 18421, 12500, 197, 275, 0, 0, 0, 0, 0), -- Wizardweave Leggings
+(@TrainerId+22, 18423, 15000, 197, 280, 0, 0, 0, 0, 0), -- Runecloth Boots
+(@TrainerId+22, 18424, 15000, 197, 280, 0, 0, 0, 0, 0), -- Frostweave Pants
+(@TrainerId+22, 18437, 15000, 197, 285, 0, 0, 0, 0, 0), -- Felcloth Boots
+(@TrainerId+22, 18438, 15000, 197, 285, 0, 0, 0, 0, 0), -- Runecloth Pants
+(@TrainerId+22, 18441, 15000, 197, 290, 0, 0, 0, 0, 0), -- Ghostweave Pants
+(@TrainerId+22, 18442, 15000, 197, 290, 0, 0, 0, 0, 0), -- Felcloth Hood
+(@TrainerId+22, 18444, 15000, 197, 295, 0, 0, 0, 0, 0), -- Runecloth Headband
+(@TrainerId+22, 18446, 15000, 197, 300, 0, 0, 0, 0, 0), -- Wizardweave Robe
+(@TrainerId+22, 18449, 15000, 197, 300, 0, 0, 0, 0, 0), -- Runecloth Shoulders
+(@TrainerId+22, 18450, 15000, 197, 300, 0, 0, 0, 0, 0), -- Wizardweave Turban
+(@TrainerId+22, 18451, 15000, 197, 300, 0, 0, 0, 0, 0), -- Felcloth Robe
+(@TrainerId+22, 18453, 15000, 197, 300, 0, 0, 0, 0, 0), -- Felcloth Shoulders
+(@TrainerId+22, 26791, 100000, 197, 275, 12180, 0, 0, 50, 0), -- Master Tailor
+-- Expert Tailor
+(@TrainerId+23, 3839, 500, 197, 125, 0, 0, 0, 0, 0), -- Bolt of Silk Cloth
+(@TrainerId+23, 3861, 1000, 197, 185, 0, 0, 0, 0, 0), -- Long Silken Cloak
+(@TrainerId+23, 3865, 1000, 197, 175, 0, 0, 0, 0, 0), -- Bolt of Mageweave
+(@TrainerId+23, 3871, 500, 197, 170, 0, 0, 0, 0, 0), -- Formal White Shirt
+(@TrainerId+23, 3915, 25, 197, 1, 0, 0, 0, 0, 0), -- Brown Linen Shirt
+(@TrainerId+23, 3913, 5000, 197, 125, 3909, 0, 0, 20, 0), -- Expert Tailor
+(@TrainerId+23, 8483, 500, 197, 160, 0, 0, 0, 0, 0), -- White Swashbuckler's Shirt
+(@TrainerId+23, 8489, 750, 197, 175, 0, 0, 0, 0, 0), -- Red Swashbuckler's Shirt
+(@TrainerId+23, 8762, 750, 197, 160, 0, 0, 0, 0, 0), -- Silk Headband
+(@TrainerId+23, 8764, 900, 197, 170, 0, 0, 0, 0, 0), -- Earthen Vest
+(@TrainerId+23, 8766, 1000, 197, 175, 0, 0, 0, 0, 0), -- Azure Silk Belt
+(@TrainerId+23, 8770, 1000, 197, 190, 0, 0, 0, 0, 0), -- Robe of Power
+(@TrainerId+23, 8772, 1000, 197, 175, 0, 0, 0, 0, 0), -- Crimson Silk Belt
+(@TrainerId+23, 8774, 1000, 197, 180, 0, 0, 0, 0, 0), -- Green Silken Shoulders
+(@TrainerId+23, 8791, 2500, 197, 185, 0, 0, 0, 0, 0), -- Crimson Silk Vest
+(@TrainerId+23, 8799, 3000, 197, 195, 0, 0, 0, 0, 0), -- Crimson Silk Pantaloons
+(@TrainerId+23, 8804, 5000, 197, 210, 0, 0, 0, 0, 0), -- Crimson Silk Gloves
+(@TrainerId+23, 12048, 4000, 197, 205, 0, 0, 0, 0, 0), -- Black Mageweave Vest
+(@TrainerId+23, 12049, 4000, 197, 205, 0, 0, 0, 0, 0), -- Black Mageweave Leggings
+(@TrainerId+23, 12050, 4000, 197, 210, 0, 0, 0, 0, 0), -- Black Mageweave Robe
+(@TrainerId+23, 12053, 5000, 197, 215, 0, 0, 0, 0, 0), -- Black Mageweave Gloves
+(@TrainerId+23, 12061, 2500, 197, 215, 0, 0, 0, 0, 0), -- Orange Mageweave Shirt
+(@TrainerId+23, 12065, 5000, 197, 225, 0, 0, 0, 0, 0), -- Mageweave Bag
+(@TrainerId+23, 12067, 5000, 197, 225, 0, 0, 0, 0, 0), -- Dreamweave Gloves
+(@TrainerId+23, 12069, 5000, 197, 225, 0, 0, 0, 0, 0), -- Cindercloth Robe
+(@TrainerId+23, 12070, 5000, 197, 225, 0, 0, 0, 0, 0), -- Dreamweave Vest
+(@TrainerId+23, 12072, 6000, 197, 230, 0, 0, 0, 0, 0), -- Black Mageweave Headband
+(@TrainerId+23, 12073, 6000, 197, 230, 0, 0, 0, 0, 0), -- Black Mageweave Boots
+(@TrainerId+23, 12074, 6000, 197, 230, 0, 0, 0, 0, 0), -- Black Mageweave Shoulders
+(@TrainerId+23, 12077, 5000, 197, 235, 0, 0, 0, 0, 0), -- Simple Black Dress
+(@TrainerId+23, 12079, 6500, 197, 235, 0, 0, 0, 0, 0), -- Red Mageweave Bag
+(@TrainerId+23, 12088, 7500, 197, 245, 0, 0, 0, 0, 0), -- Cindercloth Boots
+(@TrainerId+23, 12092, 7500, 197, 250, 0, 0, 0, 0, 0), -- Dreamweave Circlet
+(@TrainerId+23, 12181, 50000, 197, 200, 3910, 0, 0, 35, 0), -- Artisan Tailor
+(@TrainerId+23, 18401, 10000, 197, 250, 0, 0, 0, 0, 0), -- Bolt of Runecloth
+(@TrainerId+23, 18402, 10000, 197, 255, 0, 0, 0, 0, 0), -- Runecloth Belt
+(@TrainerId+23, 18403, 10000, 197, 255, 0, 0, 0, 0, 0), -- Frostweave Tunic
+(@TrainerId+23, 18406, 10000, 197, 260, 0, 0, 0, 0, 0), -- Runecloth Robe
+(@TrainerId+23, 18407, 10000, 197, 260, 0, 0, 0, 0, 0), -- Runecloth Tunic
+(@TrainerId+23, 18409, 10000, 197, 265, 0, 0, 0, 0, 0), -- Runecloth Cloak
+(@TrainerId+23, 18410, 10000, 197, 265, 0, 0, 0, 0, 0), -- Ghostweave Belt
+(@TrainerId+23, 18411, 10000, 197, 265, 0, 0, 0, 0, 0), -- Frostweave Gloves
+(@TrainerId+23, 18413, 10000, 197, 270, 0, 0, 0, 0, 0), -- Ghostweave Gloves
+(@TrainerId+23, 18414, 10000, 197, 270, 0, 0, 0, 0, 0), -- Brightcloth Robe
+(@TrainerId+23, 18415, 10000, 197, 270, 0, 0, 0, 0, 0), -- Brightcloth Gloves
+(@TrainerId+23, 18416, 12500, 197, 275, 0, 0, 0, 0, 0), -- Ghostweave Vest
+(@TrainerId+23, 18417, 12500, 197, 275, 0, 0, 0, 0, 0), -- Runecloth Gloves
+(@TrainerId+23, 18420, 12500, 197, 275, 0, 0, 0, 0, 0), -- Brightcloth Cloak
+(@TrainerId+23, 18421, 12500, 197, 275, 0, 0, 0, 0, 0), -- Wizardweave Leggings
+(@TrainerId+23, 18423, 15000, 197, 280, 0, 0, 0, 0, 0), -- Runecloth Boots
+(@TrainerId+23, 18424, 15000, 197, 280, 0, 0, 0, 0, 0), -- Frostweave Pants
+(@TrainerId+23, 18437, 15000, 197, 285, 0, 0, 0, 0, 0), -- Felcloth Boots
+(@TrainerId+23, 18438, 15000, 197, 285, 0, 0, 0, 0, 0), -- Runecloth Pants
+(@TrainerId+23, 18441, 15000, 197, 290, 0, 0, 0, 0, 0), -- Ghostweave Pants
+(@TrainerId+23, 18442, 15000, 197, 290, 0, 0, 0, 0, 0), -- Felcloth Hood
+(@TrainerId+23, 18444, 15000, 197, 295, 0, 0, 0, 0, 0), -- Runecloth Headband
+(@TrainerId+23, 18446, 15000, 197, 300, 0, 0, 0, 0, 0), -- Wizardweave Robe
+(@TrainerId+23, 18449, 15000, 197, 300, 0, 0, 0, 0, 0), -- Runecloth Shoulders
+(@TrainerId+23, 18450, 15000, 197, 300, 0, 0, 0, 0, 0), -- Wizardweave Turban
+(@TrainerId+23, 18451, 15000, 197, 300, 0, 0, 0, 0, 0), -- Felcloth Robe
+(@TrainerId+23, 18453, 15000, 197, 300, 0, 0, 0, 0, 0), -- Felcloth Shoulders
+(@TrainerId+23, 26791, 100000, 197, 275, 12180, 0, 0, 50, 0); -- Master Tailor

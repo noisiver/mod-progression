@@ -374,3 +374,43 @@ UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+19 WHERE `Creatur
     19478, -- Fera Palerunner <First Aid Trainer>
     22477 -- Anchorite Ensham <First Aid Trainer>
 );
+UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+20 WHERE `CreatureId` IN (
+    1103, -- Eldrin <Tailoring Trainer>
+    3484, -- Kil'hala <Tailoring Trainer>
+    3523, -- Bowen Brisboise <Tailoring Trainer>
+    4193 -- Grondal Moonbreeze <Tailoring Trainer>
+);
+UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+21 WHERE `CreatureId` IN (
+    1346, -- Georgio Bolero <Tailoring Trainer>
+    4576 -- Josef Gregorian <Tailoring Trainer>
+);
+UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+22 WHERE `CreatureId` IN (
+    2399, -- Daryl Stack <Tailoring Trainer>
+    11052, -- Timothy Worthington <Tailoring Trainer>
+    11557, -- Meilosh
+    16366, -- Sempstress Ambershine <Tailoring Trainer>
+    16640, -- Keelen Sheets <Tailoring Trainer>
+    16729, -- Refik <Tailoring Trainer>
+    17487 -- Erin Kelly <Tailoring Trainer>
+);
+UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+23 WHERE `CreatureId` IN (
+    2627, -- Grarnik Goodstitch <Tailoring Trainer>
+    3004, -- Tepa <Tailoring Trainer>
+    3363, -- Magar <Tailoring Trainer>
+    3704, -- Mahani <Tailoring Trainer>
+    4159, -- Me'lynn <Tailoring Trainer>
+    5153 -- Jormund Stonebrow <Tailoring Trainer>
+);
+UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+24 WHERE `CreatureId` IN (
+    18749, -- Dalinna <Master Tailoring Trainer>
+    18772 -- Hama <Master Tailoring Trainer>
+);
+DELETE FROM `creature_default_trainer` WHERE `CreatureId` IN (1300, 1703, 2855, 11048, 11049, 11050, 11051);
+INSERT INTO `creature_default_trainer` (`CreatureId`, `TrainerId`) VALUES
+(1300, @TrainerId+20), -- Lawrence Schneider <Apprentice Tailor>
+(1703, @TrainerId+20), -- Uthrar Threx <Apprentice Tailor>
+(2855, @TrainerId+20), -- Snang <Apprentice Tailor>
+(11048, @TrainerId+20), -- Victor Ward <Apprentice Tailor>
+(11049, @TrainerId+23), -- Rhiannon Davis <Apprentice Tailor>
+(11050, @TrainerId+20), -- Trianna <Apprentice Tailor>
+(11051, @TrainerId+20); -- Vhan <Apprentice Tailor>

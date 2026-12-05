@@ -382,3 +382,28 @@ UPDATE `creature_default_trainer` SET `TrainerId` = 83 WHERE `CreatureId` IN (
     19478, -- Fera Palerunner <First Aid Trainer>
     22477 -- Anchorite Ensham <First Aid Trainer>
 );
+UPDATE `creature_default_trainer` SET `TrainerId` = 74 WHERE `CreatureId` IN (
+    1103, -- Eldrin <Tailoring Trainer>
+    1346, -- Georgio Bolero <Tailoring Trainer>
+    2399, -- Daryl Stack <Tailoring Trainer>
+    2627, -- Grarnik Goodstitch <Tailoring Trainer>
+    3004, -- Tepa <Tailoring Trainer>
+    3363, -- Magar <Tailoring Trainer>
+    3484, -- Kil'hala <Tailoring Trainer>
+    3523, -- Bowen Brisboise <Tailoring Trainer>
+    3704, -- Mahani <Tailoring Trainer>
+    4159, -- Me'lynn <Tailoring Trainer>
+    4193, -- Grondal Moonbreeze <Tailoring Trainer>
+    4576, -- Josef Gregorian <Tailoring Trainer>
+    5153, -- Jormund Stonebrow <Tailoring Trainer>
+    11052, -- Timothy Worthington <Tailoring Trainer>
+    11557, -- Meilosh
+    16366, -- Sempstress Ambershine <Tailoring Trainer>
+    16640, -- Keelen Sheets <Tailoring Trainer>
+    16729, -- Refik <Tailoring Trainer>
+    17487 -- Erin Kelly <Tailoring Trainer>
+);
+UPDATE `creature_default_trainer` SET `TrainerId` = 73 WHERE `CreatureId` IN (
+    18749, -- Dalinna <Master Tailoring Trainer>
+    18772 -- Hama <Master Tailoring Trainer>
+);

@@ -1,5 +1,5 @@
 SET @TrainerId := 200;
-DELETE FROM `trainer` WHERE `Id` BETWEEN @TrainerId+0 AND @TrainerId+19;
+DELETE FROM `trainer` WHERE `Id` BETWEEN @TrainerId+0 AND @TrainerId+24;
 INSERT INTO `trainer` (`Id`, `Type`, `Requirement`, `Greeting`, `VerifiedBuild`) VALUES
 (@TrainerId+0, 0, 1, 'Hello, warrior!  Ready for some training?', 0),
 (@TrainerId+1, 0, 1, 'Hello, warrior!  Ready for some training?', 0),
@@ -20,4 +20,9 @@ INSERT INTO `trainer` (`Id`, `Type`, `Requirement`, `Greeting`, `VerifiedBuild`)
 (@TrainerId+16, 0, 11, 'Hello, druid!  Ready for some training?', 0),
 (@TrainerId+17, 0, 11, 'Hello, druid!  Ready for some training?', 0),
 (@TrainerId+18, 2, 0, 'I can teach you how to use a fishing pole to catch fish.', 0),
-(@TrainerId+19, 2, 0, 'Here, let me show you how to bind those wounds....', 0);
+(@TrainerId+19, 2, 0, 'Here, let me show you how to bind those wounds....', 0),
+(@TrainerId+20, 2, 0, 'Greetings!  Can I teach you how to turn found cloth into cloth armor?', 0),
+(@TrainerId+21, 2, 0, 'Greetings!  Can I teach you how to turn found cloth into cloth armor?', 0),
+(@TrainerId+22, 2, 0, 'Greetings!  Can I teach you how to turn found cloth into cloth armor?', 0),
+(@TrainerId+23, 2, 0, 'Greetings!  Can I teach you how to turn found cloth into cloth armor?', 0),
+(@TrainerId+24, 2, 0, 'Greetings!  Can I teach you how to turn found cloth into cloth armor?', 0);

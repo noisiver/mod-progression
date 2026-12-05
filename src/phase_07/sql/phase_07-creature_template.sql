@@ -480,3 +480,28 @@ UPDATE `creature_template` SET `HealthModifier` = 4 WHERE `entry` IN (
 UPDATE `creature_template` SET `HealthModifier` = 15 WHERE `entry` = 11878; -- Nathanos Blightcaller <Champion of the Banshee Queen>
 UPDATE `creature_template` SET `HealthModifier` = 50 WHERE `entry` = 1284; -- Archbishop Benedictus
 UPDATE `creature_template` SET `name` = 'Broken Exile' WHERE `entry` = 11198; -- Broken Exile
+UPDATE `creature_template` SET `subname` = 'Apprentice Tailor', `npcflag` = `npcflag` & ~16 & ~64 WHERE `entry` IN (
+    1300, -- Lawrence Schneider <Apprentice Tailor>
+    1703, -- Uthrar Threx <Apprentice Tailor>
+    2855, -- Snang <Apprentice Tailor>
+    11048, -- Victor Ward <Apprentice Tailor>
+    11049, -- Rhiannon Davis <Apprentice Tailor>
+    11050, -- Trianna <Apprentice Tailor>
+    11051 -- Vhan <Apprentice Tailor>
+);
+UPDATE `creature_template` SET `subname` = 'Tailoring Trainer' WHERE `entry` IN (
+    1103, -- Eldrin <Tailoring Trainer>
+    1346, -- Georgio Bolero <Tailoring Trainer>
+    2399, -- Daryl Stack <Tailoring Trainer>
+    2627, -- Grarnik Goodstitch <Tailoring Trainer>
+    3004, -- Tepa <Tailoring Trainer>
+    3363, -- Magar <Tailoring Trainer>
+    3484, -- Kil'hala <Tailoring Trainer>
+    3523, -- Bowen Brisboise <Tailoring Trainer>
+    3704, -- Mahani <Tailoring Trainer>
+    4159, -- Me'lynn <Tailoring Trainer>
+    4193, -- Grondal Moonbreeze <Tailoring Trainer>
+    4576, -- Josef Gregorian <Tailoring Trainer>
+    5153, -- Jormund Stonebrow <Tailoring Trainer>
+    11052 -- Timothy Worthington <Tailoring Trainer>
+);

@@ -1100,3 +1100,38 @@ UPDATE `creature_template` SET `DamageModifier` = 33 WHERE `entry` = 15299; -- V
 UPDATE `creature_template` SET `name` = 'Draenei Exile' WHERE `entry` = 11198; -- Broken Exile
 UPDATE `creature_template` SET `subname` = 'Fishing Supplies', `npcflag` = `npcflag` & ~16 WHERE `entry` = 18911; -- Juno Dufrain <Master Fishing Trainer>
 UPDATE `creature_template` SET `subname` = 'Scrolls & Potions' WHERE `entry` = 2805; -- Deneb Walker <Reagents>
+UPDATE `creature_template` SET `subname` = 'Apprentice Tailor', `npcflag` = `npcflag` | 16 | 64 WHERE `entry` IN (
+    1300 -- Lawrence Schneider <Apprentice Tailor>
+);
+UPDATE `creature_template` SET `subname` = 'Journeyman Tailor', `npcflag` = `npcflag` | 16 | 64 WHERE `entry` IN (
+    1703, -- Uthrar Threx <Apprentice Tailor>
+    2855, -- Snang <Apprentice Tailor>
+    11048, -- Victor Ward <Apprentice Tailor>
+    11050, -- Trianna <Apprentice Tailor>
+    11051 -- Vhan <Apprentice Tailor>
+);
+UPDATE `creature_template` SET `subname` = 'Journeyman Tailor' WHERE `entry` IN (
+    1103, -- Eldrin <Tailoring Trainer>
+    3484, -- Kil'hala <Tailoring Trainer>
+    3523, -- Bowen Brisboise <Tailoring Trainer>
+    4193 -- Grondal Moonbreeze <Tailoring Trainer>
+);
+UPDATE `creature_template` SET `subname` = 'Artisan Tailor' WHERE `entry` IN (
+    1346, -- Georgio Bolero <Tailoring Trainer>
+    4576 -- Josef Gregorian <Tailoring Trainer>
+);
+UPDATE `creature_template` SET `subname` = 'Master Tailor' WHERE `entry` IN (
+    2399, -- Daryl Stack <Tailoring Trainer>
+    11052 -- Timothy Worthington <Tailoring Trainer>
+);
+UPDATE `creature_template` SET `subname` = 'Expert Tailor' WHERE `entry` IN (
+    2627, -- Grarnik Goodstitch <Tailoring Trainer>
+    3004, -- Tepa <Tailoring Trainer>
+    3363, -- Magar <Tailoring Trainer>
+    3704, -- Mahani <Tailoring Trainer>
+    4159, -- Me'lynn <Tailoring Trainer>
+    5153 -- Jormund Stonebrow <Tailoring Trainer>
+);
+UPDATE `creature_template` SET `subname` = 'Expert Tailor', `npcflag` = `npcflag` | 16 | 64 WHERE `entry` IN (
+    11049 -- Rhiannon Davis <Apprentice Tailor>
+);
