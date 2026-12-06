@@ -14,6 +14,8 @@ DELETE FROM `trainer_spell` WHERE `TrainerId` IN (84, 85, 86, 87, 88) AND `Spell
 DELETE FROM `trainer_spell` WHERE `TrainerId` IN (95, 96) AND `SpellId` IN (20016, 63746);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 98 AND `SpellId` IN (18249, 54083);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 99 AND `SpellId` IN (18249, 54083, 54084);
+DELETE FROM `trainer_spell` WHERE `TrainerId` = 112 AND `SpellId` IN (28903, 28905, 28910, 28914, 28916, 28917, 28925, 28936, 28938, 28948, 28950, 28953, 34069, 34590, 62941, 63743);
+DELETE FROM `trainer_spell` WHERE `TrainerId` = 113 AND `SpellId` = 63743;
 INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`, `ReqSkillRank`, `ReqAbility1`, `ReqAbility2`, `ReqAbility3`, `ReqLevel`, `VerifiedBuild`) VALUES
 (58, 16642, 10000, 164, 250, 0, 0, 0, 0, 0), -- Thorium Armor
 (58, 16643, 10000, 164, 250, 0, 0, 0, 0, 0), -- Thorium Belt
@@ -61,4 +63,21 @@ INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`
 (98, 54083, 10000, 356, 125, 7731, 0, 0, 10, 0), -- Expert Fishing
 (99, 18249, 25000, 356, 200, 7732, 0, 0, 10, 0), -- Artisan Fishing
 (99, 54083, 10000, 356, 125, 7731, 0, 0, 10, 0), -- Expert Fishing
-(99, 54084, 100000, 356, 275, 18248, 0, 0, 10, 0); -- Master Fishing
+(99, 54084, 100000, 356, 275, 18248, 0, 0, 10, 0), -- Master Fishing
+(112, 28903, 10000, 755, 300, 0, 0, 0, 0, 0), -- Teardrop Blood Garnet
+(112, 28905, 10000, 755, 305, 0, 0, 0, 0, 0), -- Bold Blood Garnet
+(112, 28910, 10000, 755, 300, 0, 0, 0, 0, 0), -- Inscribed Flame Spessarite
+(112, 28914, 10000, 755, 315, 0, 0, 0, 0, 0), -- Glinting Flame Spessarite
+(112, 28916, 10000, 755, 300, 0, 0, 0, 0, 0), -- Radiant Deep Peridot
+(112, 28917, 10000, 755, 305, 0, 0, 0, 0, 0), -- Jagged Deep Peridot
+(112, 28925, 10000, 755, 300, 0, 0, 0, 0, 0), -- Glowing Shadow Draenite
+(112, 28936, 10000, 755, 325, 0, 0, 0, 0, 0), -- Sovereign Shadow Draenite
+(112, 28938, 10000, 755, 300, 0, 0, 0, 0, 0), -- Brilliant Golden Draenite
+(112, 28948, 10000, 755, 325, 0, 0, 0, 0, 0), -- Rigid Golden Draenite
+(112, 28950, 10000, 755, 300, 0, 0, 0, 0, 0), -- Solid Azure Moonstone
+(112, 28953, 10000, 755, 305, 0, 0, 0, 0, 0), -- Sparkling Azure Moonstone
+(112, 34069, 10000, 755, 325, 0, 0, 0, 0, 0), -- Smooth Golden Draenite
+(112, 34590, 10000, 755, 305, 0, 0, 0, 0, 0), -- Bright Blood Garnet
+(112, 62941, 10000, 755, 300, 0, 0, 0, 0, 0), -- Prismatic Black Diamond
+(112, 63743, 3000, 755, 200, 0, 0, 0, 0, 0), -- Amulet of Truesight
+(113, 63743, 3000, 755, 200, 0, 0, 0, 0, 0); -- Amulet of Truesight

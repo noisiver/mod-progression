@@ -15,6 +15,8 @@ DELETE FROM `trainer_spell` WHERE `TrainerId` = 95 AND `SpellId` IN (20008, 2001
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 96 AND `SpellId` IN (20008, 20012, 20013, 20014, 20016, 20023, 20028, 63746);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 98 AND `SpellId` IN (18249, 54083);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 99 AND `SpellId` IN (18249, 54083, 54084);
+DELETE FROM `trainer_spell` WHERE `TrainerId` = 112 AND `SpellId` IN (28903, 28905, 28910, 28914, 28916, 28917, 28925, 28936, 28938, 28948, 28950, 28953, 34069, 34590, 62941, 63743);
+DELETE FROM `trainer_spell` WHERE `TrainerId` = 113 AND `SpellId` = 63743;
 DELETE FROM `trainer_spell` WHERE `TrainerId` BETWEEN @TrainerId+0 AND @TrainerId+17;
 INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`, `ReqSkillRank`, `ReqAbility1`, `ReqAbility2`, `ReqAbility3`, `ReqLevel`, `VerifiedBuild`) VALUES
 -- Warrior: Outside starting zones
