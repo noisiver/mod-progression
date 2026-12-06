@@ -8,9 +8,9 @@ UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+22 WHERE `Creatur
     3484, -- Kil'hala <Tailoring Trainer>
     3523, -- Bowen Brisboise <Tailoring Trainer>
     3704, -- Mahani <Tailoring Trainer>
-    4193 -- Grondal Moonbreeze <Tailoring Trainer>
+    4193, -- Grondal Moonbreeze <Tailoring Trainer>
     4159, -- Me'lynn <Tailoring Trainer>
-    4576 -- Josef Gregorian <Tailoring Trainer>
+    4576, -- Josef Gregorian <Tailoring Trainer>
     5153 -- Jormund Stonebrow <Tailoring Trainer>
 );
 UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+26 WHERE `CreatureId` IN (
@@ -22,10 +22,10 @@ UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+26 WHERE `Creatur
     3009, -- Bena Winterhoof <Alchemy Trainer>
     3184, -- Miao'zan <Alchemy Trainer>
     3347, -- Yelmak <Alchemy Trainer>
-    3603 -- Cyndra Kindwhisper <Alchemy Trainer>
+    3603, -- Cyndra Kindwhisper <Alchemy Trainer>
     3964, -- Kylanna <Alchemy Trainer>
     4160, -- Ainethil <Alchemy Trainer>
-    4611 -- Doctor Herbert Halsey <Alchemy Trainer>
+    4611, -- Doctor Herbert Halsey <Alchemy Trainer>
     4900, -- Alchemist Narett <Alchemy Trainer>
     5177, -- Tally Berryfizz <Alchemy Trainer>
     5499 -- Lilyssia Nightbreeze <Alchemy Trainer>
