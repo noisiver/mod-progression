@@ -9,7 +9,7 @@ DELETE FROM `trainer_spell` WHERE `TrainerId` = 62 AND `SpellId` = 32455;
 DELETE FROM `trainer_spell` WHERE `TrainerId` IN (66, 67) AND `SpellId` IN (53042, 63732);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 68 AND `SpellId` = 53042;
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 73 AND `SpellId` IN (60969, 63742);
-DELETE FROM `trainer_spell` WHERE `TrainerId` = 74 AND `SpellId` = 63742;
+DELETE FROM `trainer_spell` WHERE `TrainerId` = 74 AND `SpellId` IN (3839, 18403, 18406, 18407, 18409, 18410, 18411, 18413, 18414, 18415, 18416, 18417, 18420, 18421, 18423, 18424, 18437, 18438, 18441, 18442, 18444, 18446, 18449, 18450, 18451, 18453, 63742);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 83 AND `SpellId` IN (7929, 10840, 10847, 54254);
 DELETE FROM `trainer_spell` WHERE `TrainerId` IN (84, 85, 86, 87, 88) AND `SpellId` IN (44155, 63750);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 92 AND `SpellId` IN (12615, 19790, 19791, 19792, 19794, 19795, 19800, 19825, 23071);
