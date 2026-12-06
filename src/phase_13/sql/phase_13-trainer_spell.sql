@@ -2,13 +2,15 @@ UPDATE `trainer_spell` SET `MoneyCost` = 40000, `ReqLevel` = 20 WHERE `SpellId` 
 UPDATE `trainer_spell` SET `MoneyCost` = 500000, `ReqLevel` = 40 WHERE `SpellId` = 33391; -- Journeyman Riding
 UPDATE `trainer_spell` SET `MoneyCost` = 2500000, `ReqLevel` = 60 WHERE `SpellId` = 34090; -- Expert Riding
 SET @TrainerId := 200;
-DELETE FROM `trainer_spell` WHERE `TrainerId` BETWEEN @TrainerId+0 AND @TrainerId+19;
+DELETE FROM `trainer_spell` WHERE `TrainerId` BETWEEN @TrainerId+0 AND @TrainerId+17;
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 58 AND `SpellId` IN (16642, 16643, 16644, 16652, 16653, 16662, 16969, 16971);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 60 AND `SpellId` IN (16642, 16643, 16644, 16652, 16653, 16662, 16969, 16971);
 DELETE FROM `trainer_spell` WHERE `TrainerId` IN (66, 67) AND `SpellId` IN (53042, 63732);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 68 AND `SpellId` = 53042;
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 73 AND `SpellId` IN (60969, 63742);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 74 AND `SpellId` = 63742;
+DELETE FROM `trainer_spell` WHERE `TrainerId` = 98 AND `SpellId` IN (18249, 54083);
+DELETE FROM `trainer_spell` WHERE `TrainerId` = 99 AND `SpellId` IN (18249, 54083, 54084);
 INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`, `ReqSkillRank`, `ReqAbility1`, `ReqAbility2`, `ReqAbility3`, `ReqLevel`, `VerifiedBuild`) VALUES
 (66, 53042, 10000, 171, 50, 0, 0, 0, 0, 0), -- Mixology
 (66, 63732, 2000, 171, 135, 0, 0, 0, 0, 0), -- Elixir of Minor Accuracy
@@ -33,4 +35,9 @@ INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`
 (60, 16653, 10000, 164, 280, 0, 0, 0, 0, 0), -- Thorium Helm
 (60, 16662, 12000, 164, 300, 0, 0, 0, 0, 0), -- Thorium Leggings
 (60, 16969, 15000, 164, 275, 0, 0, 0, 0, 0), -- Ornate Thorium Handaxe
-(60, 16971, 15000, 164, 280, 0, 0, 0, 0, 0); -- Huge Thorium Battleaxe
+(60, 16971, 15000, 164, 280, 0, 0, 0, 0, 0), -- Huge Thorium Battleaxe
+(98, 18249, 25000, 356, 200, 7732, 0, 0, 10, 0), -- Artisan Fishing
+(98, 54083, 10000, 356, 125, 7731, 0, 0, 10, 0), -- Expert Fishing
+(99, 18249, 25000, 356, 200, 7732, 0, 0, 10, 0), -- Artisan Fishing
+(99, 54083, 10000, 356, 125, 7731, 0, 0, 10, 0), -- Expert Fishing
+(99, 54084, 100000, 356, 275, 18248, 0, 0, 10, 0); -- Master Fishing
