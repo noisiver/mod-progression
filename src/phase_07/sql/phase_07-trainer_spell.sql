@@ -11,12 +11,6 @@ DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+10 AND `SpellId` IN (
 DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+12 AND `SpellId` IN (66, 10140, 23028, 25304, 25306, 25345, 27070, 27071, 27072, 27073, 27074, 27075, 27078, 27079, 27080, 27082, 27085, 27086, 27087, 27088, 27090, 27101, 27124, 27125, 27126, 27127, 27128, 27130, 27131, 27132, 27133, 27134, 28609, 28612, 30451, 30455, 30449, 30482, 32796, 33041, 33042, 33043, 33405, 33717, 33933, 33938, 33944, 33946, 37420, 38692, 38697, 38699, 38704, 43987, 44780, 55359);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+14 AND `SpellId` IN (5784, 11668, 25307, 25309, 25311, 27209, 27210, 27211, 27212, 27213, 27215, 27216, 27217, 27218, 27219, 27220, 27222, 27223, 27224, 27228, 27230, 27238, 27243, 27250, 27259, 27260, 27263, 27265, 28172, 28176, 28189, 28610, 29722, 29858, 29893, 30404, 30405, 30413, 30414, 30459, 30545, 30546, 30909, 30910, 32231, 59161, 59170);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+16 AND `SpellId` IN (21849, 21850, 22570, 24248, 25297, 25298, 25299, 26978, 26979, 26980, 26981, 26982, 26983, 26984, 26985, 26986, 26987, 26988, 26989, 26990, 26992, 26994, 26995, 26996, 26997, 26998, 27000, 27001, 27002, 27003, 27004, 27005, 27006, 27008, 27009, 27012, 27013, 31018, 31709, 33357, 33745, 33763, 33786, 33950, 33982, 33983, 33986, 33987, 53199, 53223, 53225, 53248);
-DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+20 AND `SpellId` IN (2399, 2401, 2406, 3757, 3813, 3839, 3843, 3845, 3848, 3850, 3852, 3855, 3859, 3861, 3865, 3866, 3871, 3912, 3913, 6521, 6690, 8467, 8483, 8489, 8758, 8760, 8762, 8764, 8766, 8770, 8772, 8774, 8791, 8799, 8804, 12048, 12049, 12050, 12053, 12061, 12065, 12067, 12069, 12070, 12072, 12073, 12074, 12077, 12079, 12088, 12092, 12181, 18401, 18402, 18403, 18406, 18407, 18409, 18410, 18411, 18413, 18414, 18415, 18416, 18417, 18420, 18421, 18423, 18424, 18437, 18438, 18441, 18442, 18444, 18446, 18449, 18450, 18451, 18453, 26791);
-DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+21 AND `SpellId` IN (3839, 3915, 12072, 12073, 12074, 12077, 12079, 12088, 12092, 12181, 18401, 18402, 18403, 18406, 18407, 18409, 18410, 18411, 18413, 18414, 18415, 18416, 18417, 18420, 18421, 18423, 18424, 18437, 18438, 18441, 18442, 18444, 18446, 18449, 18450, 18451, 18453, 26791);
-DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+22 AND `SpellId` IN (3839, 3915, 18403, 18406, 18407, 18409, 18410, 18411, 18413, 18414, 18415, 18416, 18417, 18420, 18421, 18423, 18424, 18437, 18438, 18441, 18442, 18444, 18446, 18449, 18450, 18451, 18453, 26791);
-DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+23 AND `SpellId` IN (3839, 3861, 3865, 3871, 3913, 3915, 8483, 8489, 8762, 8764, 8766, 8770, 8772, 8774, 8791, 8799, 8804, 12048, 12049, 12050, 12053, 12061, 12065, 12067, 12069, 12070, 12072, 12073, 12074, 12077, 12079, 12088, 12092, 12181, 18401, 18402, 18403, 18406, 18407, 18409, 18410, 18411, 18413, 18414, 18415, 18416, 18417, 18420, 18421, 18423, 18424, 18437, 18438, 18441, 18442, 18444, 18446, 18449, 18450, 18451, 18453, 26791);
-DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+26 AND `SpellId` IN (2337, 3450, 17552, 17553, 17555, 17556, 17557, 17572, 17573);
-DELETE FROM `trainer_spell` WHERE `TrainerId` IN (@TrainerId+20, @TrainerId+21, @TrainerId+23, @TrainerId+25, @TrainerId+27, @TrainerId+28);
 INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`, `ReqSkillRank`, `ReqAbility1`, `ReqAbility2`, `ReqAbility3`, `ReqLevel`, `VerifiedBuild`) VALUES
 -- Warrior: Outside starting zones
 (@TrainerId+0, 469, 65000, 0, 0, 0, 0, 0, 68, 0), -- Commanding Shout (Rank 1)
@@ -387,43 +381,4 @@ INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`
 (@TrainerId+16, 53199, 10000, 0, 0, 48505, 0, 0, 70, 0), -- Starfall (Rank 2)
 (@TrainerId+16, 53223, 600, 0, 0, 50516, 0, 0, 60, 0), -- Typhoon (Rank 2)
 (@TrainerId+16, 53225, 1700, 0, 0, 53223, 0, 0, 70, 0), -- Typhoon (Rank 3)
-(@TrainerId+16, 53248, 1700, 0, 0, 48438, 0, 0, 70, 0), -- Wild Growth (Rank 2)
--- Master Tailor
-(@TrainerId+22, 3839, 500, 197, 125, 0, 0, 0, 0, 0), -- Bolt of Silk Cloth
-(@TrainerId+22, 3915, 25, 197, 1, 0, 0, 0, 0, 0), -- Brown Linen Shirt
-(@TrainerId+22, 18403, 10000, 197, 255, 0, 0, 0, 0, 0), -- Frostweave Tunic
-(@TrainerId+22, 18406, 10000, 197, 260, 0, 0, 0, 0, 0), -- Runecloth Robe
-(@TrainerId+22, 18407, 10000, 197, 260, 0, 0, 0, 0, 0), -- Runecloth Tunic
-(@TrainerId+22, 18409, 10000, 197, 265, 0, 0, 0, 0, 0), -- Runecloth Cloak
-(@TrainerId+22, 18410, 10000, 197, 265, 0, 0, 0, 0, 0), -- Ghostweave Belt
-(@TrainerId+22, 18411, 10000, 197, 265, 0, 0, 0, 0, 0), -- Frostweave Gloves
-(@TrainerId+22, 18413, 10000, 197, 270, 0, 0, 0, 0, 0), -- Ghostweave Gloves
-(@TrainerId+22, 18414, 10000, 197, 270, 0, 0, 0, 0, 0), -- Brightcloth Robe
-(@TrainerId+22, 18415, 10000, 197, 270, 0, 0, 0, 0, 0), -- Brightcloth Gloves
-(@TrainerId+22, 18416, 12500, 197, 275, 0, 0, 0, 0, 0), -- Ghostweave Vest
-(@TrainerId+22, 18417, 12500, 197, 275, 0, 0, 0, 0, 0), -- Runecloth Gloves
-(@TrainerId+22, 18420, 12500, 197, 275, 0, 0, 0, 0, 0), -- Brightcloth Cloak
-(@TrainerId+22, 18421, 12500, 197, 275, 0, 0, 0, 0, 0), -- Wizardweave Leggings
-(@TrainerId+22, 18423, 15000, 197, 280, 0, 0, 0, 0, 0), -- Runecloth Boots
-(@TrainerId+22, 18424, 15000, 197, 280, 0, 0, 0, 0, 0), -- Frostweave Pants
-(@TrainerId+22, 18437, 15000, 197, 285, 0, 0, 0, 0, 0), -- Felcloth Boots
-(@TrainerId+22, 18438, 15000, 197, 285, 0, 0, 0, 0, 0), -- Runecloth Pants
-(@TrainerId+22, 18441, 15000, 197, 290, 0, 0, 0, 0, 0), -- Ghostweave Pants
-(@TrainerId+22, 18442, 15000, 197, 290, 0, 0, 0, 0, 0), -- Felcloth Hood
-(@TrainerId+22, 18444, 15000, 197, 295, 0, 0, 0, 0, 0), -- Runecloth Headband
-(@TrainerId+22, 18446, 15000, 197, 300, 0, 0, 0, 0, 0), -- Wizardweave Robe
-(@TrainerId+22, 18449, 15000, 197, 300, 0, 0, 0, 0, 0), -- Runecloth Shoulders
-(@TrainerId+22, 18450, 15000, 197, 300, 0, 0, 0, 0, 0), -- Wizardweave Turban
-(@TrainerId+22, 18451, 15000, 197, 300, 0, 0, 0, 0, 0), -- Felcloth Robe
-(@TrainerId+22, 18453, 15000, 197, 300, 0, 0, 0, 0, 0), -- Felcloth Shoulders
-(@TrainerId+22, 26791, 100000, 197, 275, 12180, 0, 0, 50, 0), -- Master Tailor
--- Master Alchemist
-(@TrainerId+26, 2337, 1000, 171, 55, 0, 0, 0, 0, 0), -- Lesser Healing Potion
-(@TrainerId+26, 3450, 6000, 171, 175, 0, 0, 0, 0, 0), -- Elixir of Fortitude
-(@TrainerId+26, 17552, 15000, 171, 255, 0, 0, 0, 0, 0), -- Mighty Rage Potion
-(@TrainerId+26, 17553, 15000, 171, 260, 0, 0, 0, 0, 0), -- Superior Mana Potion
-(@TrainerId+26, 17555, 15000, 171, 270, 0, 0, 0, 0, 0), -- Elixir of the Sages
-(@TrainerId+26, 17556, 20000, 171, 275, 0, 0, 0, 0, 0), -- Major Healing Potion
-(@TrainerId+26, 17557, 20000, 171, 275, 0, 0, 0, 0, 0), -- Elixir of Brute Force
-(@TrainerId+26, 17572, 20000, 171, 285, 0, 0, 0, 0, 0), -- Purification Potion
-(@TrainerId+26, 17573, 20000, 171, 285, 0, 0, 0, 0, 0); -- Greater Arcane Elixir
+(@TrainerId+16, 53248, 1700, 0, 0, 48438, 0, 0, 70, 0); -- Wild Growth (Rank 2)
