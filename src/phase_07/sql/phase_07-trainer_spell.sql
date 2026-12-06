@@ -11,6 +11,8 @@ DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+10 AND `SpellId` IN (
 DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+12 AND `SpellId` IN (66, 10140, 23028, 25304, 25306, 25345, 27070, 27071, 27072, 27073, 27074, 27075, 27078, 27079, 27080, 27082, 27085, 27086, 27087, 27088, 27090, 27101, 27124, 27125, 27126, 27127, 27128, 27130, 27131, 27132, 27133, 27134, 28609, 28612, 30451, 30455, 30449, 30482, 32796, 33041, 33042, 33043, 33405, 33717, 33933, 33938, 33944, 33946, 37420, 38692, 38697, 38699, 38704, 43987, 44780, 55359);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+14 AND `SpellId` IN (5784, 11668, 25307, 25309, 25311, 27209, 27210, 27211, 27212, 27213, 27215, 27216, 27217, 27218, 27219, 27220, 27222, 27223, 27224, 27228, 27230, 27238, 27243, 27250, 27259, 27260, 27263, 27265, 28172, 28176, 28189, 28610, 29722, 29858, 29893, 30404, 30405, 30413, 30414, 30459, 30545, 30546, 30909, 30910, 32231, 59161, 59170);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+16 AND `SpellId` IN (21849, 21850, 22570, 24248, 25297, 25298, 25299, 26978, 26979, 26980, 26981, 26982, 26983, 26984, 26985, 26986, 26987, 26988, 26989, 26990, 26992, 26994, 26995, 26996, 26997, 26998, 27000, 27001, 27002, 27003, 27004, 27005, 27006, 27008, 27009, 27012, 27013, 31018, 31709, 33357, 33745, 33763, 33786, 33950, 33982, 33983, 33986, 33987, 53199, 53223, 53225, 53248);
+DELETE FROM `trainer_spell` WHERE `TrainerId` = 95 AND `SpellId` IN (20008, 20012, 20013, 20014, 20023, 20028, 27899, 27905, 27944, 27957, 27961, 28027, 28028, 32664, 33990, 33991, 33993, 33995, 33996, 34001, 34002, 34004, 42613, 42615, 44383);
+DELETE FROM `trainer_spell` WHERE `TrainerId` = 96 AND `SpellId` IN (20008, 20012, 20013, 20014, 20023, 20028);
 INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`, `ReqSkillRank`, `ReqAbility1`, `ReqAbility2`, `ReqAbility3`, `ReqLevel`, `VerifiedBuild`) VALUES
 -- Warrior: Outside starting zones
 (@TrainerId+0, 469, 65000, 0, 0, 0, 0, 0, 68, 0), -- Commanding Shout (Rank 1)
@@ -381,4 +383,35 @@ INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`
 (@TrainerId+16, 53199, 10000, 0, 0, 48505, 0, 0, 70, 0), -- Starfall (Rank 2)
 (@TrainerId+16, 53223, 600, 0, 0, 50516, 0, 0, 60, 0), -- Typhoon (Rank 2)
 (@TrainerId+16, 53225, 1700, 0, 0, 53223, 0, 0, 70, 0), -- Typhoon (Rank 3)
-(@TrainerId+16, 53248, 1700, 0, 0, 48438, 0, 0, 70, 0); -- Wild Growth (Rank 2)
+(@TrainerId+16, 53248, 1700, 0, 0, 48438, 0, 0, 70, 0), -- Wild Growth (Rank 2)
+(95, 20008, 10000, 333, 255, 0, 0, 0, 0, 0), -- Enchant Bracer - Greater Intellect
+(95, 20012, 10000, 333, 270, 0, 0, 0, 0, 0), -- Enchant Gloves - Greater Agility
+(95, 20013, 20000, 333, 295, 0, 0, 0, 0, 0), -- Enchant Gloves - Greater Strength
+(95, 20014, 10000, 333, 265, 0, 0, 0, 0, 0), -- Enchant Cloak - Greater Resistance
+(95, 20023, 20000, 333, 295, 0, 0, 0, 0, 0), -- Enchant Boots - Greater Agility
+(95, 20028, 15000, 333, 290, 0, 0, 0, 0, 0), -- Enchant Chest - Major Mana
+(95, 27899, 15000, 333, 305, 0, 0, 0, 0, 0), -- Enchant Bracer - Brawn
+(95, 27905, 15000, 333, 315, 0, 0, 0, 0, 0), -- Enchant Bracer - Stats
+(95, 27944, 15000, 333, 310, 0, 0, 0, 0, 0), -- Enchant Shield - Tough Shield
+(95, 27957, 17500, 333, 315, 0, 0, 0, 0, 0), -- Enchant Chest - Exceptional Health
+(95, 27961, 15000, 333, 310, 0, 0, 0, 0, 0), -- Enchant Cloak - Major Armor
+(95, 28027, 40000, 333, 325, 0, 0, 0, 0, 0), -- Prismatic Sphere
+(95, 28028, 80000, 333, 350, 0, 0, 0, 0, 0), -- Void Sphere
+(95, 32664, 10000, 333, 300, 0, 0, 0, 0, 0), -- Runed Fel Iron Rod
+(95, 33990, 20000, 333, 320, 0, 0, 0, 0, 0), -- Enchant Chest - Major Spirit
+(95, 33991, 12500, 333, 300, 0, 0, 0, 0, 0), -- Enchant Chest - Restore Mana Prime
+(95, 33993, 15000, 333, 305, 0, 0, 0, 0, 0), -- Enchant Gloves - Blasting
+(95, 33995, 25000, 333, 340, 0, 0, 0, 0, 0), -- Enchant Gloves - Major Strength
+(95, 33996, 15000, 333, 310, 0, 0, 0, 0, 0), -- Enchant Gloves - Assault
+(95, 34001, 15000, 333, 305, 0, 0, 0, 0, 0), -- Enchant Bracer - Major Intellect
+(95, 34002, 15000, 333, 300, 0, 0, 0, 0, 0), -- Enchant Bracer - Assault
+(95, 34004, 15000, 333, 310, 0, 0, 0, 0, 0), -- Enchant Cloak - Greater Agility
+(95, 42613, 1000, 333, 300, 0, 0, 0, 0, 0), -- Nexus Transformation
+(95, 42615, 40000, 333, 335, 0, 0, 0, 0, 0), -- Small Prismatic Shard
+(95, 44383, 30000, 333, 330, 0, 0, 0, 0, 0), -- Enchant Shield - Resilience
+(96, 20008, 10000, 333, 255, 0, 0, 0, 0, 0), -- Enchant Bracer - Greater Intellect
+(96, 20012, 10000, 333, 270, 0, 0, 0, 0, 0), -- Enchant Gloves - Greater Agility
+(96, 20013, 20000, 333, 295, 0, 0, 0, 0, 0), -- Enchant Gloves - Greater Strength
+(96, 20014, 10000, 333, 265, 0, 0, 0, 0, 0), -- Enchant Cloak - Greater Resistance
+(96, 20023, 20000, 333, 295, 0, 0, 0, 0, 0), -- Enchant Boots - Greater Agility
+(96, 20028, 15000, 333, 290, 0, 0, 0, 0, 0); -- Enchant Chest - Major Mana
