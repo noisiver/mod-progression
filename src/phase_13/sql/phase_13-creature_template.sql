@@ -631,3 +631,7 @@ UPDATE `creature_template` SET `DamageModifier` = 21.45 WHERE `entry` = 15299; -
 UPDATE `creature_template` SET `DamageModifier` = 23.2 WHERE `entry` = 15312; -- Obsidian Nullifier
 UPDATE `creature_template` SET `subname` = 'Fishing Supplies', `npcflag` = `npcflag` | 16 WHERE `entry` = 18911; -- Juno Dufrain <Master Fishing Trainer>
 UPDATE `creature_template` SET `subname` = 'Reagents' WHERE `entry` = 2805; -- Deneb Walker <Reagents>
+UPDATE `creature_template` SET `npcflag` = `npcflag` | 16 | 64 WHERE `entry` IN (
+    18990, -- Burko <Medic>
+    18991 -- Aresella <Medic>
+);

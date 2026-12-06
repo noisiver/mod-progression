@@ -1430,6 +1430,7 @@ DELETE FROM `npc_vendor` WHERE `entry` = 32172 AND `item` IN ( -- Harold Winston
 DELETE FROM `npc_vendor` WHERE `entry` = 28721 AND `item` = 43597; -- Tiffany Cartier <Jewelcrafting Supplies>, Design: Titanium Frostguard Ring
 DELETE FROM `npc_vendor` WHERE `entry` = 2626 AND `item` = 16083;
 DELETE FROM `npc_vendor` WHERE `entry` IN (2805, 13476) AND `item` IN (16084, 16112, 16113);
+DELETE FROM `npc_vendor` WHERE `entry` IN (18990, 18991) AND `item` = 21992;
 INSERT INTO `npc_vendor` (`entry`, `slot`, `item`, `maxcount`, `incrtime`, `ExtendedCost`, `VerifiedBuild`) VALUES
 -- Old Man Heming <Fishing Supplies>
 (2626, 0, 16083, 0, 0, 0, 0), -- Expert Fishing - The Bass and You
@@ -1440,4 +1441,8 @@ INSERT INTO `npc_vendor` (`entry`, `slot`, `item`, `maxcount`, `incrtime`, `Exte
 -- Balai Lok'Wein <Potions, Scrolls & Reagents>
 (13476, 0, 16084, 0, 0, 0, 0), -- Expert First Aid - Under Wraps
 (13476, 0, 16112, 0, 0, 0, 0), -- Manual: Heavy Silk Bandage
-(13476, 0, 16113, 0, 0, 0, 0); -- Manual: Mageweave Bandage
+(13476, 0, 16113, 0, 0, 0, 0), -- Manual: Mageweave Bandage
+-- Burko <Medic>
+(18990, 0, 21992, 0, 0, 0, 0), -- Manual: Netherweave Bandage
+-- Aresella <Medic>
+(18991, 0, 21992, 0, 0, 0, 0); -- Manual: Netherweave Bandage

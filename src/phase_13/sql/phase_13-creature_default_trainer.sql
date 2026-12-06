@@ -325,3 +325,9 @@ UPDATE `creature_default_trainer` SET `TrainerId` = 34 WHERE `CreatureId` IN (
     3060, -- Gart Mistrunner <Druid Trainer>
     3597 -- Mardant Strongoak <Druid Trainer>
 );
+DELETE FROM `creature_default_trainer` WHERE `CreatureId` IN (18990, 18991);
+INSERT INTO `creature_default_trainer` (`CreatureId`, `TrainerId`) VALUES
+-- Burko <Medic>
+(18990, 82),
+-- Aresella <Medic>
+(18991, 82);

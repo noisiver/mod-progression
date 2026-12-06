@@ -8,7 +8,6 @@ DELETE FROM `trainer_spell` WHERE `TrainerId` IN (66, 67) AND `SpellId` IN (5304
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 68 AND `SpellId` = 53042;
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 73 AND `SpellId` IN (60969, 63742);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 74 AND `SpellId` = 63742;
-DELETE FROM `trainer_spell` WHERE `TrainerId` = 82 AND `SpellId` IN (7929, 10840, 10847, 27032, 27033, 54254, 54255);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 83 AND `SpellId` IN (7929, 10840, 10847, 54254);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 98 AND `SpellId` IN (18249, 54083);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 99 AND `SpellId` IN (18249, 54083, 54084);
