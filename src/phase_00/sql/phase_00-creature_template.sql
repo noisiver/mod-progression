@@ -1100,10 +1100,8 @@ UPDATE `creature_template` SET `DamageModifier` = 33 WHERE `entry` = 15299; -- V
 UPDATE `creature_template` SET `name` = 'Draenei Exile' WHERE `entry` = 11198; -- Broken Exile
 UPDATE `creature_template` SET `subname` = 'Fishing Supplies', `npcflag` = `npcflag` & ~16 WHERE `entry` = 18911; -- Juno Dufrain <Master Fishing Trainer>
 UPDATE `creature_template` SET `subname` = 'Scrolls & Potions' WHERE `entry` = 2805; -- Deneb Walker <Reagents>
-UPDATE `creature_template` SET `subname` = 'Apprentice Tailor', `npcflag` = `npcflag` | 16 | 64 WHERE `entry` IN (
-    1300 -- Lawrence Schneider <Apprentice Tailor>
-);
 UPDATE `creature_template` SET `subname` = 'Journeyman Tailor', `npcflag` = `npcflag` | 16 | 64 WHERE `entry` IN (
+    1300, -- Lawrence Schneider <Apprentice Tailor>
     1703, -- Uthrar Threx <Apprentice Tailor>
     2855, -- Snang <Apprentice Tailor>
     11048, -- Victor Ward <Apprentice Tailor>
