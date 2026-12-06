@@ -405,12 +405,53 @@ UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+24 WHERE `Creatur
     18749, -- Dalinna <Master Tailoring Trainer>
     18772 -- Hama <Master Tailoring Trainer>
 );
-DELETE FROM `creature_default_trainer` WHERE `CreatureId` IN (1300, 1703, 2855, 5567, 11048, 11049, 11050, 11051);
+UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+25 WHERE `CreatureId` IN (
+    1215, -- Alchemist Mallory <Alchemy Trainer>
+    1470, -- Ghak Healtouch <Alchemy Trainer>
+    2132, -- Carolai Anise <Alchemy Trainer>
+    3184, -- Miao'zan <Alchemy Trainer>
+    3603 -- Cyndra Kindwhisper <Alchemy Trainer>
+);
+UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+26 WHERE `CreatureId` IN (
+    1386, -- Rogvar <Alchemy Trainer>
+    7948, -- Kylanna Windwhisper <Alchemy Trainer>
+    16161, -- Arcanist Sheynathren <Alchemy Trainer>
+    16642, -- Camberon <Alchemy Trainer>
+    16723, -- Lucc <Alchemy Trainer>
+    17215 -- Daedal <Alchemy Trainer>
+);
+UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+27 WHERE `CreatureId` IN (
+    2391, -- Serge Hinott <Alchemy Trainer>
+    2837, -- Jaxin Chong <Alchemy Trainer>
+    3009, -- Bena Winterhoof <Alchemy Trainer>
+    3347, -- Yelmak <Alchemy Trainer>
+    3964, -- Kylanna <Alchemy Trainer>
+    4900, -- Alchemist Narett <Alchemy Trainer>
+    5177, -- Tally Berryfizz <Alchemy Trainer>
+    5499 -- Lilyssia Nightbreeze <Alchemy Trainer>
+);
+UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+28 WHERE `CreatureId` IN (
+    4160, -- Ainethil <Alchemy Trainer>
+    4611 -- Doctor Herbert Halsey <Alchemy Trainer>
+);
+UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+29 WHERE `CreatureId` IN (
+    16588, -- Apothecary Antonivich <Master Alchemy Trainer>
+    18802, -- Alchemist Gribble <Master Alchemy Trainer>
+    19052 -- Lorokeem <Master Alchemy Trainer>
+);
+DELETE FROM `creature_default_trainer` WHERE `CreatureId` IN (1246, 1300, 1703, 2855, 5500, 5567, 11041, 11042, 11044, 11046, 11047, 11048, 11049, 11050, 11051);
 INSERT INTO `creature_default_trainer` (`CreatureId`, `TrainerId`) VALUES
+(1246, @TrainerId+25), -- Vosur Brakthel <Apprentice Alchemist>
 (1300, @TrainerId+20), -- Lawrence Schneider <Apprentice Tailor>
 (1703, @TrainerId+20), -- Uthrar Threx <Apprentice Tailor>
 (2855, @TrainerId+20), -- Snang <Apprentice Tailor>
+(5500, @TrainerId+25), -- Tel'Athir <Apprentice Alchemist>
 (5567, @TrainerId+23), -- Sellandus <Apprentice Tailor>
+(11041, @TrainerId+25), -- Milla Fairancora <Apprentice Alchemist>
+(11042, @TrainerId+27), -- Sylvanna Forestmoon <Apprentice Alchemist>
+(11044, @TrainerId+25), -- Doctor Martin Felben <Apprentice Alchemist>
+(11046, @TrainerId+25), -- Whuut <Apprentice Alchemist>
+(11047, @TrainerId+25), -- Kray <Apprentice Alchemist>
 (11048, @TrainerId+20), -- Victor Ward <Apprentice Tailor>
 (11049, @TrainerId+23), -- Rhiannon Davis <Apprentice Tailor>
 (11050, @TrainerId+20), -- Trianna <Apprentice Tailor>

@@ -2,7 +2,7 @@ UPDATE `trainer_spell` SET `MoneyCost` = 900000, `ReqLevel` = 40 WHERE `SpellId`
 UPDATE `trainer_spell` SET `MoneyCost` = 9000000, `ReqLevel` = 60 WHERE `SpellId` = 33391; -- Journeyman Riding
 UPDATE `trainer_spell` SET `MoneyCost` = 8000000, `ReqLevel` = 70 WHERE `SpellId` = 34090; -- Expert Riding
 SET @TrainerId := 200;
-DELETE FROM `trainer_spell` WHERE `TrainerId` BETWEEN @TrainerId+0 AND @TrainerId+24;
+DELETE FROM `trainer_spell` WHERE `TrainerId` BETWEEN @TrainerId+0 AND @TrainerId+29;
 INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`, `ReqSkillRank`, `ReqAbility1`, `ReqAbility2`, `ReqAbility3`, `ReqLevel`, `VerifiedBuild`) VALUES
 -- Warrior: Outside starting zones
 (@TrainerId+0, 72, 1000, 0, 0, 0, 0, 0, 12, 0), -- Shield Bash
@@ -1486,4 +1486,147 @@ INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`
 (@TrainerId+24, 26771, 20000, 197, 325, 0, 0, 0, 0, 0), -- Netherweave Pants
 (@TrainerId+24, 26772, 20000, 197, 335, 0, 0, 0, 0, 0), -- Netherweave Boots
 (@TrainerId+24, 26791, 100000, 197, 275, 12180, 0, 0, 50, 0), -- Master Tailor
-(@TrainerId+24, 31460, 20000, 197, 300, 0, 0, 0, 0, 0); -- Netherweave Net
+(@TrainerId+24, 31460, 20000, 197, 300, 0, 0, 0, 0, 0), -- Netherweave Net
+-- Journeyman Alchemist
+(@TrainerId+25, 2275, 10, 0, 0, 0, 0, 0, 5, 0), -- Apprentice Alchemist
+(@TrainerId+25, 2331, 100, 171, 25, 0, 0, 0, 0, 0), -- Minor Mana Potion
+(@TrainerId+25, 2332, 150, 171, 40, 0, 0, 0, 0, 0), -- Minor Rejuvenation Potion
+(@TrainerId+25, 2334, 250, 171, 50, 0, 0, 0, 0, 0), -- Elixir of Minor Fortitude
+(@TrainerId+25, 2337, 1000, 171, 55, 0, 0, 0, 0, 0), -- Lesser Healing Potion
+(@TrainerId+25, 3171, 500, 171, 90, 0, 0, 0, 0, 0), -- Elixir of Wisdom
+(@TrainerId+25, 3173, 1500, 171, 120, 0, 0, 0, 0, 0), -- Lesser Mana Potion
+(@TrainerId+25, 3177, 2000, 171, 130, 0, 0, 0, 0, 0), -- Elixir of Defense
+(@TrainerId+25, 3447, 4000, 171, 110, 0, 0, 0, 0, 0), -- Healing Potion
+(@TrainerId+25, 7179, 450, 171, 90, 0, 0, 0, 0, 0), -- Elixir of Water Breathing
+(@TrainerId+25, 7836, 250, 171, 80, 0, 0, 0, 0, 0), -- Blackmouth Oil
+(@TrainerId+25, 7837, 1000, 171, 130, 0, 0, 0, 0, 0), -- Fire Oil
+(@TrainerId+25, 7841, 1000, 171, 100, 0, 0, 0, 0, 0), -- Swim Speed Potion
+(@TrainerId+25, 7845, 3000, 171, 140, 0, 0, 0, 0, 0), -- Elixir of Firepower
+-- Master Alchemist
+(@TrainerId+26, 2275, 10, 0, 0, 0, 0, 0, 5, 0), -- Apprentice Alchemist
+(@TrainerId+26, 2280, 500, 171, 50, 2259, 0, 0, 10, 0), -- Journeyman Alchemist
+(@TrainerId+26, 2331, 100, 171, 25, 0, 0, 0, 0, 0), -- Minor Mana Potion
+(@TrainerId+26, 2332, 150, 171, 40, 0, 0, 0, 0, 0), -- Minor Rejuvenation Potion
+(@TrainerId+26, 2334, 250, 171, 50, 0, 0, 0, 0, 0), -- Elixir of Minor Fortitude
+(@TrainerId+26, 3171, 500, 171, 90, 0, 0, 0, 0, 0), -- Elixir of Wisdom
+(@TrainerId+26, 3173, 1500, 171, 120, 0, 0, 0, 0, 0), -- Lesser Mana Potion
+(@TrainerId+26, 3177, 2000, 171, 130, 0, 0, 0, 0, 0), -- Elixir of Defense
+(@TrainerId+26, 3447, 4000, 171, 110, 0, 0, 0, 0, 0), -- Healing Potion
+(@TrainerId+26, 3448, 5000, 171, 165, 0, 0, 0, 0, 0), -- Lesser Invisibility Potion
+(@TrainerId+26, 3452, 5000, 171, 160, 0, 0, 0, 0, 0), -- Mana Potion
+(@TrainerId+26, 3465, 5000, 171, 125, 3101, 0, 0, 20, 0), -- Expert Alchemist
+(@TrainerId+26, 7179, 450, 171, 90, 0, 0, 0, 0, 0), -- Elixir of Water Breathing
+(@TrainerId+26, 7181, 5000, 171, 155, 0, 0, 0, 0, 0), -- Greater Healing Potion
+(@TrainerId+26, 7836, 250, 171, 80, 0, 0, 0, 0, 0), -- Blackmouth Oil
+(@TrainerId+26, 7837, 1000, 171, 130, 0, 0, 0, 0, 0), -- Fire Oil
+(@TrainerId+26, 7841, 1000, 171, 100, 0, 0, 0, 0, 0), -- Swim Speed Potion
+(@TrainerId+26, 7845, 3000, 171, 140, 0, 0, 0, 0, 0), -- Elixir of Firepower
+(@TrainerId+26, 11449, 6500, 171, 185, 0, 0, 0, 0, 0), -- Elixir of Agility
+(@TrainerId+26, 11450, 7500, 171, 195, 0, 0, 0, 0, 0), -- Elixir of Greater Defense
+(@TrainerId+26, 11451, 8000, 171, 205, 0, 0, 0, 0, 0), -- Oil of Immolation
+(@TrainerId+26, 11448, 9000, 171, 205, 0, 0, 0, 0, 0), -- Greater Mana Potion
+(@TrainerId+26, 11457, 10000, 171, 215, 0, 0, 0, 0, 0), -- Superior Healing Potion
+(@TrainerId+26, 11460, 5000, 171, 230, 0, 0, 0, 0, 0), -- Elixir of Detect Undead
+(@TrainerId+26, 11461, 10000, 171, 235, 0, 0, 0, 0, 0), -- Arcane Elixir
+(@TrainerId+26, 11465, 12000, 171, 235, 0, 0, 0, 0, 0), -- Elixir of Greater Intellect
+(@TrainerId+26, 11467, 12000, 171, 240, 0, 0, 0, 0, 0), -- Elixir of Greater Agility
+(@TrainerId+26, 11478, 14000, 171, 250, 0, 0, 0, 0, 0), -- Elixir of Detect Demon
+(@TrainerId+26, 11612, 50000, 171, 200, 3464, 0, 0, 35, 0), -- Artisan Alchemist
+(@TrainerId+26, 12609, 8000, 171, 200, 0, 0, 0, 0, 0), -- Catseye Elixir
+(@TrainerId+26, 15833, 10000, 171, 230, 0, 0, 0, 0, 0), -- Dreamless Sleep Potion
+(@TrainerId+26, 17551, 15000, 171, 250, 0, 0, 0, 0, 0), -- Stonescale Oil
+(@TrainerId+26, 22808, 10000, 171, 215, 0, 0, 0, 0, 0), -- Elixir of Greater Water Breathing
+-- Expert Alchemist
+(@TrainerId+27, 2275, 10, 0, 0, 0, 0, 0, 5, 0), -- Apprentice Alchemist
+(@TrainerId+27, 2280, 500, 171, 50, 2259, 0, 0, 10, 0), -- Journeyman Alchemist
+(@TrainerId+27, 2331, 100, 171, 25, 0, 0, 0, 0, 0), -- Minor Mana Potion
+(@TrainerId+27, 2332, 150, 171, 40, 0, 0, 0, 0, 0), -- Minor Rejuvenation Potion
+(@TrainerId+27, 2334, 250, 171, 50, 0, 0, 0, 0, 0), -- Elixir of Minor Fortitude
+(@TrainerId+27, 2337, 1000, 171, 55, 0, 0, 0, 0, 0), -- Lesser Healing Potion
+(@TrainerId+27, 3171, 500, 171, 90, 0, 0, 0, 0, 0), -- Elixir of Wisdom
+(@TrainerId+27, 3173, 1500, 171, 120, 0, 0, 0, 0, 0), -- Lesser Mana Potion
+(@TrainerId+27, 3177, 2000, 171, 130, 0, 0, 0, 0, 0), -- Elixir of Defense
+(@TrainerId+27, 3447, 4000, 171, 110, 0, 0, 0, 0, 0), -- Healing Potion
+(@TrainerId+27, 7179, 450, 171, 90, 0, 0, 0, 0, 0), -- Elixir of Water Breathing
+(@TrainerId+27, 7836, 250, 171, 80, 0, 0, 0, 0, 0), -- Blackmouth Oil
+(@TrainerId+27, 7837, 1000, 171, 130, 0, 0, 0, 0, 0), -- Fire Oil
+(@TrainerId+27, 7841, 1000, 171, 100, 0, 0, 0, 0, 0), -- Swim Speed Potion
+(@TrainerId+27, 7845, 3000, 171, 140, 0, 0, 0, 0, 0), -- Elixir of Firepower
+-- Artisan Alchemist
+(@TrainerId+28, 2275, 10, 0, 0, 0, 0, 0, 5, 0), -- Apprentice Alchemist
+(@TrainerId+28, 2280, 500, 171, 50, 2259, 0, 0, 10, 0), -- Journeyman Alchemist
+(@TrainerId+28, 2331, 100, 171, 25, 0, 0, 0, 0, 0), -- Minor Mana Potion
+(@TrainerId+28, 2332, 150, 171, 40, 0, 0, 0, 0, 0), -- Minor Rejuvenation Potion
+(@TrainerId+28, 2334, 250, 171, 50, 0, 0, 0, 0, 0), -- Elixir of Minor Fortitude
+(@TrainerId+28, 3171, 500, 171, 90, 0, 0, 0, 0, 0), -- Elixir of Wisdom
+(@TrainerId+28, 3173, 1500, 171, 120, 0, 0, 0, 0, 0), -- Lesser Mana Potion
+(@TrainerId+28, 3177, 2000, 171, 130, 0, 0, 0, 0, 0), -- Elixir of Defense
+(@TrainerId+28, 3447, 4000, 171, 110, 0, 0, 0, 0, 0), -- Healing Potion
+(@TrainerId+28, 3448, 5000, 171, 165, 0, 0, 0, 0, 0), -- Lesser Invisibility Potion
+(@TrainerId+28, 3452, 5000, 171, 160, 0, 0, 0, 0, 0), -- Mana Potion
+(@TrainerId+28, 3465, 5000, 171, 125, 3101, 0, 0, 20, 0), -- Expert Alchemist
+(@TrainerId+28, 7179, 450, 171, 90, 0, 0, 0, 0, 0), -- Elixir of Water Breathing
+(@TrainerId+28, 7181, 5000, 171, 155, 0, 0, 0, 0, 0), -- Greater Healing Potion
+(@TrainerId+28, 7836, 250, 171, 80, 0, 0, 0, 0, 0), -- Blackmouth Oil
+(@TrainerId+28, 7837, 1000, 171, 130, 0, 0, 0, 0, 0), -- Fire Oil
+(@TrainerId+28, 7841, 1000, 171, 100, 0, 0, 0, 0, 0), -- Swim Speed Potion
+(@TrainerId+28, 7845, 3000, 171, 140, 0, 0, 0, 0, 0), -- Elixir of Firepower
+(@TrainerId+28, 11449, 6500, 171, 185, 0, 0, 0, 0, 0), -- Elixir of Agility
+(@TrainerId+28, 11450, 7500, 171, 195, 0, 0, 0, 0, 0), -- Elixir of Greater Defense
+(@TrainerId+28, 12609, 8000, 171, 200, 0, 0, 0, 0, 0), -- Catseye Elixir
+-- Grand Master Alchemist
+(@TrainerId+29, 2275, 10, 0, 0, 0, 0, 0, 5, 0), -- Apprentice Alchemist
+(@TrainerId+29, 2280, 500, 171, 50, 2259, 0, 0, 10, 0), -- Journeyman Alchemist
+(@TrainerId+29, 2331, 100, 171, 25, 0, 0, 0, 0, 0), -- Minor Mana Potion
+(@TrainerId+29, 2332, 150, 171, 40, 0, 0, 0, 0, 0), -- Minor Rejuvenation Potion
+(@TrainerId+29, 2334, 250, 171, 50, 0, 0, 0, 0, 0), -- Elixir of Minor Fortitude
+(@TrainerId+29, 2337, 1000, 171, 55, 0, 0, 0, 0, 0), -- Lesser Healing Potion
+(@TrainerId+29, 3171, 500, 171, 90, 0, 0, 0, 0, 0), -- Elixir of Wisdom
+(@TrainerId+29, 3173, 1500, 171, 120, 0, 0, 0, 0, 0), -- Lesser Mana Potion
+(@TrainerId+29, 3177, 2000, 171, 130, 0, 0, 0, 0, 0), -- Elixir of Defense
+(@TrainerId+29, 3447, 4000, 171, 110, 0, 0, 0, 0, 0), -- Healing Potion
+(@TrainerId+29, 3448, 5000, 171, 165, 0, 0, 0, 0, 0), -- Lesser Invisibility Potion
+(@TrainerId+29, 3450, 6000, 171, 175, 0, 0, 0, 0, 0), -- Elixir of Fortitude
+(@TrainerId+29, 3452, 5000, 171, 160, 0, 0, 0, 0, 0), -- Mana Potion
+(@TrainerId+29, 3465, 5000, 171, 125, 3101, 0, 0, 20, 0), -- Expert Alchemist
+(@TrainerId+29, 7179, 450, 171, 90, 0, 0, 0, 0, 0), -- Elixir of Water Breathing
+(@TrainerId+29, 7181, 5000, 171, 155, 0, 0, 0, 0, 0), -- Greater Healing Potion
+(@TrainerId+29, 7836, 250, 171, 80, 0, 0, 0, 0, 0), -- Blackmouth Oil
+(@TrainerId+29, 7837, 1000, 171, 130, 0, 0, 0, 0, 0), -- Fire Oil
+(@TrainerId+29, 7841, 1000, 171, 100, 0, 0, 0, 0, 0), -- Swim Speed Potion
+(@TrainerId+29, 7845, 3000, 171, 140, 0, 0, 0, 0, 0), -- Elixir of Firepower
+(@TrainerId+29, 11448, 9000, 171, 205, 0, 0, 0, 0, 0), -- Greater Mana Potion
+(@TrainerId+29, 11449, 6500, 171, 185, 0, 0, 0, 0, 0), -- Elixir of Agility
+(@TrainerId+29, 11450, 7500, 171, 195, 0, 0, 0, 0, 0), -- Elixir of Greater Defense
+(@TrainerId+29, 11451, 8000, 171, 205, 0, 0, 0, 0, 0), -- Oil of Immolation
+(@TrainerId+29, 11457, 10000, 171, 215, 0, 0, 0, 0, 0), -- Superior Healing Potion
+(@TrainerId+29, 11460, 5000, 171, 230, 0, 0, 0, 0, 0), -- Elixir of Detect Undead
+(@TrainerId+29, 11461, 10000, 171, 235, 0, 0, 0, 0, 0), -- Arcane Elixir
+(@TrainerId+29, 11465, 12000, 171, 235, 0, 0, 0, 0, 0), -- Elixir of Greater Intellect
+(@TrainerId+29, 11467, 12000, 171, 240, 0, 0, 0, 0, 0), -- Elixir of Greater Agility
+(@TrainerId+29, 11478, 14000, 171, 250, 0, 0, 0, 0, 0), -- Elixir of Detect Demon
+(@TrainerId+29, 11612, 50000, 171, 200, 3464, 0, 0, 35, 0), -- Artisan Alchemist
+(@TrainerId+29, 12609, 8000, 171, 200, 0, 0, 0, 0, 0), -- Catseye Elixir
+(@TrainerId+29, 15833, 10000, 171, 230, 0, 0, 0, 0, 0), -- Dreamless Sleep Potion
+(@TrainerId+29, 17551, 15000, 171, 250, 0, 0, 0, 0, 0), -- Stonescale Oil
+(@TrainerId+29, 17552, 15000, 171, 255, 0, 0, 0, 0, 0), -- Mighty Rage Potion
+(@TrainerId+29, 17553, 15000, 171, 260, 0, 0, 0, 0, 0), -- Superior Mana Potion
+(@TrainerId+29, 17555, 15000, 171, 270, 0, 0, 0, 0, 0), -- Elixir of the Sages
+(@TrainerId+29, 17556, 20000, 171, 275, 0, 0, 0, 0, 0), -- Major Healing Potion
+(@TrainerId+29, 17557, 20000, 171, 275, 0, 0, 0, 0, 0), -- Elixir of Brute Force
+(@TrainerId+29, 17572, 20000, 171, 285, 0, 0, 0, 0, 0), -- Purification Potion
+(@TrainerId+29, 17573, 20000, 171, 285, 0, 0, 0, 0, 0), -- Greater Arcane Elixir
+(@TrainerId+29, 22808, 10000, 171, 215, 0, 0, 0, 0, 0), -- Elixir of Greater Water Breathing
+(@TrainerId+29, 28544, 25000, 171, 305, 0, 0, 0, 0, 0), -- Elixir of Major Strength
+(@TrainerId+29, 28545, 25000, 171, 310, 0, 0, 0, 0, 0), -- Elixir of Healing Power
+(@TrainerId+29, 28551, 50000, 171, 325, 0, 0, 0, 0, 0), -- Super Healing Potion
+(@TrainerId+29, 28597, 100000, 171, 275, 11611, 0, 0, 50, 0), -- Master Alchemist
+(@TrainerId+29, 33732, 20000, 171, 300, 0, 0, 0, 0, 0), -- Volatile Healing Potion
+(@TrainerId+29, 33733, 25000, 171, 310, 0, 0, 0, 0, 0), -- Unstable Mana Potion
+(@TrainerId+29, 33738, 20000, 171, 300, 0, 0, 0, 0, 0), -- Onslaught Elixir
+(@TrainerId+29, 33740, 20000, 171, 300, 0, 0, 0, 0, 0), -- Adept's Elixir
+(@TrainerId+29, 33741, 30000, 171, 315, 0, 0, 0, 0, 0), -- Elixir of Mastery
+(@TrainerId+29, 38070, 20000, 171, 325, 0, 0, 0, 0, 0), -- Mercurial Stone
+(@TrainerId+29, 39636, 25000, 171, 310, 0, 0, 0, 0, 0), -- Elixir of Major Fortitude
+(@TrainerId+29, 39638, 30000, 171, 320, 0, 0, 0, 0, 0), -- Elixir of Draenic Wisdom
+(@TrainerId+29, 45061, 30000, 171, 325, 0, 0, 0, 0, 0); -- Mad Alchemist's Potion

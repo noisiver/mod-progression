@@ -15,6 +15,8 @@ DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+20 AND `SpellId` IN (
 DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+21 AND `SpellId` IN (3839, 3915, 12072, 12073, 12074, 12077, 12079, 12088, 12092, 12181, 18401, 18402, 18403, 18406, 18407, 18409, 18410, 18411, 18413, 18414, 18415, 18416, 18417, 18420, 18421, 18423, 18424, 18437, 18438, 18441, 18442, 18444, 18446, 18449, 18450, 18451, 18453, 26791);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+22 AND `SpellId` IN (3839, 3915, 18403, 18406, 18407, 18409, 18410, 18411, 18413, 18414, 18415, 18416, 18417, 18420, 18421, 18423, 18424, 18437, 18438, 18441, 18442, 18444, 18446, 18449, 18450, 18451, 18453, 26791);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+23 AND `SpellId` IN (3839, 3861, 3865, 3871, 3913, 3915, 8483, 8489, 8762, 8764, 8766, 8770, 8772, 8774, 8791, 8799, 8804, 12048, 12049, 12050, 12053, 12061, 12065, 12067, 12069, 12070, 12072, 12073, 12074, 12077, 12079, 12088, 12092, 12181, 18401, 18402, 18403, 18406, 18407, 18409, 18410, 18411, 18413, 18414, 18415, 18416, 18417, 18420, 18421, 18423, 18424, 18437, 18438, 18441, 18442, 18444, 18446, 18449, 18450, 18451, 18453, 26791);
+DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+26 AND `SpellId` IN (2337, 3450, 17552, 17553, 17555, 17556, 17557, 17572, 17573);
+DELETE FROM `trainer_spell` WHERE `TrainerId` IN (@TrainerId+25, @TrainerId+27, @TrainerId+28);
 INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`, `ReqSkillRank`, `ReqAbility1`, `ReqAbility2`, `ReqAbility3`, `ReqLevel`, `VerifiedBuild`) VALUES
 -- Warrior: Outside starting zones
 (@TrainerId+0, 469, 65000, 0, 0, 0, 0, 0, 68, 0), -- Commanding Shout (Rank 1)
@@ -597,4 +599,14 @@ INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`
 (@TrainerId+23, 18450, 15000, 197, 300, 0, 0, 0, 0, 0), -- Wizardweave Turban
 (@TrainerId+23, 18451, 15000, 197, 300, 0, 0, 0, 0, 0), -- Felcloth Robe
 (@TrainerId+23, 18453, 15000, 197, 300, 0, 0, 0, 0, 0), -- Felcloth Shoulders
-(@TrainerId+23, 26791, 100000, 197, 275, 12180, 0, 0, 50, 0); -- Master Tailor
+(@TrainerId+23, 26791, 100000, 197, 275, 12180, 0, 0, 50, 0), -- Master Tailor
+-- Master Alchemist
+(@TrainerId+26, 2337, 1000, 171, 55, 0, 0, 0, 0, 0), -- Lesser Healing Potion
+(@TrainerId+26, 3450, 6000, 171, 175, 0, 0, 0, 0, 0), -- Elixir of Fortitude
+(@TrainerId+26, 17552, 15000, 171, 255, 0, 0, 0, 0, 0), -- Mighty Rage Potion
+(@TrainerId+26, 17553, 15000, 171, 260, 0, 0, 0, 0, 0), -- Superior Mana Potion
+(@TrainerId+26, 17555, 15000, 171, 270, 0, 0, 0, 0, 0), -- Elixir of the Sages
+(@TrainerId+26, 17556, 20000, 171, 275, 0, 0, 0, 0, 0), -- Major Healing Potion
+(@TrainerId+26, 17557, 20000, 171, 275, 0, 0, 0, 0, 0), -- Elixir of Brute Force
+(@TrainerId+26, 17572, 20000, 171, 285, 0, 0, 0, 0, 0), -- Purification Potion
+(@TrainerId+26, 17573, 20000, 171, 285, 0, 0, 0, 0, 0); -- Greater Arcane Elixir

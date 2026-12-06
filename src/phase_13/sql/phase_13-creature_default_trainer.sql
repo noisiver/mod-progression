@@ -407,3 +407,32 @@ UPDATE `creature_default_trainer` SET `TrainerId` = 73 WHERE `CreatureId` IN (
     18749, -- Dalinna <Master Tailoring Trainer>
     18772 -- Hama <Master Tailoring Trainer>
 );
+UPDATE `creature_default_trainer` SET `TrainerId` = 67 WHERE `CreatureId` IN (
+    1215, -- Alchemist Mallory <Alchemy Trainer>
+    1386, -- Rogvar <Alchemy Trainer>
+    1470, -- Ghak Healtouch <Alchemy Trainer>
+    2132, -- Carolai Anise <Alchemy Trainer>
+    2391, -- Serge Hinott <Alchemy Trainer>
+    2837, -- Jaxin Chong <Alchemy Trainer>
+    3009, -- Bena Winterhoof <Alchemy Trainer>
+    3184, -- Miao'zan <Alchemy Trainer>
+    3347, -- Yelmak <Alchemy Trainer>
+    3603, -- Cyndra Kindwhisper <Alchemy Trainer>
+    3964, -- Kylanna <Alchemy Trainer>
+    4160, -- Ainethil <Alchemy Trainer>
+    4611, -- Doctor Herbert Halsey <Alchemy Trainer>
+    4900, -- Alchemist Narett <Alchemy Trainer>
+    5177, -- Tally Berryfizz <Alchemy Trainer>
+    5499, -- Lilyssia Nightbreeze <Alchemy Trainer>
+    16161, -- Arcanist Sheynathren <Alchemy Trainer>
+    16642, -- Camberon <Alchemy Trainer>
+    16723 -- Lucc <Alchemy Trainer>
+);
+UPDATE `creature_default_trainer` SET `TrainerId` = 66 WHERE `CreatureId` IN (
+    16588, -- Apothecary Antonivich <Master Alchemy Trainer>
+    18802, -- Alchemist Gribble <Master Alchemy Trainer>
+    19052 -- Lorokeem <Master Alchemy Trainer>
+);
+UPDATE `creature_default_trainer` SET `TrainerId` = 68 WHERE `CreatureId` IN (
+    17215 -- Daedal <Alchemy Trainer>
+);
