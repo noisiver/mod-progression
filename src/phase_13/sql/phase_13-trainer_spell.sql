@@ -9,6 +9,8 @@ DELETE FROM `trainer_spell` WHERE `TrainerId` IN (66, 67) AND `SpellId` IN (5304
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 68 AND `SpellId` = 53042;
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 73 AND `SpellId` IN (60969, 63742);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 74 AND `SpellId` = 63742;
+DELETE FROM `trainer_spell` WHERE `TrainerId` = 82 AND `SpellId` IN (7929, 10840, 10847, 27032, 27033, 54254, 54255);
+DELETE FROM `trainer_spell` WHERE `TrainerId` = 83 AND `SpellId` IN (7929, 10840, 10847, 54254);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 98 AND `SpellId` IN (18249, 54083);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 99 AND `SpellId` IN (18249, 54083, 54084);
 INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`, `ReqSkillRank`, `ReqAbility1`, `ReqAbility2`, `ReqAbility3`, `ReqLevel`, `VerifiedBuild`) VALUES
@@ -40,4 +42,15 @@ INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`
 (98, 54083, 10000, 356, 125, 7731, 0, 0, 10, 0), -- Expert Fishing
 (99, 18249, 25000, 356, 200, 7732, 0, 0, 10, 0), -- Artisan Fishing
 (99, 54083, 10000, 356, 125, 7731, 0, 0, 10, 0), -- Expert Fishing
-(99, 54084, 100000, 356, 275, 18248, 0, 0, 10, 0); -- Master Fishing
+(99, 54084, 100000, 356, 275, 18248, 0, 0, 10, 0), -- Master Fishing
+(82, 7929, 5000, 129, 180, 0, 0, 0, 0, 0), -- Heavy Silk Bandage
+(82, 10840, 10000, 129, 210, 0, 0, 0, 0, 0), -- Mageweave Bandage
+(82, 10847, 25000, 129, 200, 7924, 0, 0, 35, 0), -- Artisan First Aid
+(82, 27032, 20000, 129, 300, 0, 0, 0, 0, 0), -- Netherweave Bandage
+(82, 27033, 20000, 129, 330, 0, 0, 0, 0, 0), -- Heavy Netherweave Bandage
+(82, 54254, 1000, 129, 125, 3274, 0, 0, 0, 0), -- Expert First Aid
+(82, 54255, 20000, 129, 275, 10846, 0, 0, 0, 0), -- Master First Aid
+(83, 7929, 5000, 129, 180, 0, 0, 0, 0, 0), -- Heavy Silk Bandage
+(83, 10840, 10000, 129, 210, 0, 0, 0, 0, 0), -- Mageweave Bandage
+(83, 10847, 25000, 129, 200, 7924, 0, 0, 35, 0), -- Artisan First Aid
+(83, 54254, 1000, 129, 125, 3274, 0, 0, 0, 0); -- Expert First Aid
