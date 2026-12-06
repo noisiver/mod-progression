@@ -11,6 +11,7 @@ DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+10 AND `SpellId` IN (
 DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+12 AND `SpellId` IN (66, 10140, 23028, 25304, 25306, 25345, 27070, 27071, 27072, 27073, 27074, 27075, 27078, 27079, 27080, 27082, 27085, 27086, 27087, 27088, 27090, 27101, 27124, 27125, 27126, 27127, 27128, 27130, 27131, 27132, 27133, 27134, 28609, 28612, 30451, 30455, 30449, 30482, 32796, 33041, 33042, 33043, 33405, 33717, 33933, 33938, 33944, 33946, 37420, 38692, 38697, 38699, 38704, 43987, 44780, 55359);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+14 AND `SpellId` IN (5784, 11668, 25307, 25309, 25311, 27209, 27210, 27211, 27212, 27213, 27215, 27216, 27217, 27218, 27219, 27220, 27222, 27223, 27224, 27228, 27230, 27238, 27243, 27250, 27259, 27260, 27263, 27265, 28172, 28176, 28189, 28610, 29722, 29858, 29893, 30404, 30405, 30413, 30414, 30459, 30545, 30546, 30909, 30910, 32231, 59161, 59170);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = @TrainerId+16 AND `SpellId` IN (21849, 21850, 22570, 24248, 25297, 25298, 25299, 26978, 26979, 26980, 26981, 26982, 26983, 26984, 26985, 26986, 26987, 26988, 26989, 26990, 26992, 26994, 26995, 26996, 26997, 26998, 27000, 27001, 27002, 27003, 27004, 27005, 27006, 27008, 27009, 27012, 27013, 31018, 31709, 33357, 33745, 33763, 33786, 33950, 33982, 33983, 33986, 33987, 53199, 53223, 53225, 53248);
+DELETE FROM `trainer_spell` WHERE `TrainerId` = 92 AND `SpellId` IN (12615, 19790, 19791, 19792, 19794, 19795, 19800, 19825, 23071);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 95 AND `SpellId` IN (20008, 20012, 20013, 20014, 20023, 20028, 27899, 27905, 27944, 27957, 27961, 28027, 28028, 32664, 33990, 33991, 33993, 33995, 33996, 34001, 34002, 34004, 42613, 42615, 44383);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 96 AND `SpellId` IN (20008, 20012, 20013, 20014, 20023, 20028);
 INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`, `ReqSkillRank`, `ReqAbility1`, `ReqAbility2`, `ReqAbility3`, `ReqLevel`, `VerifiedBuild`) VALUES
@@ -384,6 +385,15 @@ INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`
 (@TrainerId+16, 53223, 600, 0, 0, 50516, 0, 0, 60, 0), -- Typhoon (Rank 2)
 (@TrainerId+16, 53225, 1700, 0, 0, 53223, 0, 0, 70, 0), -- Typhoon (Rank 3)
 (@TrainerId+16, 53248, 1700, 0, 0, 48438, 0, 0, 70, 0), -- Wild Growth (Rank 2)
+(92, 12615, 2500, 202, 225, 0, 0, 0, 0, 0), -- Spellpower Goggles Xtreme
+(92, 19790, 10000, 202, 260, 0, 0, 0, 0, 0), -- Thorium Grenade
+(92, 19791, 5000, 202, 260, 0, 0, 0, 0, 0), -- Thorium Widget
+(92, 19792, 10000, 202, 260, 0, 0, 0, 0, 0), -- Thorium Rifle
+(92, 19794, 20000, 202, 270, 0, 0, 0, 0, 0), -- Spellpower Goggles Xtreme Plus
+(92, 19795, 10000, 202, 275, 0, 0, 0, 0, 0), -- Thorium Tube
+(92, 19800, 10000, 202, 285, 0, 0, 0, 0, 0), -- Thorium Shells
+(92, 19825, 20000, 202, 290, 0, 0, 0, 0, 0), -- Master Engineer's Goggles
+(92, 23071, 5000, 202, 260, 0, 0, 0, 0, 0), -- Truesilver Transformer
 (95, 20008, 10000, 333, 255, 0, 0, 0, 0, 0), -- Enchant Bracer - Greater Intellect
 (95, 20012, 10000, 333, 270, 0, 0, 0, 0, 0), -- Enchant Gloves - Greater Agility
 (95, 20013, 20000, 333, 295, 0, 0, 0, 0, 0), -- Enchant Gloves - Greater Strength

@@ -10,6 +10,7 @@ DELETE FROM `trainer_spell` WHERE `TrainerId` = 68 AND `SpellId` = 53042;
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 73 AND `SpellId` IN (60969, 63742);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 74 AND `SpellId` = 63742;
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 83 AND `SpellId` IN (7929, 10840, 10847, 54254);
+DELETE FROM `trainer_spell` WHERE `TrainerId` IN (84, 85, 86, 87, 88) AND `SpellId` IN (44155, 63750);
 DELETE FROM `trainer_spell` WHERE `TrainerId` IN (95, 96) AND `SpellId` IN (20016, 63746);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 98 AND `SpellId` IN (18249, 54083);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 99 AND `SpellId` IN (18249, 54083, 54084);
@@ -42,6 +43,16 @@ INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`
 (83, 10840, 10000, 129, 210, 0, 0, 0, 0, 0), -- Mageweave Bandage
 (83, 10847, 25000, 129, 200, 7924, 0, 0, 35, 0), -- Artisan First Aid
 (83, 54254, 1000, 129, 125, 3274, 0, 0, 0, 0), -- Expert First Aid
+(84, 44155, 50000, 202, 300, 34090, 0, 0, 60, 0), -- Flying Machine
+(84, 63750, 5000, 202, 250, 0, 0, 0, 0, 0), -- High-powered Flashlight
+(85, 44155, 50000, 202, 300, 34090, 0, 0, 60, 0), -- Flying Machine
+(85, 63750, 5000, 202, 250, 0, 0, 0, 0, 0), -- High-powered Flashlight
+(86, 44155, 50000, 202, 300, 34090, 0, 0, 60, 0), -- Flying Machine
+(86, 63750, 5000, 202, 250, 0, 0, 0, 0, 0), -- High-powered Flashlight
+(87, 44155, 50000, 202, 300, 34090, 0, 0, 60, 0), -- Flying Machine
+(87, 63750, 5000, 202, 250, 0, 0, 0, 0, 0), -- High-powered Flashlight
+(88, 44155, 50000, 202, 300, 34090, 0, 0, 60, 0), -- Flying Machine
+(88, 63750, 5000, 202, 250, 0, 0, 0, 0, 0), -- High-powered Flashlight
 (95, 20016, 15000, 333, 280, 0, 0, 0, 0, 0), -- Enchant Shield - Vitality
 (95, 63746, 5000, 333, 225, 0, 0, 0, 0, 0), -- Enchant Boots - Lesser Accuracy
 (96, 20016, 15000, 333, 280, 0, 0, 0, 0, 0), -- Enchant Shield - Vitality
