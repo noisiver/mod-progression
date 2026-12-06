@@ -1,4 +1,18 @@
 SET @TrainerId := 200;
+UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+22 WHERE `CreatureId` IN (
+    1103, -- Eldrin <Tailoring Trainer>
+    1346, -- Georgio Bolero <Tailoring Trainer>
+    2627, -- Grarnik Goodstitch <Tailoring Trainer>
+    3004, -- Tepa <Tailoring Trainer>
+    3363, -- Magar <Tailoring Trainer>
+    3484, -- Kil'hala <Tailoring Trainer>
+    3523, -- Bowen Brisboise <Tailoring Trainer>
+    3704, -- Mahani <Tailoring Trainer>
+    4193 -- Grondal Moonbreeze <Tailoring Trainer>
+    4159, -- Me'lynn <Tailoring Trainer>
+    4576 -- Josef Gregorian <Tailoring Trainer>
+    5153 -- Jormund Stonebrow <Tailoring Trainer>
+);
 UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+26 WHERE `CreatureId` IN (
     1215, -- Alchemist Mallory <Alchemy Trainer>
     1470, -- Ghak Healtouch <Alchemy Trainer>
