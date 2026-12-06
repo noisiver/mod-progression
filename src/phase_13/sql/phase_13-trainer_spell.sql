@@ -5,6 +5,7 @@ SET @TrainerId := 200;
 DELETE FROM `trainer_spell` WHERE `TrainerId` BETWEEN @TrainerId+0 AND @TrainerId+17;
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 58 AND `SpellId` IN (16642, 16643, 16644, 16652, 16653, 16662, 16969, 16971);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 60 AND `SpellId` IN (16642, 16643, 16644, 16652, 16653, 16662, 16969, 16971);
+DELETE FROM `trainer_spell` WHERE `TrainerId` = 62 AND `SpellId` = 32455;
 DELETE FROM `trainer_spell` WHERE `TrainerId` IN (66, 67) AND `SpellId` IN (53042, 63732);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 68 AND `SpellId` = 53042;
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 73 AND `SpellId` IN (60969, 63742);
@@ -33,6 +34,7 @@ INSERT INTO `trainer_spell` (`TrainerId`, `SpellId`, `MoneyCost`, `ReqSkillLine`
 (60, 16662, 12000, 164, 300, 0, 0, 0, 0, 0), -- Thorium Leggings
 (60, 16969, 15000, 164, 275, 0, 0, 0, 0, 0), -- Ornate Thorium Handaxe
 (60, 16971, 15000, 164, 280, 0, 0, 0, 0, 0), -- Huge Thorium Battleaxe
+(62, 32455, 20000, 165, 325, 0, 0, 0, 0, 0), -- Heavy Knothide Leather
 (66, 53042, 10000, 171, 50, 0, 0, 0, 0, 0), -- Mixology
 (66, 63732, 2000, 171, 135, 0, 0, 0, 0, 0), -- Elixir of Minor Accuracy
 (67, 53042, 10000, 171, 50, 0, 0, 0, 0, 0), -- Mixology
