@@ -1131,5 +1131,6 @@ UPDATE `creature_template` SET `subname` = 'Expert Tailor' WHERE `entry` IN (
     5153 -- Jormund Stonebrow <Tailoring Trainer>
 );
 UPDATE `creature_template` SET `subname` = 'Expert Tailor', `npcflag` = `npcflag` | 16 | 64 WHERE `entry` IN (
+    5567, -- Sellandus <Apprentice Tailor>
     11049 -- Rhiannon Davis <Apprentice Tailor>
 );

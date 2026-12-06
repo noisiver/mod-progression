@@ -405,11 +405,12 @@ UPDATE `creature_default_trainer` SET `TrainerId` = @TrainerId+24 WHERE `Creatur
     18749, -- Dalinna <Master Tailoring Trainer>
     18772 -- Hama <Master Tailoring Trainer>
 );
-DELETE FROM `creature_default_trainer` WHERE `CreatureId` IN (1300, 1703, 2855, 11048, 11049, 11050, 11051);
+DELETE FROM `creature_default_trainer` WHERE `CreatureId` IN (1300, 1703, 2855, 5567, 11048, 11049, 11050, 11051);
 INSERT INTO `creature_default_trainer` (`CreatureId`, `TrainerId`) VALUES
 (1300, @TrainerId+20), -- Lawrence Schneider <Apprentice Tailor>
 (1703, @TrainerId+20), -- Uthrar Threx <Apprentice Tailor>
 (2855, @TrainerId+20), -- Snang <Apprentice Tailor>
+(5567, @TrainerId+23), -- Sellandus <Apprentice Tailor>
 (11048, @TrainerId+20), -- Victor Ward <Apprentice Tailor>
 (11049, @TrainerId+23), -- Rhiannon Davis <Apprentice Tailor>
 (11050, @TrainerId+20), -- Trianna <Apprentice Tailor>
