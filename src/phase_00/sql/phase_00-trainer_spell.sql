@@ -2,8 +2,7 @@ UPDATE `trainer_spell` SET `MoneyCost` = 900000, `ReqLevel` = 40 WHERE `SpellId`
 UPDATE `trainer_spell` SET `MoneyCost` = 9000000, `ReqLevel` = 60 WHERE `SpellId` = 33391; -- Journeyman Riding
 UPDATE `trainer_spell` SET `MoneyCost` = 8000000, `ReqLevel` = 70 WHERE `SpellId` = 34090; -- Expert Riding
 SET @TrainerId := 200;
-DELETE FROM `trainer_spell` WHERE `TrainerId` = 58 AND `SpellId` IN (16642, 16643, 16644, 16652, 16653, 16662, 16969, 16971);
-DELETE FROM `trainer_spell` WHERE `TrainerId` = 60 AND `SpellId` IN (16642, 16643, 16644, 16652, 16653, 16662, 16969, 16971);
+DELETE FROM `trainer_spell` WHERE `TrainerId` IN (58, 60) AND `SpellId` IN (16642, 16643, 16644, 16652, 16653, 16662, 16969, 16971);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 61 AND `SpellId` IN (19052, 19055, 19065, 19071, 19072, 19082, 19083, 19091, 19092, 19098, 19102, 19103);
 DELETE FROM `trainer_spell` WHERE `TrainerId` = 62 AND `SpellId` = 32455;
 DELETE FROM `trainer_spell` WHERE `TrainerId` IN (66, 67) AND `SpellId` IN (53042, 63732);
