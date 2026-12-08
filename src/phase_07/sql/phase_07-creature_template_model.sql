@@ -1,11 +1,16 @@
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 19826 WHERE `CreatureID` = 1156; -- Vyrin Swiftwind
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19854 WHERE `CreatureID` = 1776; -- Magtoor
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 21015 WHERE `CreatureID` = 2888; -- Garek
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19804 WHERE `CreatureID` = 4456; -- Fiora Longears
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19805 WHERE `CreatureID` = 3465; -- Gilthares Firebough
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19846 WHERE `CreatureID` = 4198; -- Braelyn Firehand
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 19815 WHERE `CreatureID` = 5353; -- Itharius
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 19803 WHERE `CreatureID` = 5498; -- Elsharin <Mage Trainer>
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 21180 WHERE `CreatureID` = 6647; -- Magister Hawkhelm
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 21010 WHERE `CreatureID` = 7505; -- Bloodmage Drazial
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 21013 WHERE `CreatureID` = 7506; -- Bloodmage Lynnore
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19837 WHERE `CreatureID` = 7801; -- Gilveradin Sunchaser
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 19816 WHERE `CreatureID` = 8214; -- Jalinde Summerdrake
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19840 WHERE `CreatureID` = 8395; -- Sanath Lim-yo
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 21011 WHERE `CreatureID` = 9836; -- Mathredis Firestar
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 18910 WHERE `CreatureID` = 10304; -- Aurora Skycaller
@@ -13,7 +18,7 @@ UPDATE `creature_template_model` SET `CreatureDisplayID` = 19817 WHERE `Creature
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19841 WHERE `CreatureID` = 11198; -- Broken Exile
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19819 WHERE `CreatureID` = 11704; -- Kriss Goldenlight
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19851 WHERE `CreatureID` = 11874; -- Masat T'andr <Superior Leatherworker>
-DELETE FROM `creature_template_model` WHERE `CreatureID` IN (2691, 2692, 2693, 2694);
+DELETE FROM `creature_template_model` WHERE `CreatureID` IN (2691, 2692, 2693, 2694, 6198, 6199, 8563, 8564, 8565);
 INSERT INTO `creature_template_model` (`CreatureID`, `Idx`, `CreatureDisplayID`, `DisplayScale`, `Probability`, `VerifiedBuild`) VALUES
 -- Highvale Outrunner
 (2691, 0, 19809, 1, 1, 51831),
@@ -26,4 +31,19 @@ INSERT INTO `creature_template_model` (`CreatureID`, `Idx`, `CreatureDisplayID`,
 (2693, 1, 19808, 1, 1, 51831),
 -- Highvale Ranger
 (2694, 0, 19811, 1, 1, 51831),
-(2694, 1, 19812, 1, 1, 51831);
+(2694, 1, 19812, 1, 1, 51831),
+-- Blood Elf Surveyor
+(6198, 0, 18982, 1, 1, 51831),
+(6198, 1, 18983, 1, 1, 51831),
+-- Blood Elf Reclaimer
+(6199, 0, 18980, 1, 1, 51831),
+(6199, 1, 18981, 1, 1, 51831),
+-- Woodsman
+(8563, 0, 19827, 1, 1, 51831),
+(8563, 1, 19828, 1, 1, 51831),
+-- Ranger
+(8564, 0, 19822, 1, 1, 51831),
+(8564, 1, 19823, 1, 1, 12340),
+-- Pathstrider
+(8565, 0, 19820, 1, 1, 51831),
+(8565, 1, 19821, 1, 1, 12340);
