@@ -1104,3 +1104,4 @@ UPDATE `creature_template` SET `npcflag` = `npcflag` & ~16 & ~64 | 128 WHERE `en
     18990, -- Burko <Medic>
     18991 -- Aresella <Medic>
 );
+UPDATE `creature_template` SET `name` = 'Wretched Zombie' WHERE `entry` = 1502; -- Wretched Ghoul

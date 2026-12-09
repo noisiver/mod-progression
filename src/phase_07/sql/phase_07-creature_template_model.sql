@@ -1,5 +1,10 @@
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 21691 WHERE `CreatureID` = 522; -- Mor'Ladim
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19826 WHERE `CreatureID` = 1156; -- Vyrin Swiftwind
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 16228 WHERE `CreatureID` = 1490; -- Zanzil Witch Doctor
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 829 WHERE `CreatureID` = 1502; -- Wretched Ghoul
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 18931 WHERE `CreatureID` = 1752; -- Caledra Dawnbreeze
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19854 WHERE `CreatureID` = 1776; -- Magtoor
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 1006 WHERE `CreatureID` = 1778; -- Ferocious Grizzled Bear
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 21015 WHERE `CreatureID` = 2888; -- Garek
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19804 WHERE `CreatureID` = 4456; -- Fiora Longears
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19805 WHERE `CreatureID` = 3465; -- Gilthares Firebough
