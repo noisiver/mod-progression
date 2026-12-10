@@ -50,6 +50,38 @@ UPDATE `creature_template_model` SET `CreatureDisplayID` = 28248 WHERE `Creature
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 28230 WHERE `CreatureID` = 8218; -- Witherheart the Stalker
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 28230 WHERE `CreatureID` = 8219; -- Zul'arek Hatefowler
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 28281 WHERE `CreatureID` = 9237; -- War Master Voone
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28271 WHERE `CreatureID` = 9239 AND `Idx` = 0; -- Smolderthorn Mystic
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28272 WHERE `CreatureID` = 9239 AND `Idx` = 1; -- Smolderthorn Mystic
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28277 WHERE `CreatureID` = 9240 AND `Idx` = 0; -- Smolderthorn Shadow Priest
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28278 WHERE `CreatureID` = 9240 AND `Idx` = 1; -- Smolderthorn Shadow Priest
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28269 WHERE `CreatureID` = 9241 AND `Idx` = 0; -- Smolderthorn Headhunter
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28270 WHERE `CreatureID` = 9241 AND `Idx` = 1; -- Smolderthorn Headhunter
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28275 WHERE `CreatureID` = 9265 AND `Idx` = 0; -- Smolderthorn Shadow Hunter
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28276 WHERE `CreatureID` = 9265 AND `Idx` = 1; -- Smolderthorn Shadow Hunter
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28279 WHERE `CreatureID` = 9266 AND `Idx` = 0; -- Smolderthorn Witch Doctor
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28280 WHERE `CreatureID` = 9266 AND `Idx` = 1; -- Smolderthorn Witch Doctor
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28267 WHERE `CreatureID` = 9267 AND `Idx` = 0; -- Smolderthorn Axe Thrower
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28268 WHERE `CreatureID` = 9267 AND `Idx` = 1; -- Smolderthorn Axe Thrower
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28273 WHERE `CreatureID` = 9269 AND `Idx` = 0; -- Smolderthorn Seer
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28274 WHERE `CreatureID` = 9269 AND `Idx` = 1; -- Smolderthorn Seer
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28213 WHERE `CreatureID` = 10181; -- Lady Sylvanas Windrunner <Banshee Queen>
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 20925 WHERE `CreatureID` = 10182; -- Rokaro <Champion of the Horde>
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 31736 WHERE `CreatureID` = 10540; -- Vol'jin
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28233 WHERE `CreatureID` = 11388; -- Witherbark Speaker <Witherbark Troll Ambassador>
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28254 WHERE `CreatureID` = 11391; -- Vilebranch Speaker <Vilebranch Troll Ambassador>
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 29438 WHERE `CreatureID` = 12678; -- Ursangous
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28260 WHERE `CreatureID` = 14730 AND `Idx` = 2; -- Revantusk Watcher
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28261 WHERE `CreatureID` = 14730 AND `Idx` = 3; -- Revantusk Watcher
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28257 WHERE `CreatureID` = 14734 AND `Idx` = 0; -- Revantusk Drummer
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28258 WHERE `CreatureID` = 14734 AND `Idx` = 1; -- Revantusk Drummer
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28259 WHERE `CreatureID` = 14734 AND `Idx` = 2; -- Revantusk Drummer
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28265 WHERE `CreatureID` = 14738; -- Otho Moji'ko <Cooking Supplies>
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28264 WHERE `CreatureID` = 14740; -- Katoom the Angler <Fishing Trainer & Supplies>
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28263 WHERE `CreatureID` = 14741; -- Huntsman Markhor <Stable Master>
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28262 WHERE `CreatureID` = 14757; -- Elder Torntusk
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 27154 WHERE `CreatureID` = 15351; -- Alliance Brigadier General
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28420 WHERE `CreatureID` = 15580; -- Elder Ezra Wheathoof
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28266 WHERE `CreatureID` = 17598; -- Renn'az <Ammunition Vendor>
 DELETE FROM `creature_template_model` WHERE `CreatureID` IN (706, 946, 1120, 1121, 1122, 1123, 1124, 1397, 6789);
 INSERT INTO `creature_template_model` (`CreatureID`, `Idx`, `CreatureDisplayID`, `DisplayScale`, `Probability`, `VerifiedBuild`) VALUES
 -- Frostmane Troll Whelp

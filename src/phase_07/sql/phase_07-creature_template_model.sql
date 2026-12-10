@@ -32,11 +32,21 @@ UPDATE `creature_template_model` SET `CreatureDisplayID` = 19816 WHERE `Creature
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19840 WHERE `CreatureID` = 8395; -- Sanath Lim-yo
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 21011 WHERE `CreatureID` = 9836; -- Mathredis Firestar
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 18910 WHERE `CreatureID` = 10304; -- Aurora Skycaller
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 20981 WHERE `CreatureID` = 10505; -- Instructor Malicia
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 19824 WHERE `CreatureID` = 10824; -- Ranger Lord Hawkspear
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 19806 WHERE `CreatureID` = 10929; -- Haleh
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19817 WHERE `CreatureID` = 10976; -- Jeziba
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19841 WHERE `CreatureID` = 11198; -- Broken Exile
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19819 WHERE `CreatureID` = 11704; -- Kriss Goldenlight
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 19825 WHERE `CreatureID` = 11705; -- Rayan Dawnrisen
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 18908 WHERE `CreatureID` = 11706; -- Adon
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 19818 WHERE `CreatureID` = 11707; -- Joy Ar'nareth
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19851 WHERE `CreatureID` = 11874; -- Masat T'andr <Superior Leatherworker>
-DELETE FROM `creature_template_model` WHERE `CreatureID` IN (2691, 2692, 2693, 2694, 5057, 6198, 6199, 8563, 8564, 8565);
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 18981 WHERE `CreatureID` = 12457 AND `Idx` = 0; -- Blackwing Spellbinder
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 18980 WHERE `CreatureID` = 12457 AND `Idx` = 1; -- Blackwing Spellbinder
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 21012 WHERE `CreatureID` = 14327; -- Lethtendris
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 19802 WHERE `CreatureID` = 14348; -- Earthcaller Franzahl
+DELETE FROM `creature_template_model` WHERE `CreatureID` IN (2691, 2692, 2693, 2694, 5057, 6198, 6199, 8563, 8564, 8565, 12322);
 INSERT INTO `creature_template_model` (`CreatureID`, `Idx`, `CreatureDisplayID`, `DisplayScale`, `Probability`, `VerifiedBuild`) VALUES
 -- Highvale Outrunner
 (2691, 0, 19809, 1, 1, 51831),
@@ -67,4 +77,7 @@ INSERT INTO `creature_template_model` (`CreatureID`, `Idx`, `CreatureDisplayID`,
 (8564, 1, 19823, 1, 1, 12340),
 -- Pathstrider
 (8565, 0, 19820, 1, 1, 51831),
-(8565, 1, 19821, 1, 1, 12340);
+(8565, 1, 19821, 1, 1, 12340),
+-- Quel'Lithien Protector
+(12322, 0, 21016, 1, 1, 51831),
+(12322, 1, 21017, 1, 1, 51831);
