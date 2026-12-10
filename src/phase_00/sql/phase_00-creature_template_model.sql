@@ -26,7 +26,27 @@ UPDATE `creature_template_model` SET `CreatureDisplayID` = 4001 WHERE `CreatureI
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 4003 WHERE `CreatureID` = 2605; -- Zalas Witherbark <Warband Leader>
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 4033 WHERE `CreatureID` = 2606; -- Nimar the Slayer <Warband Leader>
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 1038 WHERE `CreatureID` = 2635; -- Elder Saltwater Crocolisk
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6491 WHERE `CreatureID` = 2639 AND `Idx` = 1; -- Vilebranch Axe Thrower
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6542 WHERE `CreatureID` = 2640 AND `Idx` = 1; -- Vilebranch Witch Doctor
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6497 WHERE `CreatureID` = 2641 AND `Idx` = 0; -- Vilebranch Headhunter
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6514 WHERE `CreatureID` = 2642 AND `Idx` = 0; -- Vilebranch Shadowcaster
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6493 WHERE `CreatureID` = 2643 AND `Idx` = 0; -- Vilebranch Berserker
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6510 WHERE `CreatureID` = 2644 AND `Idx` = 0; -- Vilebranch Hideskinner
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6538 WHERE `CreatureID` = 2645 AND `Idx` = 0; -- Vilebranch Shadow Hunter
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6495 WHERE `CreatureID` = 2646 AND `Idx` = 0; -- Vilebranch Blood Drinker
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6540 WHERE `CreatureID` = 2647 AND `Idx` = 0; -- Vilebranch Soul Eater
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6997 WHERE `CreatureID` = 2648 AND `Idx` = 0; -- Vilebranch Aman'zasi Guard
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 10660 WHERE `CreatureID` = 2648 AND `Idx` = 2; -- Vilebranch Aman'zasi Guard
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6479 WHERE `CreatureID` = 2649 AND `Idx` = 0; -- Witherbark Scalper
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6480 WHERE `CreatureID` = 2650 AND `Idx` = 0; -- Witherbark Zealot
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6483 WHERE `CreatureID` = 2651 AND `Idx` = 0; -- Witherbark Hideskinner
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6485 WHERE `CreatureID` = 2652 AND `Idx` = 0; -- Witherbark Venomblood
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6489 WHERE `CreatureID` = 2653 AND `Idx` = 0; -- Witherbark Sadist
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6487 WHERE `CreatureID` = 2654 AND `Idx` = 0; -- Witherbark Caller
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 9752 WHERE `CreatureID` = 2888; -- Garek
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 11418 WHERE `CreatureID` = 2926; -- Silvermane Stalker
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 12238 WHERE `CreatureID` = 2929; -- Savage Owlbeast
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 2864 WHERE `CreatureID` = 3281; -- Sarkoth
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 4691 WHERE `CreatureID` = 4456; -- Fiora Longears
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 4244 WHERE `CreatureID` = 3465; -- Gilthares Firebough
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 2240 WHERE `CreatureID` = 4198; -- Braelyn Firehand

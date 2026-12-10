@@ -19,6 +19,26 @@ UPDATE `creature_template_model` SET `CreatureDisplayID` = 28224 WHERE `Creature
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 28239 WHERE `CreatureID` = 2605; -- Zalas Witherbark <Warband Leader>
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 28818 WHERE `CreatureID` = 2606; -- Nimar the Slayer <Warband Leader>
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 815 WHERE `CreatureID` = 2635; -- Elder Saltwater Crocolisk
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28243 WHERE `CreatureID` = 2639 AND `Idx` = 1; -- Vilebranch Axe Thrower
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28256 WHERE `CreatureID` = 2640 AND `Idx` = 1; -- Vilebranch Witch Doctor
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28246 WHERE `CreatureID` = 2641 AND `Idx` = 0; -- Vilebranch Headhunter
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28251 WHERE `CreatureID` = 2642 AND `Idx` = 0; -- Vilebranch Shadowcaster
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28244 WHERE `CreatureID` = 2643 AND `Idx` = 0; -- Vilebranch Berserker
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28247 WHERE `CreatureID` = 2644 AND `Idx` = 0; -- Vilebranch Hideskinner
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28250 WHERE `CreatureID` = 2645 AND `Idx` = 0; -- Vilebranch Shadow Hunter
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28245 WHERE `CreatureID` = 2646 AND `Idx` = 0; -- Vilebranch Blood Drinker
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28253 WHERE `CreatureID` = 2647 AND `Idx` = 0; -- Vilebranch Soul Eater
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28240 WHERE `CreatureID` = 2648 AND `Idx` = 0; -- Vilebranch Aman'zasi Guard
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28241 WHERE `CreatureID` = 2648 AND `Idx` = 2; -- Vilebranch Aman'zasi Guard
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28230 WHERE `CreatureID` = 2649 AND `Idx` = 0; -- Witherbark Scalper
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28238 WHERE `CreatureID` = 2650 AND `Idx` = 0; -- Witherbark Zealot
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28228 WHERE `CreatureID` = 2651 AND `Idx` = 0; -- Witherbark Hideskinner
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28236 WHERE `CreatureID` = 2652 AND `Idx` = 0; -- Witherbark Venomblood
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28229 WHERE `CreatureID` = 2653 AND `Idx` = 0; -- Witherbark Sadist
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28225 WHERE `CreatureID` = 2654 AND `Idx` = 0; -- Witherbark Caller
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 9562 WHERE `CreatureID` = 2926; -- Silvermane Stalker
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 12236 WHERE `CreatureID` = 2929; -- Savage Owlbeast
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6068 WHERE `CreatureID` = 3281; -- Sarkoth
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 30863 WHERE `CreatureID` = 4968; -- Lady Jaina Proudmoore <Ruler of Theramore>
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 27506 WHERE `CreatureID` = 6113; -- Vejrek
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 31658 WHERE `CreatureID` = 7937; -- High Tinker Mekkatorque <King of Gnomes>
