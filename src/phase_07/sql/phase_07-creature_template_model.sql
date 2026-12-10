@@ -6,15 +6,28 @@ UPDATE `creature_template_model` SET `CreatureDisplayID` = 18931 WHERE `Creature
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19854 WHERE `CreatureID` = 1776; -- Magtoor
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 1006 WHERE `CreatureID` = 1778; -- Ferocious Grizzled Bear
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 21015 WHERE `CreatureID` = 2888; -- Garek
-UPDATE `creature_template_model` SET `CreatureDisplayID` = 19804 WHERE `CreatureID` = 4456; -- Fiora Longears
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 21014 WHERE `CreatureID` = 3727 AND `Idx` = 0; -- Dark Strand Enforcer
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 19832 WHERE `CreatureID` = 3728 AND `Idx` = 1; -- Dark Strand Adept
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 19831 WHERE `CreatureID` = 3730 AND `Idx` = 0; -- Dark Strand Excavator
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 19830 WHERE `CreatureID` = 3730 AND `Idx` = 1; -- Dark Strand Excavator
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19805 WHERE `CreatureID` = 3465; -- Gilthares Firebough
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19846 WHERE `CreatureID` = 4198; -- Braelyn Firehand
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 20180 WHERE `CreatureID` = 4274; -- Fenrus the Devourer
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 1962 WHERE `CreatureID` = 4356; -- Bloodfen Razormaw
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 2574 WHERE `CreatureID` = 4357; -- Bloodfen Lashtail
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 2425 WHERE `CreatureID` = 4388; -- Young Murk Thresher
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 19804 WHERE `CreatureID` = 4456; -- Fiora Longears
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 19835 WHERE `CreatureID` = 4834 AND `Idx` = 2; -- Theramore Infiltrator
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 19836 WHERE `CreatureID` = 4834 AND `Idx` = 3; -- Theramore Infiltrator
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 19833 WHERE `CreatureID` = 5184 AND `Idx` = 2; -- Theramore Sentry
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 19834 WHERE `CreatureID` = 5184 AND `Idx` = 3; -- Theramore Sentry
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19815 WHERE `CreatureID` = 5353; -- Itharius
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19803 WHERE `CreatureID` = 5498; -- Elsharin <Mage Trainer>
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 21180 WHERE `CreatureID` = 6647; -- Magister Hawkhelm
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 21010 WHERE `CreatureID` = 7505; -- Bloodmage Drazial
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 21013 WHERE `CreatureID` = 7506; -- Bloodmage Lynnore
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19837 WHERE `CreatureID` = 7801; -- Gilveradin Sunchaser
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 5127 WHERE `CreatureID` = 7977; -- Gammerita
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19816 WHERE `CreatureID` = 8214; -- Jalinde Summerdrake
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19840 WHERE `CreatureID` = 8395; -- Sanath Lim-yo
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 21011 WHERE `CreatureID` = 9836; -- Mathredis Firestar
@@ -23,7 +36,7 @@ UPDATE `creature_template_model` SET `CreatureDisplayID` = 19817 WHERE `Creature
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19841 WHERE `CreatureID` = 11198; -- Broken Exile
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19819 WHERE `CreatureID` = 11704; -- Kriss Goldenlight
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 19851 WHERE `CreatureID` = 11874; -- Masat T'andr <Superior Leatherworker>
-DELETE FROM `creature_template_model` WHERE `CreatureID` IN (2691, 2692, 2693, 2694, 6198, 6199, 8563, 8564, 8565);
+DELETE FROM `creature_template_model` WHERE `CreatureID` IN (2691, 2692, 2693, 2694, 5057, 6198, 6199, 8563, 8564, 8565);
 INSERT INTO `creature_template_model` (`CreatureID`, `Idx`, `CreatureDisplayID`, `DisplayScale`, `Probability`, `VerifiedBuild`) VALUES
 -- Highvale Outrunner
 (2691, 0, 19809, 1, 1, 51831),
@@ -37,6 +50,9 @@ INSERT INTO `creature_template_model` (`CreatureID`, `Idx`, `CreatureDisplayID`,
 -- Highvale Ranger
 (2694, 0, 19811, 1, 1, 51831),
 (2694, 1, 19812, 1, 1, 51831),
+-- Theramore Deserter
+(5057, 0, 3016, 1, 1, 51831),
+(5057, 1, 21687, 1, 1, 51831),
 -- Blood Elf Surveyor
 (6198, 0, 18982, 1, 1, 51831),
 (6198, 1, 18983, 1, 1, 51831),

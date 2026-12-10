@@ -39,6 +39,9 @@ UPDATE `creature_template_model` SET `CreatureDisplayID` = 28225 WHERE `Creature
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 9562 WHERE `CreatureID` = 2926; -- Silvermane Stalker
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 12236 WHERE `CreatureID` = 2929; -- Savage Owlbeast
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 6068 WHERE `CreatureID` = 3281; -- Sarkoth
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28255 WHERE `CreatureID` = 4465 AND `Idx` = 1; -- Vilebranch Warrior
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28249 WHERE `CreatureID` = 4466 AND `Idx` = 1; -- Vilebranch Scalper
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 28252 WHERE `CreatureID` = 4467 AND `Idx` = 1; -- Vilebranch Soothsayer
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 30863 WHERE `CreatureID` = 4968; -- Lady Jaina Proudmoore <Ruler of Theramore>
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 27506 WHERE `CreatureID` = 6113; -- Vejrek
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 31658 WHERE `CreatureID` = 7937; -- High Tinker Mekkatorque <King of Gnomes>
@@ -47,7 +50,7 @@ UPDATE `creature_template_model` SET `CreatureDisplayID` = 28248 WHERE `Creature
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 28230 WHERE `CreatureID` = 8218; -- Witherheart the Stalker
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 28230 WHERE `CreatureID` = 8219; -- Zul'arek Hatefowler
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 28281 WHERE `CreatureID` = 9237; -- War Master Voone
-DELETE FROM `creature_template_model` WHERE `CreatureID` IN (706, 946, 1120, 1121, 1122, 1123, 1124, 1397);
+DELETE FROM `creature_template_model` WHERE `CreatureID` IN (706, 946, 1120, 1121, 1122, 1123, 1124, 1397, 6789);
 INSERT INTO `creature_template_model` (`CreatureID`, `Idx`, `CreatureDisplayID`, `DisplayScale`, `Probability`, `VerifiedBuild`) VALUES
 -- Frostmane Troll Whelp
 (706, 0, 27502, 1, 1, 12340),
@@ -72,4 +75,8 @@ INSERT INTO `creature_template_model` (`CreatureID`, `Idx`, `CreatureDisplayID`,
 (1124, 1, 27497, 1, 1, 51831),
 -- Frostmane Seer
 (1397, 0, 27494, 1, 1, 12340),
-(1397, 1, 27495, 1, 1, 51831);
+(1397, 1, 27495, 1, 1, 51831),
+-- Thistle Cub
+(6789, 0, 30059, 1, 1, 51831),
+(6789, 1, 5510, 1, 1, 12340),
+(6789, 2, 30060, 1, 1, 51831);

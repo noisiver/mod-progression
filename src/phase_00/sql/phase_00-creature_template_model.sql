@@ -47,8 +47,23 @@ UPDATE `creature_template_model` SET `CreatureDisplayID` = 9752 WHERE `CreatureI
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 11418 WHERE `CreatureID` = 2926; -- Silvermane Stalker
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 12238 WHERE `CreatureID` = 2929; -- Savage Owlbeast
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 2864 WHERE `CreatureID` = 3281; -- Sarkoth
-UPDATE `creature_template_model` SET `CreatureDisplayID` = 4691 WHERE `CreatureID` = 4456; -- Fiora Longears
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 4244 WHERE `CreatureID` = 3465; -- Gilthares Firebough
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 1643 WHERE `CreatureID` = 3727 AND `Idx` = 0; -- Dark Strand Enforcer
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 10857 WHERE `CreatureID` = 3728 AND `Idx` = 1; -- Dark Strand Adept
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 9751 WHERE `CreatureID` = 3730 AND `Idx` = 0; -- Dark Strand Excavator
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 1643 WHERE `CreatureID` = 3730 AND `Idx` = 1; -- Dark Strand Excavator
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 2352 WHERE `CreatureID` = 4274; -- Fenrus the Devourer
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 11315 WHERE `CreatureID` = 4356; -- Bloodfen Razormaw
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 2573 WHERE `CreatureID` = 4357; -- Bloodfen Lashtail
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 2602 WHERE `CreatureID` = 4388; -- Young Murk Thresher
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 4691 WHERE `CreatureID` = 4456; -- Fiora Longears
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6508 WHERE `CreatureID` = 4465 AND `Idx` = 1; -- Vilebranch Warrior
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6512 WHERE `CreatureID` = 4466 AND `Idx` = 1; -- Vilebranch Scalper
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 6535 WHERE `CreatureID` = 4467 AND `Idx` = 1; -- Vilebranch Soothsayer
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 4678 WHERE `CreatureID` = 4834 AND `Idx` = 2; -- Theramore Infiltrator
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 4681 WHERE `CreatureID` = 4834 AND `Idx` = 3; -- Theramore Infiltrator
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 4680 WHERE `CreatureID` = 5184 AND `Idx` = 2; -- Theramore Sentry
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 4682 WHERE `CreatureID` = 5184 AND `Idx` = 3; -- Theramore Sentry
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 2240 WHERE `CreatureID` = 4198; -- Braelyn Firehand
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 2970 WHERE `CreatureID` = 4968; -- Lady Jaina Proudmoore <Ruler of Theramore>
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 4494 WHERE `CreatureID` = 5353; -- Itharius
@@ -59,6 +74,7 @@ UPDATE `creature_template_model` SET `CreatureDisplayID` = 6630 WHERE `CreatureI
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 6631 WHERE `CreatureID` = 7506; -- Bloodmage Lynnore
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 6994 WHERE `CreatureID` = 7801; -- Gilveradin Sunchaser
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 7006 WHERE `CreatureID` = 7937; -- High Tinker Mekkatorque <King of Gnomes>
+UPDATE `creature_template_model` SET `CreatureDisplayID` = 7114 WHERE `CreatureID` = 7977; -- Gammerita
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 4731 WHERE `CreatureID` = 8214; -- Jalinde Summerdrake
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 6512 WHERE `CreatureID` = 8216; -- Retherokk the Berserker
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 6512 WHERE `CreatureID` = 8217; -- Mith'rethis the Enchanter
@@ -72,7 +88,7 @@ UPDATE `creature_template_model` SET `CreatureDisplayID` = 11394 WHERE `Creature
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 11650 WHERE `CreatureID` = 11198; -- Broken Exile
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 11668 WHERE `CreatureID` = 11704; -- Kriss Goldenlight
 UPDATE `creature_template_model` SET `CreatureDisplayID` = 11650 WHERE `CreatureID` = 11874; -- Masat T'andr <Superior Leatherworker>
-DELETE FROM `creature_template_model` WHERE `CreatureID` IN (706, 946, 1120, 1121, 1122, 1123, 1124, 1397, 2691, 2692, 2693, 2694, 6198, 6199, 8563, 8564, 8565);
+DELETE FROM `creature_template_model` WHERE `CreatureID` IN (706, 946, 1120, 1121, 1122, 1123, 1124, 1397, 2691, 2692, 2693, 2694, 5057, 6198, 6199, 6789, 8563, 8564, 8565);
 INSERT INTO `creature_template_model` (`CreatureID`, `Idx`, `CreatureDisplayID`, `DisplayScale`, `Probability`, `VerifiedBuild`) VALUES
 -- Frostmane Troll Whelp
 (706, 0, 5606, 1, 1, 12340),
@@ -98,10 +114,14 @@ INSERT INTO `creature_template_model` (`CreatureID`, `Idx`, `CreatureDisplayID`,
 (2693, 0, 6546, 1, 1, 51831),
 -- Highvale Ranger
 (2694, 0, 6548, 1, 1, 51831),
+-- Theramore Deserter
+(5057, 0, 3016, 1, 1, 51831),
 -- Blood Elf Surveyor
 (6198, 0, 7922, 1, 1, 51831),
 -- Blood Elf Reclaimer
 (6199, 0, 7923, 1, 1, 51831),
+-- Thistle Cub
+(6789, 0, 5510, 1, 1, 12340),
 -- Woodsman
 (8563, 0, 10382, 1, 1, 51831),
 -- Ranger
