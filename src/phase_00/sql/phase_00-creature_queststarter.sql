@@ -1,6 +1,6 @@
 UPDATE `creature_queststarter` SET `id` = 3216 WHERE `quest` = 3122; -- Neeru Fireblade, Return to Witch Doctor Uzer'i
 DELETE FROM `creature_queststarter` WHERE `id` IN (4947, 20735, 31439);
-DELETE FROM `creature_queststarter` WHERE `quest` IN (550, 1599, 1470, 1598, 1485, 8344);
+DELETE FROM `creature_queststarter` WHERE `quest` IN (550, 1599, 1470, 1598, 1485, 7491, 8344);
 DELETE FROM `creature_queststarter` WHERE `id` = 1748 AND `quest` IN (6186, 6187, 7496);
 INSERT INTO `creature_queststarter` (`id`, `quest`) VALUES
 -- Drusilla La Salle <Warlock Trainer>
@@ -15,6 +15,8 @@ INSERT INTO `creature_queststarter` (`id`, `quest`) VALUES
 (2215, 550), -- Battle of Hillsbrad
 -- Theramore Lieutenant
 (4947, 1220), -- Captain Vimes
+-- Thrall <Warchief>
+(4949, 7491), -- For All To See
 -- Venya Marthand
 (5667, 1470), -- Piercing the Veil
 -- Ruzan
