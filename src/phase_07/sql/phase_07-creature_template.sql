@@ -481,3 +481,13 @@ UPDATE `creature_template` SET `HealthModifier` = 15 WHERE `entry` = 11878; -- N
 UPDATE `creature_template` SET `HealthModifier` = 50 WHERE `entry` = 1284; -- Archbishop Benedictus
 UPDATE `creature_template` SET `name` = 'Broken Exile' WHERE `entry` = 11198; -- Broken Exile
 UPDATE `creature_template` SET `name` = 'Wretched Ghoul' WHERE `entry` = 1502; -- Wretched Ghoul
+UPDATE `creature_template` SET `name` = 'Hemet Nesingwary Jr.' WHERE `entry` = 715; -- Hemet Nesingwary Jr.
+UPDATE `creature_template` SET `name` = 'Captain Wymor' WHERE `entry` = 5086; -- Captain Wymor
+UPDATE `creature_template` SET `name` = 'Rotten Ghoul' WHERE `entry` = 846; -- Rotten Ghoul
+UPDATE `creature_template` SET `name` = 'Roaming Felguard' WHERE `entry` = 6115; -- Roaming Felguard
+UPDATE `creature_template` SET `name` = 'Stitched Golem' WHERE `entry` = 8545; -- Stitched Golem
+UPDATE `creature_template` SET `name` = 'Rokaro' WHERE `entry` = 10182; -- Rokaro <Champion of the Horde>
+UPDATE `creature_template` SET `name` = 'Warsong Peon' WHERE `entry` = 11656; -- Warsong Peon
+UPDATE `creature_template` SET `name` = 'Warsong Grunt' WHERE `entry` = 11682; -- Warsong Grunt
+UPDATE `creature_template` SET `name` = 'Warsong Shaman' WHERE `entry` = 11683; -- Warsong Shaman
+UPDATE `creature_template` SET `name` = 'Sister of Celebras' WHERE `entry` = 11794; -- Sister of Celebras

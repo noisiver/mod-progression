@@ -1105,3 +1105,13 @@ UPDATE `creature_template` SET `npcflag` = `npcflag` & ~16 & ~64 | 128 WHERE `en
     18991 -- Aresella <Medic>
 );
 UPDATE `creature_template` SET `name` = 'Wretched Zombie' WHERE `entry` = 1502; -- Wretched Ghoul
+UPDATE `creature_template` SET `name` = 'Hemet Nesingwary' WHERE `entry` = 715; -- Hemet Nesingwary Jr.
+UPDATE `creature_template` SET `name` = 'Sentry Point Captain' WHERE `entry` = 5086; -- Captain Wymor
+UPDATE `creature_template` SET `name` = 'Ghoul' WHERE `entry` = 846; -- Rotten Ghoul
+UPDATE `creature_template` SET `name` = 'Felguard' WHERE `entry` = 6115; -- Roaming Felguard
+UPDATE `creature_template` SET `name` = 'Abomination' WHERE `entry` = 8545; -- Stitched Golem
+UPDATE `creature_template` SET `name` = 'Rexxar' WHERE `entry` = 10182; -- Rokaro <Champion of the Horde>
+UPDATE `creature_template` SET `name` = 'Horde Peon' WHERE `entry` = 11656; -- Warsong Peon
+UPDATE `creature_template` SET `name` = 'Horde Grunt' WHERE `entry` = 11682; -- Warsong Grunt
+UPDATE `creature_template` SET `name` = 'Horde Shaman' WHERE `entry` = 11683; -- Warsong Shaman
+UPDATE `creature_template` SET `name` = 'Sister of Celebrian' WHERE `entry` = 11794; -- Sister of Celebras
