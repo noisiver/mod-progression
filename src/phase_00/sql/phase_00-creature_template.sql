@@ -1115,3 +1115,4 @@ UPDATE `creature_template` SET `name` = 'Horde Peon' WHERE `entry` = 11656; -- W
 UPDATE `creature_template` SET `name` = 'Horde Grunt' WHERE `entry` = 11682; -- Warsong Grunt
 UPDATE `creature_template` SET `name` = 'Horde Shaman' WHERE `entry` = 11683; -- Warsong Shaman
 UPDATE `creature_template` SET `name` = 'Sister of Celebrian' WHERE `entry` = 11794; -- Sister of Celebras
+UPDATE `creature_template` SET `name` = 'Crypt Fiend' WHERE `entry` = 8555; -- Crypt Stalker

@@ -491,3 +491,4 @@ UPDATE `creature_template` SET `name` = 'Warsong Peon' WHERE `entry` = 11656; --
 UPDATE `creature_template` SET `name` = 'Warsong Grunt' WHERE `entry` = 11682; -- Warsong Grunt
 UPDATE `creature_template` SET `name` = 'Warsong Shaman' WHERE `entry` = 11683; -- Warsong Shaman
 UPDATE `creature_template` SET `name` = 'Sister of Celebras' WHERE `entry` = 11794; -- Sister of Celebras
+UPDATE `creature_template` SET `name` = 'Crypt Stalker' WHERE `entry` = 8555; -- Crypt Stalker
