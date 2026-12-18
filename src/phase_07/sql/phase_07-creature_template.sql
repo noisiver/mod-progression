@@ -493,17 +493,65 @@ UPDATE `creature_template` SET `name` = 'Warsong Shaman' WHERE `entry` = 11683; 
 UPDATE `creature_template` SET `name` = 'Sister of Celebras' WHERE `entry` = 11794; -- Sister of Celebras
 UPDATE `creature_template` SET `name` = 'Crypt Stalker' WHERE `entry` = 8555; -- Crypt Stalker
 UPDATE `creature_template` SET `DamageModifier` = 0.51 WHERE `entry` = 9777; -- Flamekin Sprite
-UPDATE `creature_template` SET `DamageModifier` = 0.66 WHERE `entry` = 11288; -- Spectral Betrayer
+UPDATE `creature_template` SET `DamageModifier` = 0.79 WHERE `entry` IN (
+    1064, -- Grom'gol Grunt
+    5546, -- Grunt Zuul
+    5547, -- Grunt Tharlak
+    10036, -- Brackenwall Enforcer
+    11180, -- Bloodvenom Post Brave
+    11194, -- Argent Defender <The Argent Dawn>
+    12160, -- Shadowglen Sentinel
+    14730 -- Revantusk Watcher
+);
 UPDATE `creature_template` SET `DamageModifier` = 0.96 WHERE `entry` = 2721; -- Forsaken Bodyguard
+UPDATE `creature_template` SET `DamageModifier` = 1.03 WHERE `entry` IN (
+    1544, -- Vile Fin Minor Oracle
+    3207 -- Hexed Troll
+);
+UPDATE `creature_template` SET `DamageModifier` = 1.06 WHERE `entry` IN (
+    1360, -- Miner Grumnal
+    2162, -- Agal
+    10578 -- Bom'bay <Witch Doctor in Training>
+);
 UPDATE `creature_template` SET `DamageModifier` = 1.07 WHERE `entry` = 1935; -- Tirisfal Farmhand
-UPDATE `creature_template` SET `DamageModifier` = 1.13 WHERE `entry` = 1934; -- Tirisfal Farmer
-UPDATE `creature_template` SET `DamageModifier` = 1.34 WHERE `entry` = 94; -- Defias Cutpurse
+UPDATE `creature_template` SET `DamageModifier` = 1.1 WHERE `entry` = 853; -- Coldridge Mountaineer
+UPDATE `creature_template` SET `DamageModifier` = 1.13 WHERE `entry` IN (
+    1890, -- Rattlecage Skeleton
+    1916 -- Stephen Bhartec
+);
+UPDATE `creature_template` SET `DamageModifier` = 1.16 WHERE `entry` IN (
+    1548, -- Cursed Darkhound
+    1975, -- Eastvale Lumberjack
+    2951, -- Palemane Poacher
+    12377 -- Wailing Spectre
+);
+UPDATE `creature_template` SET `DamageModifier` = 1.17 WHERE `entry` IN (
+    6177, -- Narm Faulk
+    7370 -- Restless Shade
+);
+UPDATE `creature_template` SET `DamageModifier` = 1.18 WHERE `entry` IN (
+    3568, -- Mist
+    6090, -- Bartleby <Drunk>
+    10611 -- Shorty <Dwarven Mortar Team>
+);
+UPDATE `creature_template` SET `DamageModifier` = 1.21 WHERE `entry` = 1245; -- Kogan Forgestone
+UPDATE `creature_template` SET `DamageModifier` = 1.25 WHERE `entry` = 1917; -- Daniel Ulfman
+UPDATE `creature_template` SET `DamageModifier` = 1.26 WHERE `entry` = 7939; -- Feathermoon Sentinel
+UPDATE `creature_template` SET `DamageModifier` = 1.27 WHERE `entry` IN (
+    6173, -- Gazin Tenorm
+    6188 -- Timbermaw Shaman
+);
+UPDATE `creature_template` SET `DamageModifier` = 1.28 WHERE `entry` = 1501; -- Mindless Zombie
+UPDATE `creature_template` SET `DamageModifier` = 1.32 WHERE `entry` IN (
+    6194, -- Spitelash Serpent Guard
+    14984 -- Sergeant Maclear
+);
+UPDATE `creature_template` SET `DamageModifier` = 1.34 WHERE `entry` IN (
+    94, -- Defias Cutpurse
+    103 -- Garrick Padfoot
+);
+UPDATE `creature_template` SET `DamageModifier` = 1.35 WHERE `entry` = 5974; -- Dreadmaul Ogre
 UPDATE `creature_template` SET `DamageModifier` = 1.39 WHERE `entry` IN (
-    1515, -- Executor Zygand
-    1937, -- Apothecary Renferrel <Royal Apothecary Society>
-    1951, -- Quinn Yorick <Deathstalker>
-    1960, -- Pilot Hammerfoot
-    2917, -- Prospector Remtravel <Explorers' League>
     3212, -- Brave Ironhorn
     3215, -- Brave Strongbash
     3220, -- Brave Darksky
@@ -511,69 +559,157 @@ UPDATE `creature_template` SET `DamageModifier` = 1.39 WHERE `entry` IN (
     3222, -- Brave Wildrunner
     3223, -- Brave Rainchaser
     3224, -- Brave Cloudmane
-    3430, -- Mangletooth
-    3433, -- Tatternack Steelforge
-    3446, -- Mebok Mizzyrix
-    3449, -- Darsok Swiftdagger
-    3465, -- Gilthares Firebough
-    3583, -- Barithras Moonshade
     3584, -- Therylune
-    3585, -- Therysil
-    3846, -- Talen
-    5543, -- Clarice Foster
-    5609, -- Zazo
-    5767, -- Nalpak <Disciple of Naralex>
-    5768, -- Ebru <Disciple of Naralex>
-    6492, -- Rift Spawn
-    6577, -- Bingles Blastenheimer
-    6579, -- Shoni the Shilent
-    6787, -- Yelnagi Blackarm
-    8496, -- Liv Rizzlefix <Workshop Assistant>
-    10668, -- Beaten Corpse
-    11709 -- Jareth Wildwoods
+    6492 -- Rift Spawn
+);
+UPDATE `creature_template` SET `DamageModifier` = 1.4 WHERE `entry` = 728; -- Bhag'thera
+UPDATE `creature_template` SET `DamageModifier` = 1.41 WHERE `entry` IN (
+    1978, -- Deathstalker Erland
+    2762, -- Thundering Exile
+    10610 -- Angus <Dwarven Mortar Team>
+);
+UPDATE `creature_template` SET `DamageModifier` = 1.43 WHERE `entry` = 1502; -- Wretched Ghoul
+UPDATE `creature_template` SET `DamageModifier` = 1.48 WHERE `entry` = 4468; -- Jade Sludge
+UPDATE `creature_template` SET `DamageModifier` = 1.49 WHERE `entry` IN (
+    2588, -- Syndicate Prowler
+    2681 -- Vilebranch Raiding Wolf
 );
 UPDATE `creature_template` SET `DamageModifier` = 1.51 WHERE `entry` = 2372; -- Mudsnout Gnoll
+UPDATE `creature_template` SET `DamageModifier` = 1.58 WHERE `entry` = 3692; -- Volcor
+UPDATE `creature_template` SET `DamageModifier` = 1.59 WHERE `entry` IN (
+    1746, -- Deathguard Cyrus
+    12859 -- Splintertree Raider
+);
 UPDATE `creature_template` SET `DamageModifier` = 1.6 WHERE `entry` IN (
-    1495, -- Deathguard Linnea
-    1496, -- Deathguard Dillinger
+    467, -- The Defias Traitor
+    1001, -- Watcher Hutchins <The Night Watch>
+    1099, -- Watcher Gelwin <The Night Watch>
+    1100, -- Watcher Selkin <The Night Watch>
+    1101, -- Watcher Thayer <The Night Watch>
+    1437, -- Thomas Booker
+    1476, -- Hargin Mundar
+    1479, -- Timothy Clark
+    1482, -- Andrea Halloran
+    1483, -- Murphy West
     1743, -- Deathguard Lawrence
     1745, -- Deathguard Morris
+    1959, -- Mountaineer Barleybrew
+    2058, -- Deathstalker Faerleia
+    2099, -- Maiden's Virtue Crewman
+    2361, -- Tamara Armstrong
+    2362, -- Hemmit Armstrong
     3217, -- Brave Dawneagle
     3218, -- Brave Swiftwind
     3219, -- Brave Leaping Deer
-    3390, -- Apothecary Helbrim
-    3418, -- Kirge Sternhorn
-    3419, -- Apothecary Zamah <Royal Apothecary Society>
-    3448, -- Tonga Runetotem
-    3521, -- Ak'Zeloth
-    4455, -- Red Jack Flint
-    4786, -- Dawnwatcher Shaedlass <The Argent Dawn>
-    6669, -- The Threshwackonator 4100 <The First Mate>
-    7024, -- Agent Kearnen
-    8385, -- Mura Runetotem
-    9317 -- Rilli Greasygob
+    3438, -- Kreenig Snarlsnout
+    3439, -- Wizzlecrank's Shredder
+    3617, -- Lordaeron Citizen
+    4484, -- Feero Ironhand
+    5725, -- Deathguard Lundmark
+    6182, -- Daphne Stilwell
+    10604, -- Huntress Nhemai
+    10606, -- Huntress Yaeliura
+    10665, -- Junior Apothecary Holland <Royal Apothecary Society>
+    11218, -- Kerlonian Evershade <Druid of the Claw>
+    11711, -- Sentinel Aynasha
+    11806, -- Sentinel Onaeya
+    11856, -- Kaya Flathoof
+    12658, -- Adam Lind
+    14041 -- Haggle
 );
-UPDATE `creature_template` SET `DamageModifier` = 1.65 WHERE `entry` = 14395; -- Griniblix the Spectator
+UPDATE `creature_template` SET `DamageModifier` = 1.65 WHERE `entry` = 10807; -- Brumeran
 UPDATE `creature_template` SET `DamageModifier` = 1.67 WHERE `entry` = 3375; -- Bael'dun Foreman
-UPDATE `creature_template` SET `DamageModifier` = 1.75 WHERE `entry` = 11918; -- Gogger Stonepounder
-UPDATE `creature_template` SET `DamageModifier` = 1.79 WHERE `entry` = 1244; -- Rethiel the Greenwarden
-UPDATE `creature_template` SET `DamageModifier` = 1.81 WHERE `entry` = 4463; -- Blackrock Summoner
-UPDATE `creature_template` SET `DamageModifier` = 1.98 WHERE `entry` = 440; -- Blackrock Grunt
-UPDATE `creature_template` SET `DamageModifier` = 1.99 WHERE `entry` = 437; -- Blackrock Renegade
+UPDATE `creature_template` SET `DamageModifier` = 1.7 WHERE `entry` IN (
+    6140, -- Hetaera
+    7136, -- Infernal Sentry
+    7728, -- Kirith the Damned
+    9043, -- Scarshield Grunt <Scarshield Legion>
+    9044 -- Scarshield Sentry <Scarshield Legion>
+);
+UPDATE `creature_template` SET `DamageModifier` = 1.71 WHERE `entry` = 4334; -- Firemane Flamecaller
+UPDATE `creature_template` SET `DamageModifier` = 1.74 WHERE `entry` = 7977; -- Gammerita
+UPDATE `creature_template` SET `DamageModifier` = 1.75 WHERE `entry` IN (
+    5225, -- Murk Spitter
+    11918 -- Gogger Stonepounder
+);
+UPDATE `creature_template` SET `DamageModifier` = 1.76 WHERE `entry` IN (
+    4328, -- Firemane Scalebane
+    4331 -- Firemane Ash Tail
+);
+UPDATE `creature_template` SET `DamageModifier` = 1.8 WHERE `entry` IN (
+    730, -- Tethis
+    5224, -- Murk Slitherer
+    5833, -- Margol the Rager
+    8447, -- Clunk <The Undermarket>
+    11788 -- Rock Worm
+);
+UPDATE `creature_template` SET `DamageModifier` = 1.81 WHERE `entry` IN (
+    436, -- Blackrock Shadowcaster
+    4463 -- Blackrock Summoner
+);
+UPDATE `creature_template` SET `DamageModifier` = 1.86 WHERE `entry` IN (
+    2635, -- Elder Saltwater Crocolisk
+    4282, -- Scarlet Magician
+    4329, -- Firemane Scout
+    4872, -- Obsidian Golem
+    11787 -- Rock Borer
+);
+UPDATE `creature_template` SET `DamageModifier` = 1.88 WHERE `entry` = 1726; -- Defias Magician
+UPDATE `creature_template` SET `DamageModifier` = 1.89 WHERE `entry` = 4280; -- Scarlet Preserver
+UPDATE `creature_template` SET `DamageModifier` = 1.9 WHERE `entry` IN (
+    4284, -- Scarlet Augur
+    4285 -- Scarlet Disciple
+);
+UPDATE `creature_template` SET `DamageModifier` = 1.91 WHERE `entry` = 619; -- Defias Conjurer
+UPDATE `creature_template` SET `DamageModifier` = 1.98 WHERE `entry` IN (
+    440, -- Blackrock Grunt
+    10806 -- Ursius
+);
+UPDATE `creature_template` SET `DamageModifier` = 1.99 WHERE `entry` IN (
+    437, -- Blackrock Renegade
+    594, -- Defias Henchman
+    3630, -- Deviate Coiler
+    3632, -- Deviate Creeper
+    3634, -- Deviate Stalker
+    4065, -- Blackrock Sentry
+    4789 -- Fallenroot Rogue
+);
 UPDATE `creature_template` SET `DamageModifier` = 2.0 WHERE `entry` IN (
     435, -- Blackrock Champion
     485, -- Blackrock Outrunner
     615, -- Blackrock Tracker
-    1083 -- Murloc Shorestriker
+    623, -- Skeletal Miner
+    624, -- Undead Excavator
+    625, -- Undead Dynamiter
+    1083, -- Murloc Shorestriker
+    1225, -- Ol' Sooty
+    1725, -- Defias Watchman
+    3631, -- Deviate Stinglash
+    3633, -- Deviate Slayer
+    3638, -- Devouring Ectoplasm
+    3641, -- Deviate Lurker
+    3655, -- Mad Magglish
+    4064, -- Blackrock Scout
+    4281, -- Scarlet Scout
+    4462, -- Blackrock Hunter
+    4788, -- Fallenroot Satyr
+    7053 -- Klaven Mortwake
 );
+UPDATE `creature_template` SET `DamageModifier` = 2.12 WHERE `entry` = 9046; -- Scarshield Quartermaster <Scarshield Legion>
+UPDATE `creature_template` SET `DamageModifier` = 2.29 WHERE `entry` = 11921; -- Besseleth
+UPDATE `creature_template` SET `DamageModifier` = 2.3 WHERE `entry` = 1388; -- Vagash
+UPDATE `creature_template` SET `DamageModifier` = 2.33 WHERE `entry` = 4851; -- Stonevault Rockchewer
+UPDATE `creature_template` SET `DamageModifier` = 2.4 WHERE `entry` IN (
+    626, -- Foreman Thistlenettle
+    4464 -- Blackrock Gladiator
+);
+UPDATE `creature_template` SET `DamageModifier` = 2.53 WHERE `entry` = 731; -- King Bangalash
 UPDATE `creature_template` SET `DamageModifier` = 2.77 WHERE `entry` = 10916; -- Winterfall Runner
+UPDATE `creature_template` SET `DamageModifier` = 2.8 WHERE `entry` = 11897; -- Duskwing
 UPDATE `creature_template` SET `DamageModifier` = 3.37 WHERE `entry` = 1836; -- Scarlet Cavalier
-UPDATE `creature_template` SET `DamageModifier` = 4.74 WHERE `entry` IN (
-    2432, -- Darla Harris <Gryphon Master>
-    10378, -- Omusa Thunderhorn <Wind Rider Master>
-    12578 -- Mishellena <Hippogryph Master>
-);
-UPDATE `creature_template` SET `DamageModifier` = 5.1 WHERE `entry` = 9023; -- Marshal Windsor
+UPDATE `creature_template` SET `DamageModifier` = 3.8 WHERE `entry` = 1559; -- King Mukla
+UPDATE `creature_template` SET `DamageModifier` = 4.13 WHERE `entry` = 11896; -- Borelgore
+UPDATE `creature_template` SET `DamageModifier` = 5.94 WHERE `entry` = 12802; -- Chimaerok Devourer
 UPDATE `creature_template` SET `DamageModifier` = 6.6 WHERE `entry` = 11885; -- Blighthound
 UPDATE `creature_template` SET `DamageModifier` = 8.4 WHERE `entry` = 14686; -- Lady Falther'ess
 UPDATE `creature_template` SET `DamageModifier` = 9.49 WHERE `entry` = 14682; -- Sever
