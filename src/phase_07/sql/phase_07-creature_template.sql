@@ -601,7 +601,7 @@ UPDATE `creature_template` SET `DamageModifier` = 1.81 WHERE `entry` = 4463; -- 
 UPDATE `creature_template` SET `DamageModifier` = 1.86 WHERE `entry` = 4329; -- Firemane Scout
 UPDATE `creature_template` SET `DamageModifier` = 1.98 WHERE `entry` = 440; -- Blackrock Grunt
 UPDATE `creature_template` SET `DamageModifier` = 1.99 WHERE `entry` = 437; -- Blackrock Renegade
-UPDATE `creature_template` SET `DamageModifier` = 2.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 2 WHERE `entry` IN (
     435, -- Blackrock Champion
     485, -- Blackrock Outrunner
     615, -- Blackrock Tracker

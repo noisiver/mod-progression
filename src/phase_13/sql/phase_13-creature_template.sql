@@ -485,7 +485,7 @@ UPDATE `creature_template` SET `DamageModifier` = 0.95 WHERE `entry` IN (
     3415, -- Savannah Huntress
     7235 -- Gnarlpine Mystic
 );
-UPDATE `creature_template` SET `DamageModifier` = 1.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 1 WHERE `entry` IN (
     3, -- Flesh Eater
     36, -- Harvest Golem
     40, -- Kobold Miner
@@ -3073,7 +3073,7 @@ UPDATE `creature_template` SET `DamageModifier` = 1.9 WHERE `entry` IN (
     4303, -- Scarlet Abbot
     4861 -- Shrike Bat
 );
-UPDATE `creature_template` SET `DamageModifier` = 2.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 2 WHERE `entry` IN (
     3674, -- Skum
     3983, -- Interrogator Vishas
     4295, -- Scarlet Myrmidon
@@ -3178,7 +3178,7 @@ UPDATE `creature_template` SET `DamageModifier` = 2.7 WHERE `entry` IN (
     4301 -- Scarlet Centurion
 );
 UPDATE `creature_template` SET `DamageModifier` = 2.9 WHERE `entry` = 15461; -- Shrieker Scarab
-UPDATE `creature_template` SET `DamageModifier` = 3.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 3 WHERE `entry` IN (
     4860, -- Stone Steward
     8282, -- Highlord Mastrogonde
     14022, -- Corrupted Red Whelp
@@ -3320,7 +3320,7 @@ UPDATE `creature_template` SET `DamageModifier` = 3.75 WHERE `entry` IN (
     13118 -- Crimson Bodyguard
 );
 UPDATE `creature_template` SET `DamageModifier` = 3.8 WHERE `entry` = 3975; -- Herod <The Scarlet Champion>
-UPDATE `creature_template` SET `DamageModifier` = 4.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 4 WHERE `entry` IN (
     11371, -- Razzashi Serpent
     16184 -- Nerubian Overseer
 );
@@ -3361,7 +3361,7 @@ UPDATE `creature_template` SET `DamageModifier` = 4.6 WHERE `entry` IN (
     15612 -- Krug Skullsplit <Orgrimmar Legion Captain>
 );
 UPDATE `creature_template` SET `DamageModifier` = 4.95 WHERE `entry` = 15338; -- Obsidian Destroyer
-UPDATE `creature_template` SET `DamageModifier` = 5.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 5 WHERE `entry` IN (
     11350, -- Gurubashi Axe Thrower
     11351, -- Gurubashi Headhunter
     11389, -- Bloodscalp Speaker <Bloodscalp Troll Ambassador>
@@ -3409,7 +3409,7 @@ UPDATE `creature_template` SET `DamageModifier` = 5.0 WHERE `entry` IN (
 UPDATE `creature_template` SET `DamageModifier` = 5.05 WHERE `entry` = 11830; -- Hakkari Priest
 UPDATE `creature_template` SET `DamageModifier` = 5.7 WHERE `entry` = 4275; -- Archmage Arugal
 UPDATE `creature_template` SET `DamageModifier` = 5.75 WHERE `entry` = 10596; -- Mother Smolderweb
-UPDATE `creature_template` SET `DamageModifier` = 6.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 6 WHERE `entry` IN (
     8923, -- Panzor the Invincible
     11339, -- Hakkari Shadow Hunter
     11340, -- Hakkari Blood Priest
@@ -3419,7 +3419,7 @@ UPDATE `creature_template` SET `DamageModifier` = 6.0 WHERE `entry` IN (
 UPDATE `creature_template` SET `DamageModifier` = 6.05 WHERE `entry` = 11831; -- Hakkari Witch Doctor
 UPDATE `creature_template` SET `DamageModifier` = 6.1 WHERE `entry` = 15387; -- Qiraji Warrior
 UPDATE `creature_template` SET `DamageModifier` = 6.2 WHERE `entry` = 15067; -- Zulian Stalker
-UPDATE `creature_template` SET `DamageModifier` = 7.0 WHERE `entry` = 11356; -- Gurubashi Champion
+UPDATE `creature_template` SET `DamageModifier` = 7 WHERE `entry` = 11356; -- Gurubashi Champion
 UPDATE `creature_template` SET `DamageModifier` = 7.15 WHERE `entry` = 11357; -- Son of Hakkar
 UPDATE `creature_template` SET `DamageModifier` = 7.35 WHERE `entry` = 15370; -- Buru the Gorger
 UPDATE `creature_template` SET `DamageModifier` = 7.4 WHERE `entry` = 11388; -- Witherbark Speaker <Witherbark Troll Ambassador>
@@ -3443,16 +3443,16 @@ UPDATE `creature_template` SET `DamageModifier` = 7.5 WHERE `entry` IN (
     14686, -- Lady Falther'ess
     14690 -- Revanchion
 );
-UPDATE `creature_template` SET `DamageModifier` = 8.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 8 WHERE `entry` IN (
     10440, -- Baron Rivendare
     11338, -- Hakkari Shadowcaster
     14821, -- Razzashi Raptor
     15229, -- Vekniss Soldier
     15236 -- Vekniss Wasp
 );
-UPDATE `creature_template` SET `DamageModifier` = 9.0 WHERE `entry` = 11353; -- Gurubashi Blood Drinker
+UPDATE `creature_template` SET `DamageModifier` = 9 WHERE `entry` = 11353; -- Gurubashi Blood Drinker
 UPDATE `creature_template` SET `DamageModifier` = 9.4 WHERE `entry` = 11373; -- Razzashi Cobra
-UPDATE `creature_template` SET `DamageModifier` = 10.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 10 WHERE `entry` IN (
     11666, -- Firewalker
     11667, -- Flameguard
     11671, -- Core Hound
@@ -3473,7 +3473,7 @@ UPDATE `creature_template` SET `DamageModifier` = 11.65 WHERE `entry` IN (
 );
 UPDATE `creature_template` SET `DamageModifier` = 11.75 WHERE `entry` = 15369; -- Ayamiss the Hunter
 UPDATE `creature_template` SET `DamageModifier` = 11.85 WHERE `entry` = 15355; -- Anubisath Guardian
-UPDATE `creature_template` SET `DamageModifier` = 12.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 12 WHERE `entry` IN (
     11359, -- Soulflayer
     11668, -- Firelord
     12076, -- Lava Elemental
@@ -3486,14 +3486,14 @@ UPDATE `creature_template` SET `DamageModifier` = 12.2 WHERE `entry` = 11348; --
 UPDATE `creature_template` SET `DamageModifier` = 12.55 WHERE `entry` = 14887; -- Ysondre
 UPDATE `creature_template` SET `DamageModifier` = 12.6 WHERE `entry` = 15325; -- Hive'Zara Wasp
 UPDATE `creature_template` SET `DamageModifier` = 12.65 WHERE `entry` = 14890; -- Taerar
-UPDATE `creature_template` SET `DamageModifier` = 13.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 13 WHERE `entry` IN (
     10808, -- Timmy the Cruel
     11661, -- Flamewaker
     11662, -- Flamewaker Priest
     12101, -- Lava Surger
     12119 -- Flamewaker Protector
 );
-UPDATE `creature_template` SET `DamageModifier` = 14.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 14 WHERE `entry` IN (
     11352, -- Gurubashi Berserker
     11672, -- Core Rager
     12056, -- Baron Geddon
@@ -3510,7 +3510,7 @@ UPDATE `creature_template` SET `DamageModifier` = 14.4 WHERE `entry` IN (
     15984 -- Sartura's Royal Guard
 );
 UPDATE `creature_template` SET `DamageModifier` = 14.9 WHERE `entry` = 15392; -- Captain Tuubid
-UPDATE `creature_template` SET `DamageModifier` = 15.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 15 WHERE `entry` IN (
     11658, -- Molten Giant
     12457, -- Blackwing Spellbinder
     12458, -- Blackwing Taskmaster
@@ -3520,7 +3520,7 @@ UPDATE `creature_template` SET `DamageModifier` = 15.0 WHERE `entry` IN (
 );
 UPDATE `creature_template` SET `DamageModifier` = 15.3 WHERE `entry` = 15341; -- General Rajaxx
 UPDATE `creature_template` SET `DamageModifier` = 15.95 WHERE `entry` = 15335; -- Flesh Hunter
-UPDATE `creature_template` SET `DamageModifier` = 16.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 16 WHERE `entry` IN (
     11659, -- Molten Destroyer
     11673, -- Ancient Core Hound
     12098, -- Sulfuron Harbinger
@@ -3529,14 +3529,14 @@ UPDATE `creature_template` SET `DamageModifier` = 16.0 WHERE `entry` IN (
     12259, -- Gehennas
     12264 -- Shazzrah
 );
-UPDATE `creature_template` SET `DamageModifier` = 17.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 17 WHERE `entry` IN (
     11982, -- Magmadar
     15264 -- Anubisath Sentinel
 );
 UPDATE `creature_template` SET `DamageModifier` = 17.05 WHERE `entry` = 11380; -- Jin'do the Hexxer
 UPDATE `creature_template` SET `DamageModifier` = 17.55 WHERE `entry` = 14509; -- High Priest Thekal
 UPDATE `creature_template` SET `DamageModifier` = 17.65 WHERE `entry` = 15343; -- Qiraji Swarmguard
-UPDATE `creature_template` SET `DamageModifier` = 18.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 18 WHERE `entry` IN (
     11665, -- Lava Annihilator
     12057, -- Garr
     12463, -- Death Talon Flamescale
@@ -3545,7 +3545,7 @@ UPDATE `creature_template` SET `DamageModifier` = 18.0 WHERE `entry` IN (
 );
 UPDATE `creature_template` SET `DamageModifier` = 18.05 WHERE `entry` = 15348; -- Kurinnaxx
 UPDATE `creature_template` SET `DamageModifier` = 19.55 WHERE `entry` = 14888; -- Lethon
-UPDATE `creature_template` SET `DamageModifier` = 20.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 20 WHERE `entry` IN (
     11988, -- Golemagg the Incinerator
     12464, -- Death Talon Seether
     12468, -- Death Talon Hatcher
@@ -3560,7 +3560,7 @@ UPDATE `creature_template` SET `DamageModifier` = 20.05 WHERE `entry` IN (
 );
 UPDATE `creature_template` SET `DamageModifier` = 20.45 WHERE `entry` = 6109; -- Azuregos
 UPDATE `creature_template` SET `DamageModifier` = 21.45 WHERE `entry` = 15299; -- Viscidus
-UPDATE `creature_template` SET `DamageModifier` = 22.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 22 WHERE `entry` IN (
     12435, -- Razorgore the Untamed
     12461 -- Death Talon Overseer
 );
@@ -3569,9 +3569,9 @@ UPDATE `creature_template` SET `DamageModifier` = 22.5 WHERE `entry` IN (
     15544 -- Vem
 );
 UPDATE `creature_template` SET `DamageModifier` = 23.2 WHERE `entry` = 15312; -- Obsidian Nullifier
-UPDATE `creature_template` SET `DamageModifier` = 24.0 WHERE `entry` = 12467; -- Death Talon Captain
+UPDATE `creature_template` SET `DamageModifier` = 24 WHERE `entry` = 12467; -- Death Talon Captain
 UPDATE `creature_template` SET `DamageModifier` = 24.7 WHERE `entry` = 15324; -- Qiraji Gladiator
-UPDATE `creature_template` SET `DamageModifier` = 25.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 25 WHERE `entry` IN (
     11981, -- Flamegor
     11983, -- Firemaw
     12017, -- Broodlord Lashlayer
@@ -3580,8 +3580,8 @@ UPDATE `creature_template` SET `DamageModifier` = 25.0 WHERE `entry` IN (
     15252, -- Qiraji Champion
     15509 -- Princess Huhuran
 );
-UPDATE `creature_template` SET `DamageModifier` = 28.0 WHERE `entry` = 15311; -- Anubisath Warder
-UPDATE `creature_template` SET `DamageModifier` = 30.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 28 WHERE `entry` = 15311; -- Anubisath Warder
+UPDATE `creature_template` SET `DamageModifier` = 30 WHERE `entry` IN (
     14020, -- Chromaggus
     15275 -- Emperor Vek'nilash
 );

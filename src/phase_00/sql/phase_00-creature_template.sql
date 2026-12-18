@@ -2833,7 +2833,7 @@ UPDATE `creature_template` SET `DamageModifier` = 1.99 WHERE `entry` IN (
     14041, -- Haggle
     14268 -- Lord Condar
 );
-UPDATE `creature_template` SET `DamageModifier` = 2.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 2 WHERE `entry` IN (
     98, -- Riverpaw Taskmaster
     114, -- Harvest Watcher
     115, -- Harvest Reaper
@@ -3476,7 +3476,7 @@ UPDATE `creature_template` SET `DamageModifier` = 2.98 WHERE `entry` IN (
     4120, -- Thundering Boulderkin
     10756 -- Scalding Elemental
 );
-UPDATE `creature_template` SET `DamageModifier` = 3.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 3 WHERE `entry` IN (
     3394, -- Barak Kodobane
     3474, -- Lakota'mani
     4292, -- Scarlet Protector
@@ -3728,7 +3728,7 @@ UPDATE `creature_template` SET `DamageModifier` = 3.94 WHERE `entry` = 4331; -- 
 UPDATE `creature_template` SET `DamageModifier` = 3.96 WHERE `entry` = 1836; -- Scarlet Cavalier
 UPDATE `creature_template` SET `DamageModifier` = 3.98 WHERE `entry` = 4329; -- Firemane Scout
 UPDATE `creature_template` SET `DamageModifier` = 3.99 WHERE `entry` = 3674; -- Skum
-UPDATE `creature_template` SET `DamageModifier` = 4.0 WHERE `entry` = 4306; -- Scarlet Torturer
+UPDATE `creature_template` SET `DamageModifier` = 4 WHERE `entry` = 4306; -- Scarlet Torturer
 UPDATE `creature_template` SET `DamageModifier` = 4.05 WHERE `entry` IN (
     1551, -- Ironjaw Basilisk
     8889 -- Anvilrage Overseer
@@ -3820,7 +3820,7 @@ UPDATE `creature_template` SET `DamageModifier` = 4.95 WHERE `entry` IN (
 );
 UPDATE `creature_template` SET `DamageModifier` = 4.97 WHERE `entry` = 8282; -- Highlord Mastrogonde
 UPDATE `creature_template` SET `DamageModifier` = 4.98 WHERE `entry` = 1260; -- Great Father Arctikus
-UPDATE `creature_template` SET `DamageModifier` = 5.0 WHERE `entry` = 94; -- Defias Cutpurse
+UPDATE `creature_template` SET `DamageModifier` = 5 WHERE `entry` = 94; -- Defias Cutpurse
 UPDATE `creature_template` SET `DamageModifier` = 5.02 WHERE `entry` = 10408; -- Rockwing Gargoyle
 UPDATE `creature_template` SET `DamageModifier` = 5.08 WHERE `entry` = 8913; -- Twilight Emissary
 UPDATE `creature_template` SET `DamageModifier` = 5.1 WHERE `entry` = 8922; -- Bloodhound Mastiff
@@ -3894,7 +3894,7 @@ UPDATE `creature_template` SET `DamageModifier` = 5.95 WHERE `entry` IN (
     9097, -- Scarshield Legionnaire <Scarshield Legion>
     11462 -- Warpwood Treant
 );
-UPDATE `creature_template` SET `DamageModifier` = 6.0 WHERE `entry` IN (
+UPDATE `creature_template` SET `DamageModifier` = 6 WHERE `entry` IN (
     1083, -- Murloc Shorestriker
     1666 -- Kam Deepfury
 );
@@ -4162,7 +4162,7 @@ UPDATE `creature_template` SET `DamageModifier` = 14.86 WHERE `entry` IN (
     11353 -- Gurubashi Blood Drinker
 );
 UPDATE `creature_template` SET `DamageModifier` = 14.87 WHERE `entry` = 11668; -- Firelord
-UPDATE `creature_template` SET `DamageModifier` = 15.0 WHERE `entry` = 14682; -- Sever
+UPDATE `creature_template` SET `DamageModifier` = 15 WHERE `entry` = 14682; -- Sever
 UPDATE `creature_template` SET `DamageModifier` = 15.03 WHERE `entry` = 10808; -- Timmy the Cruel
 UPDATE `creature_template` SET `DamageModifier` = 15.57 WHERE `entry` = 12396; -- Doomguard Commander
 UPDATE `creature_template` SET `DamageModifier` = 15.61 WHERE `entry` = 11370; -- Razzashi Broodwidow
