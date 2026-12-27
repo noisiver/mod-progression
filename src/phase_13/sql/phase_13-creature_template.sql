@@ -3865,55 +3865,57 @@ UPDATE `creature_template` SET `DamageModifier` = 30.05 WHERE `entry` IN (
 UPDATE `creature_template` SET `DamageModifier` = 31.25 WHERE `entry` = 15511; -- Lord Kri
 UPDATE `creature_template` SET `DamageModifier` = 33.35 WHERE `entry` = 15339; -- Ossirian the Unscarred
 UPDATE `creature_template` SET `DamageModifier` = 35 WHERE `entry` = 1748; -- Highlord Bolvar Fordragon
-UPDATE `creature_template` SET `minlevel` = 10, `maxlevel` = 10 WHERE `entry` = 3204; -- Gazz'uz
-UPDATE `creature_template` SET `minlevel` = 15, `maxlevel` = 15 WHERE `entry` = 3634; -- Deviate Stalker
-UPDATE `creature_template` SET `minlevel` = 15, `maxlevel` = 17 WHERE `entry` = 1725; -- Defias Watchman
-UPDATE `creature_template` SET `minlevel` = 18, `maxlevel` = 18 WHERE `entry` = 5835; -- Foreman Grills
-UPDATE `creature_template` SET `minlevel` = 19, `maxlevel` = 19 WHERE `entry` IN (
-    3864, -- Fel Steed
-    3877 -- Wailing Guardsman
-);
-UPDATE `creature_template` SET `minlevel` = 20, `maxlevel` = 20 WHERE `entry` = 3873; -- Tormented Officer
-UPDATE `creature_template` SET `minlevel` = 20, `maxlevel` = 21 WHERE `entry` = 3863; -- Lupine Horror
-UPDATE `creature_template` SET `minlevel` = 23, `maxlevel` = 23 WHERE `entry` IN (
+UPDATE `creature_template` SET `maxlevel` = 15 WHERE `entry` = 3634; -- Deviate Stalker
+UPDATE `creature_template` SET `maxlevel` = 19 WHERE `entry` = 3864; -- Fel Steed
+UPDATE `creature_template` SET `maxlevel` = 21 WHERE `entry` = 3863; -- Lupine Horror
+UPDATE `creature_template` SET `maxlevel` = 23 WHERE `entry` IN (
     1707, -- Defias Captive
     4825 -- Aku'mai Snapjaw
 );
-UPDATE `creature_template` SET `minlevel` = 24, `maxlevel` = 26 WHERE `entry` IN (
-    6206, -- Caverndeep Burrower
-    6207 -- Caverndeep Ambusher
-);
-UPDATE `creature_template` SET `minlevel` = 25, `maxlevel` = 25 WHERE `entry` IN (
-    1666, -- Kam Deepfury
-    4514 -- Raging Agam'ar
-);
-UPDATE `creature_template` SET `minlevel` = 25, `maxlevel` = 26 WHERE `entry` = 3782; -- Shadethicket Stone Mover
-UPDATE `creature_template` SET `minlevel` = 25, `maxlevel` = 27 WHERE `entry` = 6233; -- Mechanized Sentry
-UPDATE `creature_template` SET `minlevel` = 26, `maxlevel` = 26 WHERE `entry` IN (
+UPDATE `creature_template` SET `maxlevel` = 25 WHERE `entry` = 4514; -- Raging Agam'ar
+UPDATE `creature_template` SET `maxlevel` = 26 WHERE `entry` IN (
     4623, -- Quilguard Champion
     6211, -- Caverndeep Reaver
     6218 -- Irradiated Slime
 );
-UPDATE `creature_template` SET `minlevel` = 26, `maxlevel` = 27 WHERE `entry` = 6225; -- Mechano-Tank
-UPDATE `creature_template` SET `minlevel` = 27, `maxlevel` = 27 WHERE `entry` IN (
+UPDATE `creature_template` SET `maxlevel` = 27 WHERE `entry` IN (
     6212, -- Dark Iron Agent
-    6226, -- Mechano-Flamewalker
-    6227, -- Mechano-Frostwalker
     6230, -- Peacekeeper Security Suit
     6232, -- Arcane Nullifier X-21
     6234 -- Mechanized Guardian
 );
-UPDATE `creature_template` SET `minlevel` = 28, `maxlevel` = 30 WHERE `entry` = 6115; -- Felguard
+UPDATE `creature_template` SET `maxlevel` = 34 WHERE `entry` = 4540; -- Scarlet Monk
+UPDATE `creature_template` SET `maxlevel` = 35 WHERE `entry` = 4297; -- Scarlet Conjuror
+UPDATE `creature_template` SET `maxlevel` = 36 WHERE `entry` = 4298; -- Scarlet Defender
+UPDATE `creature_template` SET `maxlevel` = 37 WHERE `entry` = 4852; -- Stonevault Oracle
+UPDATE `creature_template` SET `maxlevel` = 39 WHERE `entry` = 768; -- Shadow Panther
+UPDATE `creature_template` SET `maxlevel` = 46 WHERE `entry` = 13743; -- Corrupt Force of Nature
+UPDATE `creature_template` SET `maxlevel` = 54 WHERE `entry` = 8906; -- Ragereaver Golem
+UPDATE `creature_template` SET `minlevel` = 10, `maxlevel` = 10 WHERE `entry` = 3204; -- Gazz'uz
+UPDATE `creature_template` SET `minlevel` = 15 WHERE `entry` = 1725; -- Defias Watchman
+UPDATE `creature_template` SET `minlevel` = 18, `maxlevel` = 18 WHERE `entry` = 5835; -- Foreman Grills
+UPDATE `creature_template` SET `minlevel` = 19, `maxlevel` = 19 WHERE `entry` = 3877; -- Wailing Guardsman
+UPDATE `creature_template` SET `minlevel` = 20, `maxlevel` = 20 WHERE `entry` = 3873; -- Tormented Officer
+UPDATE `creature_template` SET `minlevel` = 24, `maxlevel` = 26 WHERE `entry` IN (
+    6206, -- Caverndeep Burrower
+    6207 -- Caverndeep Ambusher
+);
+UPDATE `creature_template` SET `minlevel` = 25 WHERE `entry` IN (
+    3782, -- Shadethicket Stone Mover
+    6233 -- Mechanized Sentry
+);
+UPDATE `creature_template` SET `minlevel` = 25, `maxlevel` = 25 WHERE `entry` = 1666; -- Kam Deepfury
+UPDATE `creature_template` SET `minlevel` = 26, `maxlevel` = 27 WHERE `entry` = 6225; -- Mechano-Tank
+UPDATE `creature_template` SET `minlevel` = 27, `maxlevel` = 27 WHERE `entry` IN (
+    6226, -- Mechano-Flamewalker
+    6227 -- Mechano-Frostwalker
+);
+UPDATE `creature_template` SET `minlevel` = 28 WHERE `entry` = 6115; -- Felguard
 UPDATE `creature_template` SET `minlevel` = 33, `maxlevel` = 34 WHERE `entry` = 4288; -- Scarlet Beastmaster
-UPDATE `creature_template` SET `minlevel` = 34, `maxlevel` = 34 WHERE `entry` = 4540; -- Scarlet Monk
-UPDATE `creature_template` SET `minlevel` = 35, `maxlevel` = 35 WHERE `entry` = 4297; -- Scarlet Conjuror
 UPDATE `creature_template` SET `minlevel` = 35, `maxlevel` = 36 WHERE `entry` = 7334; -- Battle Boar Horror
-UPDATE `creature_template` SET `minlevel` = 36, `maxlevel` = 36 WHERE `entry` = 4298; -- Scarlet Defender
-UPDATE `creature_template` SET `minlevel` = 37, `maxlevel` = 37 WHERE `entry` = 4852; -- Stonevault Oracle
 UPDATE `creature_template` SET `minlevel` = 38, `maxlevel` = 38 WHERE `entry` = 7309; -- Earthen Custodian
+UPDATE `creature_template` SET `minlevel` = 39 WHERE `entry` = 4356; -- Bloodfen Razormaw
 UPDATE `creature_template` SET `minlevel` = 39, `maxlevel` = 39 WHERE `entry` IN (
-    768, -- Shadow Panther
-    4356, -- Bloodfen Razormaw
     6906, -- Baelog
     6907, -- Eric "The Swift"
     6908, -- Olaf
@@ -3924,25 +3926,23 @@ UPDATE `creature_template` SET `minlevel` = 39, `maxlevel` = 40 WHERE `entry` IN
     4324 -- Searing Whelp
 );
 UPDATE `creature_template` SET `minlevel` = 40, `maxlevel` = 40 WHERE `entry` = 7291; -- Galgann Firehammer
-UPDATE `creature_template` SET `minlevel` = 42, `maxlevel` = 45 WHERE `entry` = 5623; -- Wastewander Assassin
-UPDATE `creature_template` SET `minlevel` = 42, `maxlevel` = 46 WHERE `entry` = 13743; -- Corrupt Force of Nature
+UPDATE `creature_template` SET `minlevel` = 42 WHERE `entry` = 5623; -- Wastewander Assassin
 UPDATE `creature_template` SET `minlevel` = 44, `maxlevel` = 45 WHERE `entry` = 2505; -- Saltwater Snapjaw
-UPDATE `creature_template` SET `minlevel` = 46, `maxlevel` = 48 WHERE `entry` = 5361; -- Wave Strider
+UPDATE `creature_template` SET `minlevel` = 46 WHERE `entry` = 5361; -- Wave Strider
 UPDATE `creature_template` SET `minlevel` = 47, `maxlevel` = 48 WHERE `entry` = 5267; -- Unliving Atal'ai
+UPDATE `creature_template` SET `minlevel` = 48 WHERE `entry` = 5358; -- Cliff Giant
 UPDATE `creature_template` SET `minlevel` = 48, `maxlevel` = 49 WHERE `entry` = 5291; -- Hakkari Frostwing
-UPDATE `creature_template` SET `minlevel` = 48, `maxlevel` = 50 WHERE `entry` = 5358; -- Cliff Giant
-UPDATE `creature_template` SET `minlevel` = 50, `maxlevel` = 51 WHERE `entry` IN (
-    8916, -- Arena Spectator
-    9464 -- Overlord Ror
-);
+UPDATE `creature_template` SET `minlevel` = 50 WHERE `entry` = 9464; -- Overlord Ror
+UPDATE `creature_template` SET `minlevel` = 50, `maxlevel` = 51 WHERE `entry` = 8916; -- Arena Spectator
 UPDATE `creature_template` SET `minlevel` = 52, `maxlevel` = 52 WHERE `entry` = 8905; -- Warbringer Construct
 UPDATE `creature_template` SET `minlevel` = 53, `maxlevel` = 54 WHERE `entry` = 8920; -- Weapon Technician
-UPDATE `creature_template` SET `minlevel` = 54, `maxlevel` = 54 WHERE `entry` = 8906; -- Ragereaver Golem
-UPDATE `creature_template` SET `minlevel` = 55, `maxlevel` = 58 WHERE `entry` = 10408; -- Rockwing Gargoyle
-UPDATE `creature_template` SET `minlevel` = 56, `maxlevel` = 57 WHERE `entry` = 10916; -- Winterfall Runner
+UPDATE `creature_template` SET `minlevel` = 55 WHERE `entry` = 10408; -- Rockwing Gargoyle
+UPDATE `creature_template` SET `minlevel` = 56 WHERE `entry` = 10916; -- Winterfall Runner
 UPDATE `creature_template` SET `minlevel` = 57, `maxlevel` = 57 WHERE `entry` = 9196; -- Highlord Omokk
-UPDATE `creature_template` SET `minlevel` = 59, `maxlevel` = 60 WHERE `entry` = 15043; -- Zulian Crocolisk
-UPDATE `creature_template` SET `minlevel` = 59, `maxlevel` = 61 WHERE `entry` = 14750; -- Gurubashi Bat Rider
+UPDATE `creature_template` SET `minlevel` = 59 WHERE `entry` IN (
+    14750, -- Gurubashi Bat Rider
+    15043 -- Zulian Crocolisk
+);
 UPDATE `creature_template` SET `minlevel` = 60, `maxlevel` = 60 WHERE `entry` IN (
     1284, -- Archbishop Benedictus
     11802 -- Dendrite Starblaze
