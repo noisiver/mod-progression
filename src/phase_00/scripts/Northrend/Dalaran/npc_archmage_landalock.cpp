@@ -16,6 +16,7 @@
  */
 
 #include "CreatureScript.h"
+#include "ObjectMgr.h"
 #include "ScriptedCreature.h"
 
 enum ArchmageLandalockQuests

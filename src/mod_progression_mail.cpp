@@ -1,3 +1,4 @@
+#include "Mail.h"
 #include "Player.h"
 
 #include "mod_progression.h"
