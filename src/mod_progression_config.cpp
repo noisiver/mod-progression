@@ -1,3 +1,5 @@
+#include "WorldConfig.h"
+
 #include "mod_progression.h"
 
 void Progression::OnAfterConfigLoad(bool reload)

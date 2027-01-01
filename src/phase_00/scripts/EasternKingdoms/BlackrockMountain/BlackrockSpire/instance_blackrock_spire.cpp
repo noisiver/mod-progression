@@ -16,6 +16,7 @@
  */
 
 #include "AreaTriggerScript.h"
+#include "GameObject.h"
 #include "InstanceMapScript.h"
 #include "InstanceScript.h"
 #include "Player.h"

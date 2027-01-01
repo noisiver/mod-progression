@@ -1,4 +1,6 @@
 #include "Player.h"
+#include "WorldConfig.h"
+#include "WorldSession.h"
 
 #include "mod_progression.h"
 

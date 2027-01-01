@@ -1,5 +1,6 @@
 #include "Mail.h"
 #include "Player.h"
+#include "WorldSession.h"
 
 #include "mod_progression.h"
 
